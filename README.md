@@ -2,17 +2,24 @@
 
 A modern one-page site for **Lorna Care**: home care and pet care in Dallas, Plano & Arlington.
 
-**Live:** https://lumasia07.github.io/lorna-care-website/
+**Live:** https://lornacare.net (also https://lumasia07.github.io/lorna-care-website/)
 **Preview locally:** open `index.html` in a browser (keep the `assets` folder beside it).
 
 ## Brand
 
-### Logo — matches the business card
-`assets/logo.svg` (full lockup) · `assets/logo-mark.svg` (emblem/favicon)
+### Logo — the exact business-card logo
+The emblem is cut straight from the business card artwork, so its outline is identical. The teal background is made transparent.
 
-- **The emblem** is redrawn as clean vector line art from the Lorna Care business card: a house roofline, a four-pane window, a person, and two cupped leaves (care held in open hands).
-- It's drawn once in the page as an SVG `<symbol>` and reused in the nav, the care-finder result and the footer. It's teal on light backgrounds and mint on dark.
-- **The wordmark** is `LORNA CARE` in letter-spaced capitals (Outfit 600), echoing the card's capitals.
+| File | Use |
+|---|---|
+| `assets/emblem-teal.png` | Header and favicon (on light backgrounds) |
+| `assets/emblem-white.png` | On dark backgrounds (care-finder result) |
+| `assets/logo-card-teal.png` | Full stacked logo: emblem, LORNA CARE and tagline, teal |
+| `assets/logo-card-white.png` | Full stacked logo, white |
+
+- **Header:** the emblem plus `LORNA CARE` in **Cinzel** (Google Fonts, the classical serif closest to the card) over *Compassion in every moment*.
+- **Footer:** keeps the earlier large `lornacare` wordmark.
+- The PNGs are 4× upscales of the card image. For print or large signage, ask the designer for the original vector (SVG/AI/PDF) file.
 
 ### Taglines
 - Site tagline: **Care that feels like home.**
@@ -44,6 +51,16 @@ Four quick steps (who it's for → what would help → how much time → where) 
 - **Send my plan to Elizabeth** fills in the request form (who, services, care block, city, a written summary), scrolls to it and highlights it.
 - Keyboard and screen-reader friendly: options are buttons that announce whether they're selected, and the step area announces each new question.
 
+## Request form → care@lornacare.net
+The form sends directly through [FormSubmit](https://formsubmit.co) to **care@lornacare.net**, which Cloudflare Email Routing forwards to the Gmail inbox. Visitors no longer need an email app.
+
+- **One-time activation:** the first submission on the live site triggers a FormSubmit activation email to care@lornacare.net. Click **Activate Form** in it. Requests arrive after that.
+- Optional, after activation: FormSubmit also gives you a random alias string. Swap it in for the email address in `FORM_ENDPOINT` (in `index.html`) so the address isn't visible in the page source.
+- Each request arrives as a table: first and last name, phone, email, city, who care is for, care block, service, timing and details. Replying goes straight to the visitor when they gave an email.
+- A hidden "honeypot" field catches spam bots.
+- If sending fails, the visitor sees the phone number plus a one-click "send it from your email app" fallback, so no request is lost.
+- Check the Gmail spam folder for the first few requests and mark them "Not spam".
+
 ## Smoothness
 - A thin scroll-progress bar runs along the top. The nav tightens as you scroll and highlights the section you're in.
 - Sections and cards fade in one after another as you scroll, using one shared easing curve.
@@ -60,6 +77,6 @@ Four quick steps (who it's for → what would help → how much time → where) 
 7. Medication boundary (pickup only, no administration)
 8. Rates and payment options, including pet care pricing
 9. Availability and response time
-10. Secure form and privacy policy (replace the mailto form)
-11. Domain (lornacare.net) and a professional email
+10. Privacy policy (the form now goes through FormSubmit, a third-party service)
+11. ~~Domain and professional email~~: done (lornacare.net, care@lornacare.net)
 12. Real photography and genuine testimonials (the current images are prototype images)
