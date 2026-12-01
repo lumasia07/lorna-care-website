@@ -35,6 +35,14 @@ Alternates if you want options:
 | Coral | `#FF8A65` / `#FFE6DB` | Calls to action, accents |
 | Sand | `#FAF6EE` | Light section backgrounds |
 
+### Dark mode
+- Follows the visitor's device setting automatically. The toggle (sun/moon) in the nav overrides it, and the choice is remembered.
+- The theme is applied before the page draws, so there is no white flash.
+- **Brand colours don't change.** Coral, mint, teal, the deep-teal sections, the hero and the photos look the same in both themes. Only neutrals swap (page background, cards, text grey, borders), plus a lighter teal (`#7FD6CB`) for teal *text* so it stays readable.
+- The logo uses its reversed version on dark (mint → teal arc, mint heart, same coral dot).
+- All text passes WCAG AA contrast in both themes (body text 15:1, secondary text 6.6:1 or higher, teal text 8.3:1 or higher in dark).
+- The toggle is a real button with an `aria-pressed` state and a "Switch to … mode" label, and every control has a visible coral focus ring for keyboard users.
+
 ## What's new in v2
 - Floating glass navigation bar, and a dark hero with an arched photo and floating info cards
 - Scrolling coral strip listing the services
