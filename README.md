@@ -61,6 +61,18 @@ The form sends directly through [FormSubmit](https://formsubmit.co) to **care@lo
 - If sending fails, the visitor sees the phone number plus a one-click "send it from your email app" fallback, so no request is lost.
 - Check the Gmail spam folder for the first few requests and mark them "Not spam".
 
+## Legal pages
+- `privacy.html` → https://lornacare.net/privacy: what the form collects, FormSubmit / Cloudflare / Google as service providers, no cookies or trackers, no selling, rights requests answered within 45 days, children, health-information warning.
+- `terms.html` → https://lornacare.net/terms: non-medical / not-emergency, care only under a written agreement, the care finder is a guide, IP, disclaimers, limitation of liability, Texas law.
+- Both pages share `assets/legal.css`, are linked in the footer and the form note, and are dated December 2, 2026.
+- **Have a Texas attorney review both pages before relying on them**, especially once the legal business name, licensing and insurance are confirmed. Update the policy if analytics or cookies are ever added.
+
+## SEO foundations
+- `robots.txt` and `sitemap.xml` (home, privacy, terms). Add new pages to the sitemap as they're built.
+- LocalBusiness schema (URL, logo, image, founder, cities, eight services as an offer catalogue) and FAQPage schema that matches the visible FAQs.
+- Canonical URL `https://lornacare.net/`, plus Open Graph and Twitter share tags using the hero photo.
+- The full SEO plan (keywords, page map, Google Business Profile, content calendar, KPIs, 90-day roadmap) is a separate shared document.
+
 ## Smoothness
 - A thin scroll-progress bar runs along the top. The nav tightens as you scroll and highlights the section you're in.
 - Sections and cards fade in one after another as you scroll, using one shared easing curve.

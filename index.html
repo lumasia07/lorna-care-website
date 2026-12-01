@@ -9,6 +9,10 @@
   <meta property="og:title" content="Lorna Care — Care that feels like home">
   <meta property="og:description" content="Care you can trust, comfort they deserve. Flexible 4, 12 and 24-hour care across Dallas, Plano and Arlington.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lornacare.net/">
+  <meta property="og:image" content="https://lornacare.net/assets/lorna_care_hero.jpg">
+  <meta property="og:image:alt" content="A caring hand offering a warm cup of tea to an older adult at home">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/emblem-teal.png">
   <link rel="canonical" href="https://lornacare.net/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -405,9 +409,19 @@
     }
   </style>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Lorna Care","slogan":"Care that feels like home.","description":"Flexible 4, 12 and 24-hour care at home: companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care.","telephone":"+1-469-345-1426","email":"care@lornacare.net","areaServed":["Dallas, Texas","Plano, Texas","Arlington, Texas"]}
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Lorna Care","slogan":"Care that feels like home.","description":"Flexible 4, 12 and 24-hour care at home: companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care.","url":"https://lornacare.net/","logo":"https://lornacare.net/assets/emblem-teal.png","image":"https://lornacare.net/assets/lorna_care_hero.jpg","telephone":"+1-469-345-1426","email":"care@lornacare.net","founder":{"@type":"Person","name":"Elizabeth Kisio"},"areaServed":[{"@type":"City","name":"Dallas","containedInPlace":{"@type":"State","name":"Texas"}},{"@type":"City","name":"Plano","containedInPlace":{"@type":"State","name":"Texas"}},{"@type":"City","name":"Arlington","containedInPlace":{"@type":"State","name":"Texas"}}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Home care and pet care services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Companion care"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Personal care"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Senior care"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Meal prep"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Errands"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Meds pick-up"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Light housekeeping"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pet care"}}]}}
   </script>
-</head>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"What services does Lorna Care provide?","acceptedAnswer":{"@type":"Answer","text":"Companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care. Exact tasks are discussed and confirmed before care begins."}},
+    {"@type":"Question","name":"How long is each care visit?","acceptedAnswer":{"@type":"Answer","text":"Care comes in flexible 4, 12 or 24-hour blocks, subject to availability and the agreed care arrangement."}},
+    {"@type":"Question","name":"Do you look after pets?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pet care covers feeding, fresh water, walks and company — on its own or alongside care for the pet’s owner. Let us know about the pet when you call."}},
+    {"@type":"Question","name":"Do you provide nursing or medical services?","acceptedAnswer":{"@type":"Answer","text":"No nursing or medical services are offered on this website. Meds pick-up does not include medication administration. Please call to confirm whether a requested task is within scope."}},
+    {"@type":"Question","name":"How much does care cost?","acceptedAnswer":{"@type":"Answer","text":"Lorna Care offers affordable rates. Your exact rate is confirmed after discussing the support, location and schedule you need."}},
+    {"@type":"Question","name":"Where is service available?","acceptedAnswer":{"@type":"Answer","text":"Dallas, Plano and Arlington, Texas. Availability varies by address and requested hours, so please call before making plans."}},
+    {"@type":"Question","name":"How do I get started?","acceptedAnswer":{"@type":"Answer","text":"Use the care finder, call Elizabeth at 469-345-1426, email care@lornacare.net or use the request form."}}
+  ]}
+  </script></head>
 <body>
 
 
@@ -694,7 +708,7 @@
           <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
           <button class="btn btn-coral" type="submit" id="submitBtn"><span class="lbl">Send my care request</span> <span class="ar">→</span></button>
           <p class="ferr" id="formErr" role="alert" hidden>We couldn’t send that just now. Please call <a href="tel:+14693451426">469-345-1426</a>, or <a href="#" id="mailFallback">send it from your email app instead</a>.</p>
-          <p class="pn">Please don’t include diagnoses, insurance numbers or other sensitive medical information in this form.</p>
+          <p class="pn">Please don’t include diagnoses, insurance numbers or other sensitive medical information in this form. See our <a href="privacy">Privacy Policy</a>.</p>
           <div class="sent" id="formSent" hidden tabindex="-1">
             <svg class="tick" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg>
             <h3 id="sentTitle">Request sent!</h3>
@@ -711,7 +725,7 @@
       <p class="fwm" aria-hidden="true">lorna<span>care</span></p>
       <div class="frow">
         <span>Care that feels like home.</span>
-        <nav aria-label="Footer"><a href="#services">Services</a><a href="#finder">Care finder</a><a href="#process">How it works</a><a href="#areas">Areas</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+        <nav aria-label="Footer"><a href="#services">Services</a><a href="#finder">Care finder</a><a href="#process">How it works</a><a href="#areas">Areas</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="privacy">Privacy</a><a href="terms">Terms</a></nav>
         <span>© <span id="year"></span> Lorna Care</span>
       </div>
     </div>
