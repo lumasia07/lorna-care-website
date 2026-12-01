@@ -307,6 +307,10 @@
     .cc small{display:block;color:#8FB8B2;font-size:.8rem}
     .cc b{font-weight:600;font-size:1.08rem}
     .urgent{margin-top:22px;font-size:.85rem;color:#8FB8B2}
+    .fbcta{display:flex;flex-direction:column;gap:2px;margin-top:22px;padding:16px 20px;border-radius:18px;text-decoration:none;background:linear-gradient(110deg,rgba(255,138,101,.18),rgba(255,138,101,.06));border:1px solid rgba(255,138,101,.35);transition:transform .35s var(--ease),background .3s}
+    .fbcta:hover{transform:translateY(-3px);background:linear-gradient(110deg,rgba(255,138,101,.26),rgba(255,138,101,.1))}
+    .fbcta span{color:#CFE8E4;font-size:.9rem}
+    .fbcta b{color:#FFB79F;font-weight:600}
     form{background:#fff;color:var(--ink);border-radius:var(--r-lg);padding:38px;transition:box-shadow .6s var(--ease)}
     form.glow{animation:glow 1.8s var(--ease)}
     @keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(255,138,101,0)}25%{box-shadow:0 0 0 8px rgba(255,138,101,.55)}}
@@ -689,6 +693,7 @@
             <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></i><div><small>Service area</small><b>Dallas · Plano · Arlington</b></div></div>
           </div>
           <p class="urgent">Lorna Care is not an emergency service. For a medical emergency, call 911.</p>
+          <a class="fbcta" href="feedback"><span>Already a Lorna Care family?</span><b>Share your feedback →</b></a>
         </div>
         <form id="careForm" class="rv">
           <h3>Request a care conversation</h3>
@@ -725,7 +730,7 @@
       <p class="fwm" aria-hidden="true">lorna<span>care</span></p>
       <div class="frow">
         <span>Care that feels like home.</span>
-        <nav aria-label="Footer"><a href="#services">Services</a><a href="#finder">Care finder</a><a href="#process">How it works</a><a href="#areas">Areas</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="privacy">Privacy</a><a href="terms">Terms</a></nav>
+        <nav aria-label="Footer"><a href="#services">Services</a><a href="#finder">Care finder</a><a href="#process">How it works</a><a href="#areas">Areas</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="feedback">Feedback</a><a href="privacy">Privacy</a><a href="terms">Terms</a></nav>
         <span>© <span id="year"></span> Lorna Care</span>
       </div>
     </div>
@@ -935,6 +940,7 @@
         $('#sentMsg').textContent = `Your request is on its way to Elizabeth. She’ll be in touch at ${f.get('phone')}.`;
         sent.hidden = false; sent.focus();
       } catch (ex) {
+        console.warn('Care request not delivered by the form service:', ex.message); // e.g. "This form needs Activation…"
         $('#mailFallback').href = mailtoFor(d);
         err.hidden = false;
       } finally {

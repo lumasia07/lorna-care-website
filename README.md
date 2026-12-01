@@ -61,6 +61,18 @@ The form sends directly through [FormSubmit](https://formsubmit.co) to **care@lo
 - If sending fails, the visitor sees the phone number plus a one-click "send it from your email app" fallback, so no request is lost.
 - Check the Gmail spam folder for the first few requests and mark them "Not spam".
 
+## Feedback journey
+`feedback.html` → https://lornacare.net/feedback. Send this link to clients and families after care starts. It's also linked from the contact section and the footer, and is hidden from search engines (`noindex`).
+
+1. **Star rating.** Stars preview on hover, pop in when chosen, and work with arrow keys. The page moves on by itself.
+2. **Branches by rating.** 4–5 stars asks "What did we do well?"; 1–3 stars asks "What should we improve?" Both use tap-to-select chips.
+3. **Comments.** Happy clients get an opt-in box to share their words on the site (first name and city only). Unhappy clients are asked if they'd like Elizabeth to call.
+4. **About you.** Optional, unless a call back was requested, in which case a phone or email is required.
+5. **Thank you.** An animated heart and a burst of sparks.
+   - Once `GOOGLE_REVIEW_URL` (at the top of the script in `feedback.html`) is filled in, everyone is offered "Share it on Google" plus "Copy my words".
+   - The Google link is shown for **every** rating on purpose: Google bans "review gating" (inviting only happy customers).
+- Submissions go to care@lornacare.net through the same form service, with subjects like "Feedback: ★★★★★ from Mary" or "… (please call back)".
+
 ## Legal pages
 - `privacy.html` → https://lornacare.net/privacy: what the form collects, FormSubmit / Cloudflare / Google as service providers, no cookies or trackers, no selling, rights requests answered within 45 days, children, health-information warning.
 - `terms.html` → https://lornacare.net/terms: non-medical / not-emergency, care only under a written agreement, the care finder is a guide, IP, disclaimers, limitation of liability, Texas law.
