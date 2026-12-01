@@ -1,64 +1,65 @@
-# Lorna Care — website concept v2 (modern refresh)
+# Lorna Care — website concept v3
 
-A modernised one-page site and refreshed brand for **Lorna Care**, senior support in Dallas, Plano & Arlington.
+A modern one-page site for **Lorna Care**: home care and pet care in Dallas, Plano & Arlington.
 
-**Preview:** open `index.html` in a browser (keep the `assets` folder beside it).
+**Live:** https://lumasia07.github.io/lorna-care-website/
+**Preview locally:** open `index.html` in a browser (keep the `assets` folder beside it).
 
-## Brand refresh
+## Brand
 
-### Tagline
-**Care that feels like home.**
+### Logo — matches the business card
+`assets/logo.svg` (full lockup) · `assets/logo-mark.svg` (emblem/favicon)
 
-Replaces "Here to serve you." Shorter, benefit-led, and it names the thing families want: care at home that doesn't feel clinical.
+- **The emblem** is redrawn as clean vector line art from the Lorna Care business card: a house roofline, a four-pane window, a person, and two cupped leaves (care held in open hands).
+- It's drawn once in the page as an SVG `<symbol>` and reused in the nav, the care-finder result and the footer. It's teal on light backgrounds and mint on dark.
+- **The wordmark** is `LORNA CARE` in letter-spaced capitals (Outfit 600), echoing the card's capitals.
 
-Alternates if you want options:
-- *Your routine. Our care.*
-- *Everyday care, made personal.*
-- *Help at home, the way they like it.*
+### Taglines
+- Site tagline: **Care that feels like home.**
+- From the card, used in the copy: *Compassion in every moment* · *Care you can trust, comfort they deserve.*
+- The card's four values (**Compassion · Comfort · Trust · Community**) appear under About.
 
-### Logo
-`assets/logo.svg` (full lockup) · `assets/logo-mark.svg` (icon/favicon)
+### Typography & colour
+[Outfit](https://fonts.google.com/specimen/Outfit), weights 300–800.
 
-- **The mark:** an open circle of care (an embrace) in deep teal. A coral dot sits in the opening: the person at the centre of care, or a bit of warmth like a sunrise. A small heart sits inside.
-- **The wordmark:** lowercase `lorna care` in Outfit, with **lorna** bold and *care* light.
-- It keeps the original teal identity and adds coral as a warm accent.
-
-### Typography
-[Outfit](https://fonts.google.com/specimen/Outfit) (Google Fonts), weights 300–800. Big headlines pair **bold + light** (e.g. "**Care that feels** like home.").
-
-### Colour
 | Token | Hex | Use |
 |---|---|---|
 | Deep teal | `#052C30` / `#073B40` | Hero, dark sections |
-| Teal | `#0D5C63` / `#14808A` | Brand, links |
+| Teal | `#0D5C63` / `#14808A` | Brand, logo, links |
 | Mint | `#9FE7D6` / `#E6F7F2` | Highlights, icon tiles |
 | Coral | `#FF8A65` / `#FFE6DB` | Calls to action, accents |
 | Sand | `#FAF6EE` | Light section backgrounds |
 
-## What's new in v2
-- Floating glass navigation bar, and a dark hero with an arched photo and floating info cards
-- Scrolling coral strip listing the services
-- Founder quote with an initials avatar, plus three short "why us" points
-- Bento-grid services layout with line icons and hover lift
-- "Lorna promise" section with an arched image crop and large numbered list
-- Step cards for the four-step process
-- Map with pulsing pins for the service area
-- Accessible FAQ (`<details>`) and a modern request form
-- Oversized wordmark footer, and a floating call/request bar on mobile
-- Sections fade in on scroll; all motion is disabled for `prefers-reduced-motion`
+## Services (match the card, plus pet care)
+Companion care · Personal care · Senior care · Meal prep · Errands · Meds pick-up (pickup only, no administration) · Light housekeeping · **Pet care (new)**
 
-All factual copy and scope boundaries from v1 are kept. Nothing new is claimed (no "licensed", "insured", "24/7" and so on).
+**Hours:** flexible **4 · 12 · 24-hour** blocks, as on the card.
 
-## Verify before public launch (carried over from v1)
-1. Texas licence category / HCSSA requirements and licence number
+## Care finder (interactive guide)
+Four quick steps (who it's for → what would help → how much time → where) lead to a personalised starting care plan.
+
+- Choosing "My pet" ticks Pet care automatically. Steps with one answer move on by themselves; "What would help" accepts several answers.
+- Each step slides in the direction you're going, the answer cards appear one after another, and a progress rail and step dots show where you are.
+- The finished plan arrives with a small burst of brand-coloured sparks, then shows the recommended services.
+- **Send my plan to Elizabeth** fills in the request form (who, services, care block, city, a written summary), scrolls to it and highlights it.
+- Keyboard and screen-reader friendly: options are buttons that announce whether they're selected, and the step area announces each new question.
+
+## Smoothness
+- A thin scroll-progress bar runs along the top. The nav tightens as you scroll and highlights the section you're in.
+- Sections and cards fade in one after another as you scroll, using one shared easing curve.
+- The hamburger icon turns into an × and the menu drops in.
+- All motion switches off for visitors whose device is set to reduce motion.
+
+## Verify before public launch
+1. **Texas licensing:** the card says "Group Home & Residential Care Provider", and the site offers personal care and 24-hour blocks. Confirm the HCSSA / licence category and number covers these.
 2. Legal business name and structure
 3. Insurance and bonding (publish only if verified)
-4. Caregiver model (Elizabeth only, or employees/contractors)
+4. Caregiver model (Elizabeth only, or employees/contractors), especially for 24-hour care
 5. Screening and training claims (only with records)
 6. Exact personal-care tasks permitted
 7. Medication boundary (pickup only, no administration)
-8. Rates and payment options
+8. Rates and payment options, including pet care pricing
 9. Availability and response time
 10. Secure form and privacy policy (replace the mailto form)
-11. Domain and professional email
+11. Domain (lornacare.net) and a professional email
 12. Real photography and genuine testimonials (the current images are prototype images)

@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lorna Care — Care that feels like home | Dallas, Plano & Arlington</title>
-  <meta name="description" content="Lorna Care offers flexible 4–12 hour senior support at home — companionship, personal routine support, meals, errands, prescription pickup and light housekeeping in Dallas, Plano and Arlington.">
+  <meta name="description" content="Lorna Care offers flexible 4, 12 and 24-hour care at home — companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care in Dallas, Plano and Arlington.">
   <meta name="theme-color" content="#073B40">
   <meta property="og:title" content="Lorna Care — Care that feels like home">
-  <meta property="og:description" content="Warm, dependable everyday support for seniors at home across Dallas, Plano and Arlington.">
+  <meta property="og:description" content="Care you can trust, comfort they deserve. Flexible 4, 12 and 24-hour care across Dallas, Plano and Arlington.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,50 +20,56 @@
       --mint:#9FE7D6;--mint-soft:#E6F7F2;--sand:#FAF6EE;--sand-2:#F3ECDF;
       --coral:#FF8A65;--coral-soft:#FFE6DB;--muted:#5B7273;--line:#DDE9E6;--white:#fff;
       --r-lg:32px;--r-md:22px;--max:1200px;
+      --ease:cubic-bezier(.2,.7,.2,1);
       --shadow:0 30px 80px -30px rgba(7,59,64,.35);
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{margin:0;font-family:"Outfit",system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+    body{margin:0;font-family:"Outfit",system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
     img{max-width:100%;display:block}a{color:inherit}button,input,select,textarea{font:inherit}
-    section{scroll-margin-top:84px}
+    section{scroll-margin-top:90px}
     .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
     h1,h2,h3{margin:0;line-height:1.02;letter-spacing:-.035em;font-weight:700}
     h1{font-size:clamp(3rem,7.2vw,6.4rem)}
     h2{font-size:clamp(2.3rem,5vw,4.4rem)}
     h3{font-size:1.4rem;letter-spacing:-.02em;font-weight:600}
     .light{font-weight:300}
-    .hl{color:var(--coral)}
     .lead{font-size:clamp(1.08rem,1.6vw,1.28rem);color:var(--muted);font-weight:400;max-width:640px}
     .tag{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:var(--mint-soft);color:var(--teal);font-weight:600;font-size:.82rem;letter-spacing:.02em;margin-bottom:22px}
     .tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--coral)}
-    .btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;border:0;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,background .25s}
+    .btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;border:0;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s,opacity .25s}
     .btn:hover{transform:translateY(-2px)}
-    .btn .ar{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.25);transition:transform .25s}
+    .btn:active{transform:translateY(0) scale(.98)}
+    .btn .ar{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.25);transition:transform .35s var(--ease)}
     .btn:hover .ar{transform:translateX(3px)}
     .btn-coral{background:var(--coral);color:#2B130A;box-shadow:0 14px 30px -10px rgba(255,138,101,.7)}
     .btn-coral .ar{background:rgba(255,255,255,.45)}
     .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3)}
     .btn-dark{background:var(--deep);color:#fff}
-    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+    .btn:focus-visible,a:focus-visible,summary:focus-visible,.opt:focus-visible,.menu:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
     .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:10px 16px;border-radius:10px}
+    .emblem{display:block}
+
+    /* Scroll progress */
+    .progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:70;background:linear-gradient(90deg,var(--teal-2),var(--coral));transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
 
     /* Nav */
-    .nav{position:fixed;inset:14px 0 auto;z-index:50;pointer-events:none}
-    .nav-in{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px;padding:0 10px 0 20px;border-radius:999px;background:rgba(255,255,255,.82);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 10px 40px -20px rgba(7,59,64,.4);border:1px solid rgba(255,255,255,.7)}
-    .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-    .brand svg{width:40px;height:40px}
-    .brand b{font-size:1.45rem;letter-spacing:-.04em;font-weight:700}
-    .brand b span{font-weight:300;color:var(--teal)}
-    .links{display:flex;align-items:center;gap:6px}
-    .links a:not(.btn){text-decoration:none;font-weight:500;font-size:.95rem;padding:10px 14px;border-radius:999px;transition:background .2s}
+    .nav{position:fixed;inset:14px 0 auto;z-index:50;pointer-events:none;transition:inset .4s var(--ease)}
+    .nav-in{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;height:70px;padding:0 10px 0 18px;border-radius:999px;background:rgba(255,255,255,.82);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 10px 40px -20px rgba(7,59,64,.4);border:1px solid rgba(255,255,255,.7);transition:height .4s var(--ease),box-shadow .4s}
+    .nav.scrolled{inset:8px 0 auto}
+    .nav.scrolled .nav-in{height:62px;box-shadow:0 14px 40px -18px rgba(7,59,64,.5)}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--teal)}
+    .brand .emblem{width:42px;height:42px}
+    .brand b{font-size:1.12rem;letter-spacing:.16em;font-weight:600;color:var(--ink);white-space:nowrap}
+    .links{display:flex;align-items:center;gap:4px}
+    .links a:not(.btn){text-decoration:none;font-weight:500;font-size:.95rem;padding:10px 14px;border-radius:999px;transition:background .25s,color .25s}
     .links a:not(.btn):hover{background:var(--mint-soft)}
+    .links a.active{background:var(--mint-soft);color:var(--teal)}
     .links .btn{min-height:48px;padding:0 20px;margin-left:8px}
     .tel{font-weight:600;text-decoration:none;color:var(--teal)}
     .menu{display:none;position:relative;width:48px;height:48px;padding:0;border:0;border-radius:14px;background:transparent;cursor:pointer;transition:background .2s}
     .menu:hover{background:var(--mint-soft)}
-    .menu:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
-    .menu span{position:absolute;left:13px;right:13px;height:2.5px;border-radius:2px;background:var(--deep);transition:transform .3s ease,opacity .2s ease,top .3s ease}
+    .menu span{position:absolute;left:13px;right:13px;height:2.5px;border-radius:2px;background:var(--deep);transition:transform .35s var(--ease),opacity .2s,top .35s var(--ease)}
     .menu span:nth-child(1){top:16px}.menu span:nth-child(2){top:23px}.menu span:nth-child(3){top:30px}
     .menu[aria-expanded="true"] span:nth-child(1){top:23px;transform:rotate(45deg)}
     .menu[aria-expanded="true"] span:nth-child(2){opacity:0}
@@ -77,7 +83,7 @@
     .b2{width:700px;height:700px;background:radial-gradient(circle,rgba(255,138,101,.28) 0%,rgba(255,138,101,0) 65%);left:30%;bottom:-420px;animation-duration:28s;animation-direction:alternate-reverse}
     .b3{width:760px;height:760px;background:radial-gradient(circle,rgba(159,231,214,.18) 0%,rgba(159,231,214,0) 65%);left:-340px;top:5%;animation-duration:26s}
     @keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,30px) scale(1.08)}100%{transform:translate(-30px,50px) scale(.96)}}
-    .rings{position:absolute;right:-260px;top:50%;width:1100px;height:1100px;transform:translateY(-50%);opacity:1}
+    .rings{position:absolute;right:-260px;top:50%;width:1100px;height:1100px;transform:translateY(-50%)}
     .rings circle{fill:none;stroke:rgba(159,231,214,.14);stroke-width:1.2}
     .rings .arc{stroke:rgba(159,231,214,.6);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:420 3000;animation:spin 40s linear infinite;transform-origin:550px 550px}
     .rings .arc.c{stroke:rgba(255,138,101,.55);stroke-dasharray:120 3000;animation-duration:30s;animation-direction:reverse}
@@ -91,6 +97,7 @@
     .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
     .stats{display:flex;gap:34px;margin-top:48px;flex-wrap:wrap}
     .stat b{display:block;font-size:2rem;font-weight:700;letter-spacing:-.03em}
+    .stat b small{font-size:1rem;font-weight:500;color:var(--mint);margin-left:2px}
     .stat span{font-size:.85rem;color:#9CC5C0}
     .hero-media{position:relative}
     .hero-media::before{content:"";position:absolute;inset:8% -6% -4% 6%;border-radius:220px 220px var(--r-lg) var(--r-lg);background:linear-gradient(160deg,rgba(159,231,214,.35),rgba(255,138,101,.25));transform:rotate(4deg);z-index:-1}
@@ -98,6 +105,7 @@
     .hero-img img{width:100%;height:100%;object-fit:cover;object-position:65% 50%}
     .float{position:absolute;background:#fff;color:var(--ink);border-radius:20px;padding:14px 18px;box-shadow:0 20px 50px -20px rgba(0,0,0,.45);display:flex;align-items:center;gap:12px;font-size:.9rem;animation:bob 6s ease-in-out infinite}
     .float i{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--coral-soft);color:var(--coral);font-style:normal}
+    .float i svg{width:20px;height:20px}
     .float b{display:block;font-weight:600}
     .float small{color:var(--muted)}
     .f1{left:-40px;bottom:70px}
@@ -107,12 +115,73 @@
 
     /* Marquee */
     .marquee{background:var(--coral);color:#2B130A;overflow:hidden;padding:18px 0;transform:rotate(-1.2deg);margin:-14px -10px 0;position:relative;z-index:2}
-    .track{display:flex;gap:46px;width:max-content;animation:scroll 34s linear infinite;font-size:1.35rem;font-weight:600;letter-spacing:-.01em}
+    .track{display:flex;gap:46px;width:max-content;animation:scroll 40s linear infinite;font-size:1.35rem;font-weight:600;letter-spacing:-.01em}
     .track span{display:flex;align-items:center;gap:46px;white-space:nowrap}
     .track span::after{content:"✦";font-size:1rem}
     @keyframes scroll{to{transform:translateX(-50%)}}
 
     .section{padding:120px 0}
+
+    /* Care Finder */
+    .finder-sec{padding-top:110px}
+    .fx{position:relative;isolation:isolate;overflow:hidden;border-radius:40px;background:linear-gradient(150deg,#0A4A50 0%,#063237 60%,#042A2E 100%);color:#fff;padding:56px;display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;box-shadow:var(--shadow)}
+    .fx::before{content:"";position:absolute;width:640px;height:640px;right:-220px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(20,128,138,.7),transparent 65%);z-index:-1}
+    .fx::after{content:"";position:absolute;width:520px;height:520px;left:-200px;bottom:-280px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,101,.22),transparent 65%);z-index:-1}
+    .fx .tag{background:rgba(159,231,214,.12);color:var(--mint)}
+    .fx h2{font-size:clamp(2.1rem,4vw,3.4rem)}
+    .fx h2 .light{color:var(--mint)}
+    .fx-intro{color:#B9D9D4;margin:18px 0 34px;max-width:420px}
+    .fsteps{list-style:none;margin:0;padding:0;display:grid;gap:6px;position:relative}
+    .fsteps::before{content:"";position:absolute;left:19px;top:22px;bottom:22px;width:2px;background:rgba(159,231,214,.15)}
+    .fsteps::after{content:"";position:absolute;left:19px;top:22px;width:2px;height:var(--rail,0px);background:linear-gradient(var(--mint),var(--coral));transition:height .6s var(--ease)}
+    .fsteps li{position:relative;display:flex;align-items:center;gap:16px;padding:8px 0;color:#88AFAA;font-weight:500;transition:color .4s}
+    .fsteps li i{position:relative;z-index:1;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#0A3E43;border:2px solid rgba(159,231,214,.2);font-style:normal;font-weight:700;font-size:.9rem;transition:background .4s,border-color .4s,transform .4s var(--ease),color .4s}
+    .fsteps li small{display:block;font-size:.8rem;color:#6E9893;font-weight:400}
+    .fsteps li.active{color:#fff}
+    .fsteps li.active i{border-color:var(--coral);background:var(--coral);color:#2B130A;transform:scale(1.08)}
+    .fsteps li.done{color:#CFE8E4}
+    .fsteps li.done i{background:var(--mint);border-color:var(--mint);color:var(--deep)}
+    .stage{position:relative;min-height:440px;overflow:hidden}
+    .panel{display:flex;flex-direction:column;height:100%}
+    .panel[hidden]{display:none}
+    .q{font-size:clamp(1.5rem,2.4vw,2rem);font-weight:600;letter-spacing:-.02em;line-height:1.15;margin:0 0 6px}
+    .qh{color:#A9CCC7;margin:0 0 24px;font-size:.98rem}
+    .opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .opt{position:relative;display:flex;align-items:center;gap:14px;text-align:left;padding:16px 46px 16px 16px;border-radius:18px;border:1.5px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:#fff;cursor:pointer;transition:transform .35s var(--ease),background .25s,border-color .25s,box-shadow .35s var(--ease)}
+    .opt:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+    .opt .oi{flex:0 0 46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(159,231,214,.12);color:var(--mint);font-weight:700;font-size:1.1rem;transition:background .3s,color .3s,transform .4s var(--ease)}
+    .opt .oi svg{width:23px;height:23px}
+    .opt b{display:block;font-weight:600;font-size:1.02rem;line-height:1.25}
+    .opt small{display:block;color:#9CC5C0;font-size:.84rem;line-height:1.35;margin-top:2px}
+    .opt::after{content:"";position:absolute;right:14px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;border:1.5px solid rgba(255,255,255,.25);transition:all .3s var(--ease)}
+    .opt[aria-pressed="true"]{border-color:var(--coral);background:rgba(255,138,101,.13);box-shadow:0 14px 30px -16px rgba(255,138,101,.6)}
+    .opt[aria-pressed="true"] .oi{background:var(--coral);color:#2B130A;transform:rotate(-6deg) scale(1.05)}
+    .opt[aria-pressed="true"]::after{border-color:var(--coral);background:var(--coral) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B130A' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat;animation:pop .45s var(--ease)}
+    @keyframes pop{0%{transform:scale(.3)}60%{transform:scale(1.2)}100%{transform:scale(1)}}
+    .opts.wide{grid-template-columns:repeat(4,1fr)}
+    .opts.wide .opt{flex-direction:column;align-items:flex-start;padding:18px 16px 20px}
+    .opts.wide .opt .oi{flex:0 0 auto;width:56px;height:56px;font-size:1.4rem;margin-bottom:6px}
+    .opts.wide .opt::after{top:22px;margin-top:0}
+    .fnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:26px}
+    .back{background:none;border:0;color:#A9CCC7;font-weight:600;cursor:pointer;padding:12px 4px;display:inline-flex;align-items:center;gap:8px;transition:color .2s,opacity .3s}
+    .back:hover{color:#fff}
+    .back[disabled]{opacity:0;pointer-events:none}
+    .next[disabled]{opacity:.35;pointer-events:none;box-shadow:none}
+    .hint{font-size:.85rem;color:#88AFAA}
+    .plan-head{display:flex;align-items:center;gap:16px;margin-bottom:6px}
+    .plan-head .emblem{width:54px;height:54px;color:var(--mint)}
+    .chips-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+    .pchip{padding:8px 14px;border-radius:999px;background:rgba(159,231,214,.12);color:var(--mint);font-weight:600;font-size:.85rem}
+    .pchip.c{background:rgba(255,138,101,.16);color:#FFB79F}
+    .recs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .rec{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+    .rec .oi{flex:0 0 40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(159,231,214,.14);color:var(--mint)}
+    .rec .oi svg{width:20px;height:20px}
+    .rec b{display:block;font-weight:600}
+    .rec small{display:block;color:#9CC5C0;font-size:.82rem;line-height:1.35}
+    .plan-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px}
+    .restart{background:none;border:0;color:#A9CCC7;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:4px;padding:10px}
+    .spark{position:absolute;width:9px;height:9px;border-radius:50%;pointer-events:none;z-index:5}
 
     /* About */
     .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
@@ -122,34 +191,38 @@
     .sig .av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--teal-2),var(--deep));color:#fff;display:grid;place-items:center;font-weight:700}
     .sig b{display:block}
     .sig span{color:var(--muted);font-size:.92rem}
-    .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:70px}
-    .pillar{padding:28px;border-radius:var(--r-md);background:var(--sand)}
-    .pillar b{display:block;font-size:1.1rem;margin-bottom:6px}
-    .pillar span{color:var(--muted);font-size:.95rem}
-    .pillar em{font-style:normal;display:block;font-size:2.4rem;font-weight:300;color:var(--coral);line-height:1;margin-bottom:18px}
+    .values{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+    .value{padding:28px;border-radius:var(--r-md);background:var(--sand);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+    .value:hover{transform:translateY(-5px);box-shadow:0 24px 50px -30px rgba(7,59,64,.35)}
+    .value i{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:var(--deep);color:var(--mint);margin-bottom:22px}
+    .value i svg{width:24px;height:24px}
+    .value b{display:block;font-size:1.15rem;margin-bottom:4px}
+    .value span{color:var(--muted);font-size:.95rem}
 
     /* Services bento */
     .services{background:var(--sand)}
     .head{display:flex;justify-content:space-between;align-items:end;gap:50px;margin-bottom:56px}
     .head .lead{margin:0;max-width:440px}
     .bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-    .svc{position:relative;background:#fff;border-radius:var(--r-md);padding:30px;display:flex;flex-direction:column;justify-content:space-between;min-height:250px;transition:transform .3s ease,box-shadow .3s ease;overflow:hidden}
+    .svc{position:relative;background:#fff;border-radius:var(--r-md);padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:236px;transition:transform .45s var(--ease),box-shadow .45s var(--ease);overflow:hidden}
     .svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-    .svc .ic{width:54px;height:54px;border-radius:16px;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;margin-bottom:36px}
+    .svc .ic{width:54px;height:54px;border-radius:16px;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;margin-bottom:30px;transition:transform .45s var(--ease)}
+    .svc:hover .ic{transform:rotate(-8deg) scale(1.06)}
     .svc .ic svg{width:26px;height:26px}
-    .svc h3{margin-bottom:10px}
-    .svc p{margin:0;color:var(--muted);font-size:.97rem}
+    .svc h3{margin-bottom:8px}
+    .svc p{margin:0;color:var(--muted);font-size:.96rem}
     .svc.big{grid-column:span 2;grid-row:span 2;background:var(--deep);color:#fff;padding:40px}
     .svc.big h3{font-size:2.4rem;letter-spacing:-.035em;font-weight:600}
     .svc.big p{color:#C7E3DF;font-size:1.08rem;max-width:420px}
     .svc.big .ic{background:rgba(159,231,214,.15);color:var(--mint)}
     .svc.big::after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;border:44px solid rgba(159,231,214,.08);right:-110px;top:-110px}
     .svc.wide{grid-column:span 2}
-    .svc.coral{background:var(--coral-soft)}
-    .svc.coral .ic{background:#fff;color:var(--coral)}
-    .note{font-size:.85rem;color:var(--teal);font-weight:600;margin-top:10px}
-    .cta-band{grid-column:span 2;border-radius:var(--r-md);background:linear-gradient(110deg,var(--teal) 0%,var(--teal-2) 100%);color:#fff;padding:34px 36px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:24px}
-    .cta-band h3{font-size:1.7rem}
+    .svc.pet{background:var(--coral-soft)}
+    .svc.pet .ic{background:#fff;color:#E8643C}
+    .new{position:absolute;top:22px;right:22px;padding:5px 11px;border-radius:999px;background:var(--coral);color:#2B130A;font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+    .note{font-size:.84rem;color:var(--teal);font-weight:600;margin-top:8px}
+    .cta-band{grid-column:1/-1;border-radius:var(--r-md);background:linear-gradient(110deg,var(--teal) 0%,var(--teal-2) 100%);color:#fff;padding:30px 36px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .cta-band h3{font-size:1.6rem}
     .cta-band p{margin:6px 0 0;color:#D6EFEB}
 
     /* Promise */
@@ -168,16 +241,16 @@
     .who{background:var(--deeper);color:#fff;position:relative;overflow:hidden}
     .who .lead{color:#A9CCC7}
     .who .tag{background:rgba(159,231,214,.12);color:var(--mint)}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .card{border-radius:var(--r-md);padding:34px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:background .3s,transform .3s}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{border-radius:var(--r-md);padding:30px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:background .3s,transform .45s var(--ease)}
     .card:hover{background:rgba(255,255,255,.09);transform:translateY(-4px)}
-    .card small{display:inline-block;padding:6px 12px;border-radius:999px;background:rgba(255,138,101,.15);color:var(--coral);font-weight:600;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase}
-    .card h3{font-size:1.8rem;margin:26px 0 12px}
+    .card small{display:inline-block;padding:6px 12px;border-radius:999px;background:rgba(255,138,101,.15);color:var(--coral);font-weight:600;font-size:.76rem;letter-spacing:.04em;text-transform:uppercase}
+    .card h3{font-size:1.6rem;margin:24px 0 10px}
     .card p{color:#A9CCC7;margin:0}
     .scope{margin-top:36px;padding:18px 22px;border-radius:16px;border:1px dashed rgba(159,231,214,.3);color:#A9CCC7;font-size:.92rem}
 
     /* Steps */
-    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s;position:relative}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
     .step{position:relative;padding:30px 26px 34px;border-radius:var(--r-md);background:var(--sand);counter-increment:s}
     .step::before{content:"0" counter(s);display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#fff;color:var(--teal);font-weight:700;margin-bottom:46px;box-shadow:0 8px 20px -10px rgba(7,59,64,.3)}
     .step:nth-child(4)::before{background:var(--coral);color:#2B130A}
@@ -207,9 +280,11 @@
     details:first-child{border-top:1px solid var(--line)}
     summary{list-style:none;cursor:pointer;padding:24px 0;display:flex;justify-content:space-between;gap:20px;font-weight:600;font-size:1.12rem}
     summary::-webkit-details-marker{display:none}
-    summary::after{content:"+";flex:0 0 36px;height:36px;border-radius:50%;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;font-size:1.3rem;font-weight:400;transition:transform .3s,background .3s}
+    summary::after{content:"+";flex:0 0 36px;height:36px;border-radius:50%;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;font-size:1.3rem;font-weight:400;transition:transform .4s var(--ease),background .3s}
     details[open] summary::after{transform:rotate(45deg);background:var(--coral);color:#2B130A}
     details p{margin:0 0 24px;color:var(--muted);padding-right:50px}
+    details[open] p{animation:fadeup .45s var(--ease)}
+    @keyframes fadeup{from{opacity:0;transform:translateY(-6px)}}
 
     /* Contact */
     .contact{background:var(--deeper);color:#fff;border-radius:48px 48px 0 0}
@@ -224,7 +299,9 @@
     .cc small{display:block;color:#8FB8B2;font-size:.8rem}
     .cc b{font-weight:600;font-size:1.08rem}
     .urgent{margin-top:22px;font-size:.85rem;color:#8FB8B2}
-    form{background:#fff;color:var(--ink);border-radius:var(--r-lg);padding:38px}
+    form{background:#fff;color:var(--ink);border-radius:var(--r-lg);padding:38px;transition:box-shadow .6s var(--ease)}
+    form.glow{animation:glow 1.8s var(--ease)}
+    @keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(255,138,101,0)}25%{box-shadow:0 0 0 8px rgba(255,138,101,.55)}}
     form h3{font-size:1.9rem}
     .fi{color:var(--muted);margin:8px 0 24px;font-size:.95rem}
     .fg{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -237,42 +314,57 @@
     .pn{font-size:.8rem;color:var(--muted);margin:12px 0 0}
 
     footer{background:var(--deeper);color:#8FB8B2;padding:30px 0 110px;overflow:hidden}
-    .fwm{font-size:clamp(4rem,17vw,15rem);font-weight:700;letter-spacing:-.06em;line-height:.85;color:rgba(159,231,214,.08);margin:0 0 30px;white-space:nowrap}
-    .fwm span{font-weight:300}
+    .fwm{display:flex;align-items:center;gap:clamp(12px,2vw,28px);font-size:clamp(3.4rem,13vw,12rem);font-weight:600;letter-spacing:.04em;line-height:.9;color:rgba(159,231,214,.09);margin:0 0 30px;white-space:nowrap}
+    .fwm .emblem{width:.9em;height:.9em;flex:0 0 auto}
     .frow{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding-top:24px;font-size:.92rem}
     .frow nav{display:flex;gap:20px;flex-wrap:wrap}
     .frow a{text-decoration:none}.frow a:hover{color:#fff}
     .mcta{display:none}
 
     /* Reveal */
-    .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+    .rv{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
     .rv.in{opacity:1;transform:none}
 
+    @media(max-width:1100px){.cards{grid-template-columns:1fr 1fr}.values{grid-template-columns:1fr 1fr}}
     @media(max-width:1020px){
       .links a:not(.btn),.tel{display:none}.menu{display:block}
-      .links.open{position:absolute;top:80px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch;background:#fff;border-radius:24px;padding:14px;box-shadow:var(--shadow)}
+      .links.open{position:absolute;top:80px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch;background:#fff;border-radius:24px;padding:14px;box-shadow:var(--shadow);animation:drop .35s var(--ease)}
+      @keyframes drop{from{opacity:0;transform:translateY(-8px)}}
       .links.open a:not(.btn){display:block}
       .links.open .menu{position:absolute;top:-70px;right:-10px}
-      .hero-grid,.about-grid,.promise-grid,.areas-grid,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:50px}
+      .hero-grid,.about-grid,.promise-grid,.areas-grid,.faq-grid,.contact-grid,.fx{grid-template-columns:1fr;gap:44px}
+      .fx{padding:40px}
+      .fsteps{grid-template-columns:repeat(4,1fr);gap:8px}
+      .fsteps::before,.fsteps::after{display:none}
+      .fsteps li{flex-direction:column;align-items:flex-start;gap:8px;font-size:.88rem}
+      .fsteps li small{display:none}
+      .fx-intro{margin-bottom:26px}
       .hero-media{max-width:520px}
       .bento{grid-template-columns:1fr 1fr}
-      .cards,.pillars{grid-template-columns:1fr}
       .steps{grid-template-columns:1fr 1fr}
       .head{display:block}.head .lead{margin-top:20px}
       .f1{left:-10px}.f2{right:-10px}
       .pbadge{right:16px}
+      .opts.wide{grid-template-columns:1fr 1fr}
     }
     @media(max-width:640px){
       body{font-size:16px}
       .wrap{width:calc(100% - 28px)}
       .nav{inset:10px 0 auto}
-      .nav-in{height:60px;padding:0 6px 0 14px}
-      .brand b{font-size:1.25rem}.brand svg{width:34px;height:34px}
+      .nav-in,.nav.scrolled .nav-in{height:60px;padding:0 6px 0 12px}
+      .brand b{font-size:.98rem;letter-spacing:.13em}.brand .emblem{width:36px;height:36px}
       .links .btn{display:none}.links.open .btn{display:flex;justify-content:center}
       .hero{padding:120px 0 70px}
       .stats{gap:22px}
       .section{padding:80px 0}
-      .bento,.steps{grid-template-columns:1fr}
+      .finder-sec{padding-top:80px}
+      .fx{padding:28px 20px;border-radius:30px}
+      .fsteps li{font-size:.78rem}
+      .fsteps li i{width:34px;height:34px}
+      .opts,.recs{grid-template-columns:1fr}
+      .opts.wide{grid-template-columns:1fr 1fr}
+      .stage{min-height:0}
+      .bento,.steps,.cards,.values{grid-template-columns:1fr}
       .svc.big,.svc.wide,.cta-band{grid-column:auto;grid-row:auto}
       .svc.big h3{font-size:2rem}
       .cta-band{flex-direction:column;align-items:flex-start;padding:28px}
@@ -290,20 +382,36 @@
     }
   </style>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Lorna Care","slogan":"Care that feels like home.","description":"Flexible senior support for everyday life at home.","telephone":"+1-469-345-1426","email":"Lornacare2@gmail.com","areaServed":["Dallas, Texas","Plano, Texas","Arlington, Texas"]}
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Lorna Care","slogan":"Care that feels like home.","description":"Flexible 4, 12 and 24-hour care at home: companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care.","telephone":"+1-469-345-1426","email":"Lornacare2@gmail.com","areaServed":["Dallas, Texas","Plano, Texas","Arlington, Texas"]}
   </script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to main content</a>
+  <!-- Brand emblem (house, window, person, cupped leaves), reused across the page -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="emblem" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 29 32 8l25 21"/><path d="M14 24v19c0 7 5 12 12 13"/><path d="M50 24v19c0 7-5 12-12 13"/>
+        <path d="M32 56c-9-2-14-10-12-20 8 2 12 9 12 20z"/><path d="M32 56c9-2 14-10 12-20-8 2-12 9-12 20z"/>
+      </g>
+      <g fill="currentColor">
+        <rect x="28.3" y="15.4" width="3.3" height="3.3" rx=".6"/><rect x="32.4" y="15.4" width="3.3" height="3.3" rx=".6"/>
+        <rect x="28.3" y="19.5" width="3.3" height="3.3" rx=".6"/><rect x="32.4" y="19.5" width="3.3" height="3.3" rx=".6"/>
+        <circle cx="32" cy="30.2" r="3.6"/>
+      </g>
+    </symbol>
+  </svg>
 
-  <header class="nav">
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
     <div class="wrap nav-in">
       <a class="brand" href="#home" aria-label="Lorna Care home">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14808A"/><stop offset="1" stop-color="#073B40"/></linearGradient></defs><path d="M38.84 13.21 A20 20 0 1 0 51.70 35.47" fill="none" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/><circle cx="49.3" cy="22" r="5.6" fill="#FF8A65"/><path d="M32 41.5c-5.6-3.6-8.2-6.6-8.2-9.6 0-2.4 1.8-4.1 4-4.1 1.8 0 3.2 1 4.2 2.6 1-1.6 2.4-2.6 4.2-2.6 2.2 0 4 1.7 4 4.1 0 3-2.6 6-8.2 9.6z" fill="#0D5C63"/></svg>
-        <b>lorna<span> care</span></b>
+        <svg class="emblem" aria-hidden="true"><use href="#emblem"/></svg>
+        <b>LORNA CARE</b>
       </a>
       <nav class="links" id="links" aria-label="Primary">
-        <a href="#services">Services</a><a href="#about">About</a><a href="#process">How it works</a><a href="#areas">Areas</a><a href="#faq">FAQs</a>
+        <a href="#services">Services</a><a href="#finder">Care finder</a><a href="#about">About</a><a href="#process">How it works</a><a href="#faq">FAQs</a>
         <a class="tel" href="tel:+14693451426">469-345-1426</a>
         <a class="btn btn-coral" href="#contact">Request care <span class="ar">→</span></a>
         <button class="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -321,46 +429,124 @@
       </div>
       <div class="wrap hero-grid">
         <div class="rv">
-          <span class="tag">Senior support in Dallas · Plano · Arlington</span>
+          <span class="tag">Senior & pet care in Dallas · Plano · Arlington</span>
           <h1>Care that feels <span class="light">like home.</span></h1>
-          <p class="lead">Warm, dependable everyday support for the people you love — companionship, meals, errands and home life, shaped around <em>their</em> routine, not a one-size-fits-all schedule.</p>
+          <p class="lead">Care you can trust, comfort they deserve. Companionship, personal care, meals, errands and a tidy home — and a little love for the pets, too — in flexible 4, 12 or 24-hour blocks.</p>
           <div class="hero-actions">
-            <a class="btn btn-coral" href="#contact">Talk with Elizabeth <span class="ar">→</span></a>
-            <a class="btn btn-ghost" href="#services">Explore services</a>
+            <a class="btn btn-coral" href="#finder">Find the right care <span class="ar">→</span></a>
+            <a class="btn btn-ghost" href="#contact">Talk with Elizabeth</a>
           </div>
           <div class="stats">
-            <div class="stat"><b>4–12 hr</b><span>Flexible care blocks</span></div>
+            <div class="stat"><b>4 · 12 · 24<small>hr</small></b><span>Flexible care blocks</span></div>
+            <div class="stat"><b>8</b><span>Ways we help</span></div>
             <div class="stat"><b>3 cities</b><span>Local across DFW</span></div>
-            <div class="stat"><b>1 call</b><span>To get started</span></div>
           </div>
         </div>
         <div class="hero-media rv">
           <div class="hero-img"><img src="assets/lorna_care_hero.jpg" alt="A caring hand offering a warm cup of tea to an older adult at home" width="1536" height="1024"></div>
-          <div class="float f1"><i>♥</i><div><b>Start with a conversation</b><small>No forms, no pressure.</small></div></div>
-          <div class="float f2"><i>☀</i><div><b>Affordable rates</b><small>Confirmed up front.</small></div></div>
+          <div class="float f1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></i><div><b>Compassion in every moment</b><small>Start with a simple conversation.</small></div></div>
+          <div class="float f2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><b>4, 12 or 24 hours</b><small>Affordable rates, confirmed up front.</small></div></div>
         </div>
       </div>
     </section>
 
     <div class="marquee" aria-hidden="true"><div class="track">
-      <span>Companion care</span><span>Meal preparation</span><span>Errands</span><span>Prescription pickup</span><span>Light housekeeping</span><span>Personal routine support</span>
-      <span>Companion care</span><span>Meal preparation</span><span>Errands</span><span>Prescription pickup</span><span>Light housekeeping</span><span>Personal routine support</span>
+      <span>Companion care</span><span>Personal care</span><span>Senior care</span><span>Meal prep</span><span>Errands</span><span>Meds pick-up</span><span>Light housekeeping</span><span>Pet care</span>
+      <span>Companion care</span><span>Personal care</span><span>Senior care</span><span>Meal prep</span><span>Errands</span><span>Meds pick-up</span><span>Light housekeeping</span><span>Pet care</span>
     </div></div>
+
+    <!-- CARE FINDER -->
+    <section class="section finder-sec" id="finder">
+      <div class="wrap">
+        <div class="fx rv">
+          <div>
+            <span class="tag">Care finder</span>
+            <h2>The right care,<br><span class="light">in four taps.</span></h2>
+            <p class="fx-intro">Answer four quick questions and we’ll put together a starting plan you can send straight to Elizabeth.</p>
+            <ol class="fsteps" id="fsteps">
+              <li class="active"><i>1</i><div>Who it’s for<small>Yourself, family — or a pet</small></div></li>
+              <li><i>2</i><div>What would help<small>Pick as many as you like</small></div></li>
+              <li><i>3</i><div>How much time<small>4, 12 or 24 hours</small></div></li>
+              <li><i>4</i><div>Where<small>Dallas, Plano or Arlington</small></div></li>
+            </ol>
+          </div>
+
+          <div class="stage" id="stage" aria-live="polite">
+            <!-- Step 1 -->
+            <div class="panel" data-step="0">
+              <p class="q">Who are you finding care for?</p>
+              <p class="qh">Choose one.</p>
+              <div class="opts" data-key="who" data-single>
+                <button class="opt" type="button" aria-pressed="false" data-v="Myself" data-rel="Myself"><span class="oi" data-icon="user"></span><span><b>Myself</b><small>Support to stay independent</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="A parent" data-rel="Parent"><span class="oi" data-icon="heart"></span><span><b>A parent</b><small>Mom, dad or in-law</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="My spouse or partner" data-rel="Spouse or partner"><span class="oi" data-icon="users"></span><span><b>Spouse or partner</b><small>Extra help at home</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="A loved one" data-rel="Relative or friend"><span class="oi" data-icon="home"></span><span><b>Another loved one</b><small>Relative or friend</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="My pet" data-rel="Pet care only" data-pre="pet"><span class="oi" data-icon="paw"></span><span><b>My pet</b><small>Feeding, walks and company</small></span></button>
+              </div>
+              <div class="fnav"><button class="back" type="button" disabled>← Back</button><span class="hint">Tap an answer to continue</span></div>
+            </div>
+            <!-- Step 2 -->
+            <div class="panel" data-step="1" hidden>
+              <p class="q">What would make the day easier?</p>
+              <p class="qh">Pick everything that applies.</p>
+              <div class="opts" data-key="needs" id="needOpts"></div>
+              <div class="fnav"><button class="back" type="button">← Back</button><button class="btn btn-coral next" type="button" disabled>Next <span class="ar">→</span></button></div>
+            </div>
+            <!-- Step 3 -->
+            <div class="panel" data-step="2" hidden>
+              <p class="q">How much time would help?</p>
+              <p class="qh">Care comes in flexible blocks — you can change it later.</p>
+              <div class="opts wide" data-key="hours" data-single>
+                <button class="opt" type="button" aria-pressed="false" data-v="4 hours" data-block="4 hours"><span class="oi">4h</span><span><b>4 hours</b><small>A helping hand for part of the day</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="12 hours" data-block="12 hours"><span class="oi">12h</span><span><b>12 hours</b><small>Day or overnight support</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="24 hours" data-block="24 hours"><span class="oi">24h</span><span><b>24 hours</b><small>Round-the-clock presence</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="Not sure yet" data-block="Not sure yet"><span class="oi">?</span><span><b>Not sure yet</b><small>We’ll help you decide</small></span></button>
+              </div>
+              <div class="fnav"><button class="back" type="button">← Back</button><span class="hint">Tap an answer to continue</span></div>
+            </div>
+            <!-- Step 4 -->
+            <div class="panel" data-step="3" hidden>
+              <p class="q">Where is care needed?</p>
+              <p class="qh">We currently serve three DFW communities.</p>
+              <div class="opts" data-key="city" data-single>
+                <button class="opt" type="button" aria-pressed="false" data-v="Dallas"><span class="oi" data-icon="pin"></span><span><b>Dallas</b></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="Plano"><span class="oi" data-icon="pin"></span><span><b>Plano</b></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="Arlington"><span class="oi" data-icon="pin"></span><span><b>Arlington</b></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="Other / nearby"><span class="oi" data-icon="pin"></span><span><b>Somewhere nearby</b><small>Call to check availability</small></span></button>
+              </div>
+              <div class="fnav"><button class="back" type="button">← Back</button><span class="hint">Tap an answer to see your plan</span></div>
+            </div>
+            <!-- Result -->
+            <div class="panel" data-step="4" hidden>
+              <div class="plan-head"><svg class="emblem" aria-hidden="true"><use href="#emblem"/></svg><div><p class="q" style="margin:0">Your care plan is ready</p><span class="hint">A starting point — Elizabeth will tailor it with you.</span></div></div>
+              <div class="chips-row" id="planChips"></div>
+              <div class="recs" id="recs"></div>
+              <div class="plan-actions">
+                <button class="btn btn-coral" type="button" id="sendPlan">Send my plan to Elizabeth <span class="ar">→</span></button>
+                <a class="btn btn-ghost" href="tel:+14693451426">Call 469-345-1426</a>
+                <button class="restart" type="button" id="restart">Start over</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- ABOUT -->
     <section class="section" id="about">
       <div class="wrap">
         <div class="about-grid">
-          <div class="rv"><span class="tag">A more personal kind of support</span><h2>Care begins<br><span class="light">with listening.</span></h2></div>
+          <div class="rv"><span class="tag">About Lorna Care</span><h2>Care you can trust.<br><span class="light">Comfort they deserve.</span></h2></div>
           <div class="rv">
-            <p class="quote">“The right help should fit naturally into a person’s day. We learn the routines and little things that matter — then <b>shape support around them</b>, protecting dignity and independence.”</p>
-            <div class="sig"><span class="av">EK</span><div><b>Elizabeth Kisio</b><span>Founder · Senior Care Service Provider</span></div></div>
+            <p class="quote">“The right help should fit naturally into a person’s day. We learn the routines and little things that matter — then <b>shape care around them</b>, protecting dignity and independence.”</p>
+            <div class="sig"><span class="av">EK</span><div><b>Elizabeth Kisio</b><span>Founder · Group Home & Residential Care Provider</span></div></div>
           </div>
         </div>
-        <div class="pillars">
-          <div class="pillar rv"><em>01</em><b>Built around your routine</b><span>Your preferences, pace and priorities come first.</span></div>
-          <div class="pillar rv"><em>02</em><b>Direct, personal contact</b><span>Talk straight to Elizabeth — no call centres.</span></div>
-          <div class="pillar rv"><em>03</em><b>Close to home</b><span>Serving families in Dallas, Plano and Arlington.</span></div>
+        <div class="values">
+          <div class="value rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></i><b>Compassion</b><span>We care with heart.</span></div>
+          <div class="value rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-6h6v6"/></svg></i><b>Comfort</b><span>A place to feel at home.</span></div>
+          <div class="value rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg></i><b>Trust</b><span>Reliable care you can count on.</span></div>
+          <div class="value rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="3"/><path d="M16 14.2a5.5 5.5 0 0 1 6 5.8"/></svg></i><b>Community</b><span>Together, we thrive.</span></div>
         </div>
       </div>
     </section>
@@ -368,33 +554,20 @@
     <!-- SERVICES -->
     <section class="section services" id="services">
       <div class="wrap">
-        <div class="head rv"><div><span class="tag">Services</span><h2>Practical help.<br><span class="light">Human connection.</span></h2></div><p class="lead">Pick what fits today. We confirm the exact scope, schedule and availability before care begins.</p></div>
+        <div class="head rv"><div><span class="tag">Services rendered</span><h2>Practical help.<br><span class="light">Human connection.</span></h2></div><p class="lead">Eight ways we help at home. We confirm the exact scope, schedule and availability before care begins.</p></div>
         <div class="bento">
           <article class="svc big rv">
-            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20l1.2-5.1A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg></div>
+            <div class="ic" data-icon="chat"></div>
             <div><h3>Companion care</h3><p>Conversation, shared activities and a reassuring presence that make the day feel connected — the heart of everything we do.</p></div>
           </article>
-          <article class="svc rv">
-            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-            <div><h3>Personal routine</h3><p>Respectful help with everyday routines, based on comfort and the agreed plan.</p></div>
-          </article>
-          <article class="svc rv">
-            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M8 8c0-1.4 1-1.8 1-3.2M12 8c0-1.4 1-1.8 1-3.2M16 8c0-1.4 1-1.8 1-3.2"/></svg></div>
-            <div><h3>Meal preparation</h3><p>Simple, comfortable meals and a steady mealtime routine at home.</p></div>
-          </article>
-          <article class="svc rv">
-            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div>
-            <div><h3>Errands</h3><p>Essential shopping and everyday errands, so nothing important is left undone.</p></div>
-          </article>
-          <article class="svc coral rv">
-            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3.5a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7-7z"/><path d="M7 7l7 7"/></svg></div>
-            <div><h3>Prescription pickup</h3><p>Pharmacy pickups and related necessities.</p><p class="note">Does not include medication administration.</p></div>
-          </article>
-          <article class="svc wide rv">
-            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-6h6v6"/></svg></div>
-            <div><h3>Light housekeeping</h3><p>Light household help for a tidy, comfortable living space and an easier daily routine.</p></div>
-          </article>
-          <div class="cta-band rv"><div><h3>Not sure which service fits?</h3><p>Describe the day-to-day challenge — we’ll help you find a practical starting point.</p></div><a class="btn btn-coral" href="#contact">Discuss your needs <span class="ar">→</span></a></div>
+          <article class="svc rv"><div class="ic" data-icon="user"></div><div><h3>Personal care</h3><p>Respectful help with everyday personal routines, at a comfortable pace.</p></div></article>
+          <article class="svc rv"><div class="ic" data-icon="heart"></div><div><h3>Senior care</h3><p>Steady, all-round support so older adults can keep living well at home.</p></div></article>
+          <article class="svc rv"><div class="ic" data-icon="meal"></div><div><h3>Meal prep</h3><p>Simple, comfortable meals and a regular mealtime routine.</p></div></article>
+          <article class="svc rv"><div class="ic" data-icon="bag"></div><div><h3>Errands</h3><p>Shopping and everyday errands, so nothing important is left undone.</p></div></article>
+          <article class="svc rv"><div class="ic" data-icon="pill"></div><div><h3>Meds pick-up</h3><p>Pharmacy pickups and related necessities.</p><p class="note">Pickup only — no medication administration.</p></div></article>
+          <article class="svc rv"><div class="ic" data-icon="home"></div><div><h3>Light housekeeping</h3><p>Light household help for a tidy, comfortable home.</p></div></article>
+          <article class="svc wide pet rv"><span class="new">New</span><div class="ic" data-icon="paw"></div><div><h3>Pet care</h3><p>Feeding, walks, fresh water and good company for the pets who are part of the family — great alongside care for their owner.</p></div></article>
+          <div class="cta-band rv"><div><h3>Not sure which service fits?</h3><p>Answer four quick questions and get a starting care plan in seconds.</p></div><a class="btn btn-coral" href="#finder">Open the care finder <span class="ar">→</span></a></div>
         </div>
       </div>
     </section>
@@ -420,13 +593,14 @@
     <!-- WHO -->
     <section class="section who">
       <div class="wrap">
-        <div class="head rv"><div><span class="tag">Who we support</span><h2>A little help changes<br><span class="light" style="color:var(--mint)">the whole day.</span></h2></div><p class="lead">For older adults who want to stay at home while everyday routines get harder to manage alone.</p></div>
+        <div class="head rv"><div><span class="tag">Who we support</span><h2>A little help changes<br><span class="light" style="color:var(--mint)">the whole day.</span></h2></div><p class="lead">For older adults who want to stay at home, the families who love them — and the pets who keep them company.</p></div>
         <div class="cards">
           <article class="card rv"><small>Older adults</small><h3>Stay connected</h3><p>Conversation, shared activities and reliable support with the rhythm of daily life.</p></article>
           <article class="card rv"><small>Nearby families</small><h3>Add dependable help</h3><p>Cover the hours when work, distance or other responsibilities make it hard to be there.</p></article>
           <article class="card rv"><small>Long-distance families</small><h3>A local connection</h3><p>Start with a clear care conversation and an agreed family contact for updates.</p></article>
+          <article class="card rv"><small>Pet owners</small><h3>Happy pets</h3><p>Feeding, walks and company when life gets busy — or alongside care for their owner.</p></article>
         </div>
-        <p class="scope">Lorna Care provides everyday senior support — not emergency, nursing or medical care. Please call to confirm whether the support you need is within scope.</p>
+        <p class="scope">Lorna Care provides everyday home care — not emergency, nursing or medical care. Please call to confirm whether the support you need is within scope.</p>
       </div>
     </section>
 
@@ -437,8 +611,8 @@
         <div class="steps">
           <div class="step rv"><h3>Tell us what you need</h3><p>Who needs support, where they live and which parts of the day feel hardest.</p></div>
           <div class="step rv"><h3>Talk through the routine</h3><p>Preferences, tasks, timing and the best family contact.</p></div>
-          <div class="step rv"><h3>Confirm the plan</h3><p>Agree on scope, a 4–12 hour schedule, rate and start date, subject to availability.</p></div>
-          <div class="step rv"><h3>Begin support</h3><p>Care begins as agreed, with adjustments discussed as needs change.</p></div>
+          <div class="step rv"><h3>Confirm the plan</h3><p>Agree on scope, a 4, 12 or 24-hour schedule, rate and start date, subject to availability.</p></div>
+          <div class="step rv"><h3>Begin care</h3><p>Care begins as agreed, with adjustments discussed as needs change.</p></div>
         </div>
       </div>
     </section>
@@ -466,12 +640,13 @@
       <div class="wrap faq-grid">
         <div class="rv"><span class="tag">FAQs</span><h2>Good questions.<br><span class="light">Straight answers.</span></h2><p class="lead" style="margin-top:22px">Still wondering? Call Elizabeth at <a href="tel:+14693451426" style="color:var(--teal);font-weight:600">469-345-1426</a>.</p></div>
         <div class="rv">
-          <details><summary>What kind of support does Lorna Care provide?</summary><p>Companion care, personal routine support, meal preparation, errands, prescription pickup and light housekeeping. Exact tasks are discussed and confirmed before service begins.</p></details>
-          <details><summary>How long is each care visit?</summary><p>Care is offered in flexible blocks from 4 to 12 hours, subject to availability and the agreed care arrangement.</p></details>
-          <details><summary>Do you provide nursing or medical services?</summary><p>No nursing or medical services are offered on this website. Prescription pickup does not include medication administration. Please call to confirm whether a requested task is within scope.</p></details>
+          <details><summary>What services does Lorna Care provide?</summary><p>Companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care. Exact tasks are discussed and confirmed before care begins.</p></details>
+          <details><summary>How long is each care visit?</summary><p>Care comes in flexible 4, 12 or 24-hour blocks, subject to availability and the agreed care arrangement.</p></details>
+          <details><summary>Do you look after pets?</summary><p>Yes. Pet care covers feeding, fresh water, walks and company — on its own or alongside care for the pet’s owner. Let us know about the pet when you call.</p></details>
+          <details><summary>Do you provide nursing or medical services?</summary><p>No nursing or medical services are offered on this website. Meds pick-up does not include medication administration. Please call to confirm whether a requested task is within scope.</p></details>
           <details><summary>How much does care cost?</summary><p>Lorna Care offers affordable rates. Your exact rate is confirmed after discussing the support, location and schedule you need.</p></details>
           <details><summary>Where is service available?</summary><p>Dallas, Plano and Arlington, Texas. Availability varies by address and requested hours, so please call before making plans.</p></details>
-          <details><summary>How do I get started?</summary><p>Call Elizabeth at 469-345-1426, email Lornacare2@gmail.com or use the request form below. Share your city, the help needed, preferred schedule and desired start date.</p></details>
+          <details><summary>How do I get started?</summary><p>Use the care finder above, call Elizabeth at 469-345-1426, email Lornacare2@gmail.com or use the request form below.</p></details>
         </div>
       </div>
     </section>
@@ -486,6 +661,7 @@
           <div class="cc">
             <a href="tel:+14693451426"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><div><small>Call</small><b>469-345-1426</b></div></a>
             <a href="mailto:Lornacare2@gmail.com"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i><div><small>Email</small><b>Lornacare2@gmail.com</b></div></a>
+            <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><small>Flexible hours</small><b>4 hrs · 12 hrs · 24 hrs</b></div></div>
             <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></i><div><small>Service area</small><b>Dallas · Plano · Arlington</b></div></div>
           </div>
           <p class="urgent">Lorna Care is not an emergency service. For a medical emergency, call 911.</p>
@@ -498,10 +674,11 @@
             <div class="f"><label for="phone">Best phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
             <div class="f"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email"></div>
             <div class="f"><label for="city">City</label><select id="city" name="city" required><option value="">Choose one</option><option>Dallas</option><option>Plano</option><option>Arlington</option><option>Other / nearby</option></select></div>
-            <div class="f"><label for="relationship">Who needs support?</label><select id="relationship" name="relationship"><option>Myself</option><option>Parent</option><option>Spouse or partner</option><option>Relative or friend</option><option>Other</option></select></div>
+            <div class="f"><label for="relationship">Who needs care?</label><select id="relationship" name="relationship"><option>Myself</option><option>Parent</option><option>Spouse or partner</option><option>Relative or friend</option><option>Pet care only</option><option>Other</option></select></div>
+            <div class="f"><label for="block">Care block</label><select id="block" name="block"><option>Not sure yet</option><option>4 hours</option><option>12 hours</option><option>24 hours</option></select></div>
+            <div class="f"><label for="service">What care are you looking for?</label><select id="service" name="service"><option>Not sure yet</option><option>Companion care</option><option>Personal care</option><option>Senior care</option><option>Meal prep</option><option>Errands</option><option>Meds pick-up</option><option>Light housekeeping</option><option>Pet care</option><option>A combination of services</option></select></div>
             <div class="f"><label for="start">When is help needed?</label><select id="start" name="start"><option>As soon as available</option><option>Within 1–2 weeks</option><option>Within a month</option><option>Planning ahead</option></select></div>
-            <div class="f full"><label for="service">What support are you looking for?</label><select id="service" name="service"><option>Not sure yet</option><option>Companion care</option><option>Personal routine support</option><option>Meal preparation</option><option>Errands</option><option>Prescription pickup</option><option>Light housekeeping</option><option>A combination of services</option></select></div>
-            <div class="f full"><label for="message">Routine, preferred hours and anything important</label><textarea id="message" name="message" placeholder="e.g. My mother lives in Plano and would enjoy company, lunch prep and light housekeeping two afternoons a week."></textarea></div>
+            <div class="f full"><label for="message">Routine, preferred hours and anything important</label><textarea id="message" name="message" placeholder="e.g. My mother lives in Plano and would enjoy company, lunch prep and a walk for her dog, three afternoons a week."></textarea></div>
           </div>
           <button class="btn btn-coral" type="submit">Prepare my care request <span class="ar">→</span></button>
           <p class="pn">Please don’t include diagnoses, insurance numbers or other sensitive medical information in this form.</p>
@@ -512,32 +689,186 @@
 
   <footer>
     <div class="wrap">
-      <p class="fwm" aria-hidden="true">lorna<span>care</span></p>
+      <p class="fwm" aria-hidden="true"><svg class="emblem"><use href="#emblem"/></svg>LORNA CARE</p>
       <div class="frow">
         <span>Care that feels like home.</span>
-        <nav aria-label="Footer"><a href="#services">Services</a><a href="#process">How it works</a><a href="#areas">Areas</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+        <nav aria-label="Footer"><a href="#services">Services</a><a href="#finder">Care finder</a><a href="#process">How it works</a><a href="#areas">Areas</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
         <span>© <span id="year"></span> Lorna Care</span>
       </div>
     </div>
   </footer>
 
-  <div class="mcta"><a class="btn btn-dark" href="tel:+14693451426">Call now</a><a class="btn btn-coral" href="#contact">Request care</a></div>
+  <div class="mcta"><a class="btn btn-dark" href="tel:+14693451426">Call now</a><a class="btn btn-coral" href="#finder">Find care</a></div>
 
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const menu = document.querySelector('.menu'), links = document.getElementById('links');
+  (() => {
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const EASE = 'cubic-bezier(.2,.7,.2,1)';
+    const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+    $('#year').textContent = new Date().getFullYear();
+
+    /* ---------- Icons (single source for services + finder) ---------- */
+    const P = {
+      chat: '<path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20l1.2-5.1A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/>',
+      user: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+      users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="3"/><path d="M16 14.2a5.5 5.5 0 0 1 6 5.8"/>',
+      heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+      meal: '<path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M8 8c0-1.4 1-1.8 1-3.2M12 8c0-1.4 1-1.8 1-3.2M16 8c0-1.4 1-1.8 1-3.2"/>',
+      bag: '<path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+      pill: '<path d="M10.5 3.5a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7-7z"/><path d="M7 7l7 7"/>',
+      home: '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-6h6v6"/>',
+      paw: '<circle cx="6.5" cy="10.5" r="1.9"/><circle cx="10" cy="6.2" r="1.9"/><circle cx="14.5" cy="6.2" r="1.9"/><circle cx="18" cy="10.5" r="1.9"/><path d="M8 17.6c0-2.6 2-5.3 4.2-5.3s4.3 2.7 4.3 5.3c0 1.7-1.4 2.6-2.9 2.3-.6-.1-.9-.6-1.4-.6s-.8.5-1.4.6C9.3 20.2 8 19.3 8 17.6z"/>',
+      pin: '<path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>'
+    };
+    const icon = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[k]}</svg>`;
+    $$('[data-icon]').forEach(el => el.innerHTML = icon(el.dataset.icon));
+
+    /* ---------- Services catalogue ---------- */
+    const SERVICES = {
+      companion: { name: 'Companion care', ic: 'chat', ask: 'Company & conversation', why: 'Conversation, activities and a reassuring presence.' },
+      personal:  { name: 'Personal care', ic: 'user', ask: 'Help with personal routines', why: 'Respectful help with everyday routines.' },
+      senior:    { name: 'Senior care', ic: 'heart', ask: 'All-round support at home', why: 'Steady support to keep living well at home.' },
+      meal:      { name: 'Meal prep', ic: 'meal', ask: 'Meals made at home', why: 'Simple, comfortable meals on a regular routine.' },
+      errands:   { name: 'Errands', ic: 'bag', ask: 'Shopping & errands', why: 'Shopping and everyday tasks taken care of.' },
+      meds:      { name: 'Meds pick-up', ic: 'pill', ask: 'Picking up prescriptions', why: 'Pharmacy pickups (no administration).' },
+      house:     { name: 'Light housekeeping', ic: 'home', ask: 'A tidier home', why: 'Light help for a tidy, comfortable home.' },
+      pet:       { name: 'Pet care', ic: 'paw', ask: 'Looking after a pet', why: 'Feeding, walks and company for the pets.' }
+    };
+    $('#needOpts').innerHTML = Object.entries(SERVICES).map(([k, s]) =>
+      `<button class="opt" type="button" aria-pressed="false" data-v="${k}"><span class="oi">${icon(s.ic)}</span><span><b>${s.ask}</b><small>${s.name}</small></span></button>`).join('');
+
+    /* ---------- Care Finder ---------- */
+    const stage = $('#stage'), panels = $$('.panel', stage), stepList = $('#fsteps'), stepLis = $$('li', stepList);
+    const state = { who: null, needs: new Set(), hours: null, city: null };
+    let cur = 0;
+
+    function updateSteps() {
+      stepLis.forEach((li, i) => { li.classList.toggle('active', i === cur); li.classList.toggle('done', i < cur); });
+      stepList.style.setProperty('--rail', stepLis[Math.min(cur, 3)].offsetTop + 'px');
+    }
+    function animateIn(panel, dir) {
+      if (reduce) return;
+      panel.animate([{ opacity: 0, transform: `translateX(${dir * 36}px)` }, { opacity: 1, transform: 'none' }], { duration: 480, easing: EASE });
+      $$('.opt, .rec, .pchip', panel).forEach((el, i) =>
+        el.animate([{ opacity: 0, transform: 'translateY(14px) scale(.98)' }, { opacity: 1, transform: 'none' }], { duration: 520, delay: 60 + i * 55, easing: EASE, fill: 'backwards' }));
+    }
+    let busy = false;
+    function go(to) {
+      if (busy || to === cur || to < 0 || to >= panels.length) return;
+      busy = true;
+      const dir = to > cur ? 1 : -1, from = panels[cur], next = panels[to];
+      const h0 = stage.offsetHeight;
+      const swap = () => {
+        from.hidden = true; next.hidden = false; cur = to; updateSteps(); busy = false;
+        if (!reduce) { const h1 = stage.offsetHeight; stage.animate([{ height: h0 + 'px' }, { height: h1 + 'px' }], { duration: 420, easing: EASE }); }
+        animateIn(next, dir);
+        const top = stage.getBoundingClientRect().top;
+        if (top < 70) scrollBy({ top: top - 90, behavior: reduce ? 'auto' : 'smooth' });
+        const first = $('.opt[aria-pressed="true"], .opt, #sendPlan', next); if (first) first.focus({ preventScroll: true });
+        if (to === 4) burst();
+      };
+      if (reduce) return swap();
+      from.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: `translateX(${-dir * 36}px)` }], { duration: 240, easing: 'ease-in' }).onfinish = swap;
+    }
+
+    $$('.opts', stage).forEach(group => {
+      const key = group.dataset.key, single = group.hasAttribute('data-single');
+      group.addEventListener('click', e => {
+        const b = e.target.closest('.opt'); if (!b) return;
+        if (single) {
+          $$('.opt', group).forEach(o => o.setAttribute('aria-pressed', o === b));
+          state[key] = b.dataset.v;
+          if (key === 'who') {
+            state.rel = b.dataset.rel;
+            if (b.dataset.pre === 'pet' && !state.needs.has('pet')) { state.needs.add('pet'); syncNeeds(); }
+          }
+          if (key === 'hours') state.block = b.dataset.block;
+          if (key === 'city') buildPlan();
+          const target = +group.closest('.panel').dataset.step + 1;
+          setTimeout(() => go(target), reduce ? 0 : 320);
+        } else {
+          const on = b.getAttribute('aria-pressed') !== 'true';
+          b.setAttribute('aria-pressed', on);
+          on ? state.needs.add(b.dataset.v) : state.needs.delete(b.dataset.v);
+          syncNeeds();
+        }
+      });
+    });
+    function syncNeeds() {
+      $$('#needOpts .opt').forEach(o => o.setAttribute('aria-pressed', state.needs.has(o.dataset.v)));
+      $('.panel[data-step="1"] .next').disabled = state.needs.size === 0;
+    }
+    $('.panel[data-step="1"] .next').addEventListener('click', () => go(2));
+    $$('.back', stage).forEach(b => b.addEventListener('click', () => go(cur - 1)));
+
+    function buildPlan() {
+      const picked = [...state.needs].map(k => SERVICES[k]);
+      $('#planChips').innerHTML = [`For: ${state.who}`, state.hours, state.city].map((t, i) => `<span class="pchip${i === 1 ? ' c' : ''}">${t}</span>`).join('');
+      $('#recs').innerHTML = picked.map(s => `<div class="rec"><span class="oi">${icon(s.ic)}</span><div><b>${s.name}</b><small>${s.why}</small></div></div>`).join('');
+    }
+    function burst() {
+      if (reduce) return;
+      const r = stage.getBoundingClientRect(), cx = r.width / 2, cy = 60;
+      const colors = ['#FF8A65', '#9FE7D6', '#14808A', '#FFE6DB'];
+      for (let i = 0; i < 26; i++) {
+        const s = document.createElement('span'); s.className = 'spark';
+        s.style.left = cx + 'px'; s.style.top = cy + 'px'; s.style.background = colors[i % 4];
+        stage.appendChild(s);
+        const a = Math.random() * Math.PI * 2, d = 80 + Math.random() * 160;
+        s.animate([{ transform: 'translate(-50%,-50%) scale(1)', opacity: 1 },
+                   { transform: `translate(calc(-50% + ${Math.cos(a) * d}px), calc(-50% + ${Math.sin(a) * d + 40}px)) scale(.2)`, opacity: 0 }],
+                  { duration: 900 + Math.random() * 500, easing: 'cubic-bezier(.1,.7,.3,1)' }).onfinish = () => s.remove();
+      }
+    }
+    $('#restart').addEventListener('click', () => {
+      Object.assign(state, { who: null, hours: null, city: null, rel: null, block: null }); state.needs.clear();
+      $$('.opt', stage).forEach(o => o.setAttribute('aria-pressed', 'false')); syncNeeds();
+      go(0);
+    });
+    $('#sendPlan').addEventListener('click', () => {
+      const names = [...state.needs].map(k => SERVICES[k].name);
+      const setSel = (id, v) => { const s = $('#' + id); if ([...s.options].some(o => o.value === v || o.text === v)) s.value = v; };
+      setSel('relationship', state.rel); setSel('block', state.block); setSel('city', state.city);
+      setSel('service', names.length === 1 ? names[0] : 'A combination of services');
+      $('#message').value = `Care finder plan\n• For: ${state.who}\n• Services: ${names.join(', ')}\n• Care block: ${state.hours}\n• City: ${state.city}\n\nAnything else we should know: `;
+      const form = $('#careForm');
+      form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      form.classList.remove('glow'); void form.offsetWidth; form.classList.add('glow');
+      setTimeout(() => $('#name').focus({ preventScroll: true }), reduce ? 0 : 700);
+    });
+    updateSteps();
+
+    /* ---------- Nav: hamburger, scrolled state, active link, progress ---------- */
+    const nav = $('#nav'), menu = $('.menu'), links = $('#links'), bar = $('.progress');
     const setMenu = o => { links.classList.toggle('open', o); menu.setAttribute('aria-expanded', o); menu.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); };
     menu.addEventListener('click', () => setMenu(!links.classList.contains('open')));
-    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    $$('a', links).forEach(a => a.addEventListener('click', () => setMenu(false)));
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && links.classList.contains('open')) { setMenu(false); menu.focus(); } });
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
-    document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
-    document.getElementById('careForm').addEventListener('submit', function (e) {
+    let ticking = false;
+    const onScroll = () => {
+      const h = document.documentElement, p = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+      bar.style.transform = `scaleX(${p})`; nav.classList.toggle('scrolled', h.scrollTop > 40); ticking = false;
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+    onScroll();
+    const navLinks = $$('.links a[href^="#"]:not(.btn)');
+    const so = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    $$('main section[id]').forEach(s => so.observe(s));
+
+    /* ---------- Reveal on scroll (staggered) ---------- */
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+    $$('.rv').forEach(el => { const sib = [...el.parentElement.children].filter(c => c.classList.contains('rv')); el.style.transitionDelay = Math.min(sib.indexOf(el), 5) * 80 + 'ms'; io.observe(el); });
+
+    /* ---------- Request form → email ---------- */
+    $('#careForm').addEventListener('submit', function (e) {
       e.preventDefault(); const f = new FormData(this);
       const subject = 'Lorna Care request from ' + (f.get('name') || 'website visitor');
-      const body = ['Name: ' + f.get('name'), 'Phone: ' + f.get('phone'), 'Email: ' + (f.get('email') || 'Not provided'), 'City: ' + f.get('city'), 'Support is for: ' + f.get('relationship'), 'Preferred timing: ' + f.get('start'), 'Service interest: ' + f.get('service'), '', 'Additional details:', f.get('message') || 'Not provided'].join('\n');
-      window.location.href = 'mailto:Lornacare2@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      const body = ['Name: ' + f.get('name'), 'Phone: ' + f.get('phone'), 'Email: ' + (f.get('email') || 'Not provided'), 'City: ' + f.get('city'), 'Care is for: ' + f.get('relationship'), 'Care block: ' + f.get('block'), 'Service interest: ' + f.get('service'), 'Preferred timing: ' + f.get('start'), '', 'Additional details:', f.get('message') || 'Not provided'].join('\n');
+      location.href = 'mailto:Lornacare2@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
+  })();
   </script>
 </body>
 </html>

@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 72" role="img" aria-label="Lorna Care">
-  <defs>
-    <linearGradient id="lc-g2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#14808A"/>
-      <stop offset="1" stop-color="#073B40"/>
-    </linearGradient>
-    <style>@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;700&amp;display=swap');</style>
-  </defs>
-  <g transform="translate(4 4)">
-    <path d="M38.84 13.21 A20 20 0 1 0 51.70 35.47" fill="none" stroke="url(#lc-g2)" stroke-width="9" stroke-linecap="round"/>
-    <circle cx="49.3" cy="22" r="5.6" fill="#FF8A65"/>
-    <path d="M32 41.5c-5.6-3.6-8.2-6.6-8.2-9.6 0-2.4 1.8-4.1 4-4.1 1.8 0 3.2 1 4.2 2.6 1-1.6 2.4-2.6 4.2-2.6 2.2 0 4 1.7 4 4.1 0 3-2.6 6-8.2 9.6z" fill="#0D5C63"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 76" role="img" aria-label="Lorna Care">
+  <defs><style>@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&amp;display=swap');</style></defs>
+  <g transform="translate(4 6)">
+    <g fill="none" stroke="#0D5C63" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 29 32 8l25 21"/><path d="M14 24v19c0 7 5 12 12 13"/><path d="M50 24v19c0 7-5 12-12 13"/>
+      <path d="M32 56c-9-2-14-10-12-20 8 2 12 9 12 20z"/><path d="M32 56c9-2 14-10 12-20-8 2-12 9-12 20z"/>
+    </g>
+    <g fill="#0D5C63">
+      <rect x="28.3" y="15.4" width="3.3" height="3.3" rx=".6"/><rect x="32.4" y="15.4" width="3.3" height="3.3" rx=".6"/>
+      <rect x="28.3" y="19.5" width="3.3" height="3.3" rx=".6"/><rect x="32.4" y="19.5" width="3.3" height="3.3" rx=".6"/>
+      <circle cx="32" cy="30.2" r="3.6"/>
+    </g>
   </g>
-  <text x="76" y="46" font-family="Outfit, sans-serif" font-size="36" letter-spacing="-1" fill="#0E2A2B"><tspan font-weight="700">lorna</tspan><tspan font-weight="300" fill="#0D5C63"> care</tspan></text>
-  <text x="78" y="64" font-family="Outfit, sans-serif" font-size="9.5" font-weight="500" letter-spacing="2.6" fill="#5B7273">CARE THAT FEELS LIKE HOME</text>
+  <text x="80" y="44" font-family="Outfit, sans-serif" font-size="30" font-weight="600" letter-spacing="4.5" fill="#0E2A2B">LORNA CARE</text>
+  <text x="81" y="63" font-family="Outfit, sans-serif" font-size="9.5" font-weight="500" letter-spacing="3" fill="#5B7273">CARE THAT FEELS LIKE HOME</text>
 </svg>
