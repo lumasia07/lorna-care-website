@@ -1,0 +1,213 @@
+{
+  "services": [
+    {
+      "slug": "companion-care", "name": "Companion care", "icon": "chat",
+      "title": "Companion Care for Seniors in Dallas-Fort Worth | Lorna Care",
+      "description": "Companion care for older adults at home across Dallas-Fort Worth: conversation, shared activities and a reassuring presence in flexible 4, 12 or 24-hour blocks.",
+      "h1": "Companion care for seniors across Dallas-Fort Worth",
+      "lead": "Conversation, shared activities and a reassuring presence, so the day feels connected rather than long and quiet.",
+      "intro": "Loneliness can make everything else harder: meals get skipped, routines slip and small worries grow. Companion care puts a familiar, friendly person in the home for a set block of time, so an older adult has company, encouragement and someone to share the day with.",
+      "includes": ["Conversation, reading aloud, puzzles, cards and favourite shows", "Gentle encouragement to keep up hobbies and daily routines", "Company on short walks and while sitting outside", "Help writing letters, making calls or video-calling family", "A reassuring presence during the hours family can't be there", "Practical updates through the agreed family contact"],
+      "notIncluded": "Companion care is non-medical. It does not include nursing, medical care or giving medication.",
+      "goodFor": ["Older adults who live alone or spend long hours by themselves", "Parents recovering their confidence after a hospital stay or a fall", "Families who work full days and want someone there in between", "Long-distance families who want a regular local check-in"],
+      "schedule": "Many families start with a 4-hour block a few times a week, often in the afternoon when days feel longest. A 12-hour block suits families who want someone there through the whole working day.",
+      "pairs": ["meal-prep", "errands", "pet-care"],
+      "faqs": [["What does a companion actually do during a visit?", "It depends on the person. A visit might include a chat over coffee, a puzzle, a short walk, a favourite show and help with a phone call to family. We agree the shape of the visits with you before care begins."], ["Can companion care be combined with other help?", "Yes. Many families combine companionship with meal prep, errands or pet care in the same block of time."], ["Is companion care medical care?", "No. Companion care is non-medical support. It does not include nursing or giving medication."]]
+    },
+    {
+      "slug": "personal-care", "name": "Personal care", "icon": "user",
+      "title": "In-Home Personal Care in Dallas-Fort Worth | Lorna Care",
+      "description": "Respectful, non-medical personal care at home across Dallas-Fort Worth, shaped around each person's routine and comfort, in 4, 12 or 24-hour blocks.",
+      "h1": "In-home personal care, at a comfortable pace",
+      "lead": "Respectful help with everyday personal routines, agreed with you in advance and offered with patience and privacy.",
+      "intro": "Some parts of the day become harder with age: getting ready in the morning, keeping up with routines, or simply moving around the home with confidence. Personal care offers a steady, respectful hand with those routines, so dignity and independence come first.",
+      "includes": ["Help with everyday personal routines agreed in the care plan", "Support getting ready for the day and winding down at night", "Encouragement and standby help with moving around the home", "Reminders that keep the daily routine on track", "Keeping the person comfortable, clean and settled", "Notes for the family contact on how the day went"],
+      "notIncluded": "Personal care here is non-medical. The exact personal-care tasks are confirmed during your care conversation, and it does not include nursing, wound care or giving medication.",
+      "goodFor": ["Older adults who want to stay independent at home", "Families noticing that mornings or evenings are getting harder", "People settling back home after a hospital or rehab stay", "Partners who need an extra pair of hands to care for a spouse"],
+      "schedule": "Mornings and evenings are the most common times. A 4-hour block covers getting ready for the day; 12 or 24-hour blocks suit people who need help spread across the whole day.",
+      "pairs": ["senior-care", "meal-prep", "light-housekeeping"],
+      "faqs": [["Which personal-care tasks do you help with?", "We agree the exact tasks with you before care begins, based on the person's needs, comfort and our scope of non-medical care."], ["Will the same person come each time?", "We aim for consistency so the person gets to know who is helping them. Tell us what matters most and we'll plan around it."], ["Do you give medication?", "No. We can pick up prescriptions, but we do not administer medication."]]
+    },
+    {
+      "slug": "senior-care", "name": "Senior care", "icon": "heart",
+      "title": "In-Home Senior Care in Dallas-Fort Worth | Lorna Care",
+      "description": "All-round, non-medical senior care at home across Dallas-Fort Worth: companionship, routines, meals, errands and a tidy home in flexible 4, 12 or 24-hour blocks.",
+      "h1": "In-home senior care that keeps life at home working",
+      "lead": "Steady, all-round support that combines company, routines, meals and household help, so older adults can keep living well at home.",
+      "intro": "Senior care brings several kinds of help together in one plan. Instead of arranging companionship, meals and errands separately, families get one schedule built around how their parent actually lives.",
+      "includes": ["Companionship and conversation throughout the visit", "Help keeping daily routines on track", "Simple meal preparation and mealtime company", "Errands, shopping and prescription pickups", "Light housekeeping and laundry", "Regular updates for the family contact"],
+      "notIncluded": "Senior care is non-medical. It does not include nursing, medical care or giving medication.",
+      "goodFor": ["Older adults who need a little help with many small things", "Families who want one plan instead of several services", "Parents who want to stay in the home they know", "Families sharing care between siblings in different places"],
+      "schedule": "Most families start with a few 4-hour blocks a week and adjust. When needs grow, 12-hour days or 24-hour care can be added without changing who you deal with.",
+      "pairs": ["companion-care", "meal-prep", "24-hour-care"],
+      "faqs": [["How is senior care different from companion care?", "Companion care focuses on company and activities. Senior care combines company with practical help such as meals, errands and light housekeeping in one plan."], ["Can the plan change over time?", "Yes. We review the plan with the family contact and adjust tasks and hours as needs change."], ["Do you provide nursing?", "No. Lorna Care provides non-medical support only."]]
+    },
+    {
+      "slug": "24-hour-care", "name": "24-hour care", "icon": "clock",
+      "title": "24-Hour and 12-Hour Home Care in Dallas-Fort Worth | Lorna Care",
+      "description": "Flexible 12 and 24-hour non-medical home care across Dallas-Fort Worth for older adults who need someone there through the day or night.",
+      "h1": "12-hour and 24-hour home care when someone needs to be there",
+      "lead": "Longer care blocks for times when a short visit isn't enough: through the working day, overnight, or around the clock.",
+      "intro": "Sometimes the question isn't what needs doing, but whether someone is there. After a hospital stay, during a difficult stretch, or when nights have become unsettled, a 12-hour or 24-hour block gives the whole family peace of mind.",
+      "includes": ["A reassuring presence through the day, the night or both", "Companionship, meals and help with daily routines", "Help settling for the night and getting up in the morning", "Light housekeeping and laundry during the block", "Pet care for the household's pets if needed", "Handover notes for the family contact"],
+      "notIncluded": "Longer blocks are still non-medical care. They do not include nursing, medical monitoring or giving medication.",
+      "goodFor": ["The first days or weeks home after a hospital or rehab stay", "Older adults who are unsettled or anxious at night", "Families who need cover while the main family carer travels or rests", "People whose needs are spread across the whole day"],
+      "schedule": "Choose 12-hour day or overnight blocks, or 24-hour care. Blocks can be mixed, for example 4-hour visits on weekdays and a 12-hour block at weekends.",
+      "pairs": ["senior-care", "personal-care", "companion-care"],
+      "faqs": [["What is the difference between 12-hour and 24-hour care?", "A 12-hour block covers the day or the night. A 24-hour block means someone is there around the clock for the agreed period."], ["Can we use 24-hour care for just a short time?", "Yes. Many families use longer blocks for a set period, such as after a hospital stay, then move back to shorter visits."], ["Is 24-hour care medical care?", "No. It is non-medical care and does not include nursing or medical monitoring."]]
+    },
+    {
+      "slug": "pet-care", "name": "Pet care", "icon": "paw",
+      "title": "Pet Care for Seniors and Busy Families in Dallas-Fort Worth | Lorna Care",
+      "description": "In-home pet care across Dallas-Fort Worth: feeding, fresh water, walks and company for pets, on its own or alongside care for their owner.",
+      "h1": "Pet care that keeps the whole household happy",
+      "lead": "Feeding, fresh water, walks and good company for the pets who are part of the family, on their own or alongside care for their owner.",
+      "intro": "For many older adults, a dog or cat is their closest companion, and worrying about the pet can be as stressful as anything else. Lorna Care looks after the pets as part of looking after the home, so owners can stay together with the animals they love.",
+      "includes": ["Feeding and fresh water on a regular schedule", "Dog walks and time outside", "Company and play for cats and dogs", "Keeping litter boxes and pet areas tidy", "Picking up pet food and supplies with other errands", "Updates for the owner or family contact"],
+      "notIncluded": "Pet care does not include veterinary or medical care for animals. Let us know about any special needs when you call.",
+      "goodFor": ["Older adults who find walks or feeding harder than before", "Owners recovering from illness or surgery", "Families whose parent's pet needs care while they're away", "Busy households that want pets cared for during long days"],
+      "schedule": "Pet care fits easily into a 4-hour block, or alongside companion or senior care in longer blocks.",
+      "pairs": ["companion-care", "senior-care", "errands"],
+      "faqs": [["Can you care for a pet on its own, without caring for the owner?", "Yes. Pet care can be booked on its own or combined with care for the pet's owner."], ["Which pets do you look after?", "Mostly dogs and cats. Tell us about your pet, and we'll confirm whether we can help."], ["Do you give pets medication?", "No. We don't provide veterinary or medical care for animals."]]
+    },
+    {
+      "slug": "meal-prep", "name": "Meal prep", "icon": "meal",
+      "title": "Meal Preparation for Seniors at Home in Dallas-Fort Worth | Lorna Care",
+      "description": "Meal preparation for older adults at home across Dallas-Fort Worth: simple, comfortable meals and a regular mealtime routine, in 4, 12 or 24-hour blocks.",
+      "h1": "Meal preparation for seniors, made at home",
+      "lead": "Simple, comfortable meals cooked in the person's own kitchen, with company at the table and a steady mealtime routine.",
+      "intro": "When cooking becomes tiring, meals are often the first thing to slip. Meal prep keeps regular, enjoyable food on the table, prepared the way the person likes it, with leftovers ready for later.",
+      "includes": ["Planning simple meals around the person's preferences", "Cooking in the person's own kitchen", "Preparing extra portions for later in the week", "Company at mealtimes", "Washing up and tidying the kitchen", "Grocery shopping as part of the visit if needed"],
+      "notIncluded": "We follow any diet the family or doctor has set, but we don't provide nutritional or medical advice.",
+      "goodFor": ["Older adults who have stopped cooking for themselves", "People recovering from illness who need regular meals", "Families who worry that a parent is skipping meals", "Partners who want help keeping meals regular"],
+      "schedule": "A 4-hour block around lunch or dinner works well, often with shopping or light housekeeping in the same visit.",
+      "pairs": ["errands", "companion-care", "light-housekeeping"],
+      "faqs": [["Can you cook to a special diet?", "We can follow a diet that the family or the person's doctor has set. We don't give nutritional advice ourselves."], ["Do you bring the groceries?", "We can shop for groceries during the visit using the household's list and budget."], ["Can meals be prepared for later?", "Yes. We can prepare extra portions and store them for the days between visits."]]
+    },
+    {
+      "slug": "errands", "name": "Errands", "icon": "bag",
+      "title": "Errand and Shopping Help for Seniors in Dallas-Fort Worth | Lorna Care",
+      "description": "Errand services for older adults across Dallas-Fort Worth: grocery shopping, everyday errands and pickups, so nothing important is left undone.",
+      "h1": "Errands and shopping help for seniors",
+      "lead": "Grocery runs, everyday errands and pickups, handled reliably so nothing important is left undone.",
+      "intro": "Driving, parking and long store aisles can make simple errands exhausting. Our team takes care of the running around, so older adults keep a stocked fridge and a running household without the stress.",
+      "includes": ["Grocery shopping from the household's list", "Pickups and drop-offs, such as dry cleaning or library books", "Post office and everyday errands", "Pet food and household supplies", "Putting shopping away at home", "Receipts and change returned with each errand"],
+      "notIncluded": "Errands are run within the agreed area and budget. Banking and financial decisions stay with the person or their family.",
+      "goodFor": ["Older adults who no longer drive, or prefer not to", "People recovering from illness or surgery", "Families who live too far away to help each week", "Busy households that need a reliable extra pair of hands"],
+      "schedule": "Errands fit well into a 4-hour block, often combined with meal prep, prescription pickup or companionship.",
+      "pairs": ["prescription-pickup", "meal-prep", "companion-care"],
+      "faqs": [["Can the person come along on errands?", "Tell us what the person would like, and we'll talk through what's possible when we plan care."], ["How is payment for shopping handled?", "We agree a simple method with the family in advance and return receipts and change with every errand."], ["Can errands be combined with other help?", "Yes. Most families combine errands with meal prep, prescription pickup or companionship."]]
+    },
+    {
+      "slug": "prescription-pickup", "name": "Meds pick-up", "icon": "pill",
+      "title": "Prescription Pickup for Seniors in Dallas-Fort Worth | Lorna Care",
+      "description": "Prescription pickup for older adults across Dallas-Fort Worth: pharmacy runs and related necessities. Pickup only; no medication administration.",
+      "h1": "Prescription pickup from the pharmacy",
+      "lead": "Pharmacy runs and related necessities picked up on time, so refills never wait for a free afternoon.",
+      "intro": "Pharmacy trips are easy to put off and hard to fit around work and family. Lorna Care picks up prescriptions and related necessities as part of a regular visit, so they arrive at home when they're needed.",
+      "includes": ["Picking up ready prescriptions from the pharmacy", "Related necessities such as over-the-counter supplies", "Bringing items home and putting them where the person keeps them", "Combining pharmacy runs with other errands", "Letting the family contact know items were collected"],
+      "notIncluded": "This is pickup only. We do not administer, sort or manage medication, and we don't give medical advice.",
+      "goodFor": ["Older adults who no longer drive", "Families who struggle to fit pharmacy runs into the week", "People on regular refills who need a reliable pickup"],
+      "schedule": "Pharmacy pickups usually fit into a 4-hour block alongside errands, meals or companionship.",
+      "pairs": ["errands", "senior-care", "meal-prep"],
+      "faqs": [["Do you give or organise medication?", "No. Lorna Care picks up prescriptions only. We do not administer, sort or manage medication."], ["Which pharmacies do you use?", "We use the pharmacy the person already uses, within the area we serve."], ["Can pickups be regular?", "Yes. Many families schedule pickups to match regular refills."]]
+    },
+    {
+      "slug": "light-housekeeping", "name": "Light housekeeping", "icon": "home",
+      "title": "Light Housekeeping for Seniors in Dallas-Fort Worth | Lorna Care",
+      "description": "Light housekeeping for older adults across Dallas-Fort Worth: tidying, laundry and kitchen upkeep for a comfortable, safer home, in flexible care blocks.",
+      "h1": "Light housekeeping for a tidy, comfortable home",
+      "lead": "Tidying, laundry and kitchen upkeep that keep the home comfortable, safer and easier to live in.",
+      "intro": "A tidy home is easier and safer to move around in, and it feels better to live in. Light housekeeping keeps on top of the everyday jobs that become tiring, so the home stays the way the person likes it.",
+      "includes": ["Tidying living areas and clearing walkways", "Laundry, folding and changing bed linen", "Washing up and wiping down the kitchen", "Taking out trash and recycling", "Keeping the bathroom tidy", "Keeping things where the person likes them"],
+      "notIncluded": "Light housekeeping is everyday upkeep, not deep cleaning, heavy lifting or specialist cleaning.",
+      "goodFor": ["Older adults who find housework tiring or unsafe", "Families who notice clutter or laundry building up", "People recovering from illness or surgery"],
+      "schedule": "Light housekeeping usually fits into a 4-hour block alongside companionship or meal prep.",
+      "pairs": ["senior-care", "meal-prep", "companion-care"],
+      "faqs": [["Is this the same as a cleaning service?", "No. Light housekeeping covers everyday upkeep, such as tidying, laundry and the kitchen, not deep or specialist cleaning."], ["Can housekeeping be combined with care?", "Yes. It's usually part of a visit that also includes companionship, meals or errands."], ["Do we need to provide supplies?", "We use the household's own cleaning supplies, and can buy more during errands."]]
+    }
+  ],
+  "cities": [
+    {
+      "slug": "dallas", "name": "Dallas", "county": "Dallas County",
+      "intro": "From Lakewood to Oak Cliff and North Dallas, families across the city are balancing work, traffic and caring for a parent. Lorna Care brings flexible, non-medical help to Dallas homes in 4, 12 or 24-hour blocks, so older adults can stay comfortable where they live.",
+      "local": "Dallas is a big, spread-out city, and the drive across town can turn a quick check-in into half a day. A regular care block means someone is already there: sharing lunch, running errands, walking the dog and keeping the day on track, while the family gets on with work.",
+      "areas": ["Lakewood", "Lake Highlands", "Oak Cliff", "Preston Hollow", "North Dallas", "Uptown", "East Dallas"],
+      "angle": "Many Dallas families we speak with have a parent living alone in the house they raised the family in, or in an apartment or condo closer to the city. Both work well for care at home, and we plan visits around the building, parking and the person's routine.",
+      "nearby": ["richardson", "irving", "plano", "arlington"],
+      "faqs": [["Do you cover all of Dallas?", "We serve homes across Dallas. Availability depends on the address and the hours you need, so call to confirm before making plans."], ["Can care happen while we're at work downtown?", "Yes. Many Dallas families book a 4-hour or 12-hour block during the working day so a parent has company and help while they're at work."], ["Can you help a parent who lives in an apartment or condo?", "Yes. We plan around the building's access, parking and the person's routine."]]
+    },
+    {
+      "slug": "fort-worth", "name": "Fort Worth", "county": "Tarrant County",
+      "intro": "Lorna Care supports older adults and their families across Fort Worth with flexible, non-medical home care, from a few hours a week to round-the-clock 24-hour care.",
+      "local": "Fort Worth families are often spread across the Metroplex, with one sibling in Fort Worth and another in Dallas or beyond. A consistent care schedule gives everyone the same picture of how Mom or Dad is doing, without everyone having to make the drive.",
+      "areas": ["Near Southside", "Fairmount", "TCU and Westcliff", "Arlington Heights", "Ridglea", "Alliance and north Fort Worth", "East Fort Worth"],
+      "angle": "Longer 12-hour blocks are popular with Fort Worth families who want someone there through the whole working day, especially when the main family carer works across the Metroplex.",
+      "nearby": ["arlington", "irving", "dallas", "denton"],
+      "faqs": [["Do you cover all of Fort Worth?", "We serve homes across Fort Worth. Availability depends on the address and hours, so please call to confirm."], ["Can family members in other cities stay updated?", "Yes. We agree a family contact and share practical updates, so relatives elsewhere in the Metroplex know how things are going."], ["Do you offer 12-hour care in Fort Worth?", "Yes. 4, 12 and 24-hour blocks are available, subject to availability."]]
+    },
+    {
+      "slug": "arlington", "name": "Arlington", "county": "Tarrant County",
+      "intro": "Right between Dallas and Fort Worth, Arlington families often have relatives on both sides of the Metroplex. Lorna Care provides flexible, non-medical care at home in Arlington, so older adults have dependable help close by.",
+      "local": "Whether a parent lives near downtown and UT Arlington, in the newer neighbourhoods of north Arlington or in south Arlington, care can be scheduled around their routine, and around the family members who drive in to help.",
+      "areas": ["Downtown Arlington", "North Arlington", "Viridian", "South Arlington", "West Arlington", "The Entertainment District area"],
+      "angle": "Arlington's central location makes it a natural meeting point for families who share care. We keep one family contact informed, so everyone stays on the same page.",
+      "nearby": ["fort-worth", "dallas", "irving"],
+      "faqs": [["Do you serve all of Arlington?", "We serve homes across Arlington. Availability depends on the address and hours, so please call to confirm."], ["Can you work with family who visit at weekends?", "Yes. Many families cover weekends themselves and book care blocks on weekdays."], ["Do you offer pet care in Arlington?", "Yes. Pet care is available on its own or alongside care for the owner."]]
+    },
+    {
+      "slug": "plano", "name": "Plano", "county": "Collin County",
+      "intro": "Lorna Care brings companionship, personal care, meals and help around the home to older adults in Plano, in flexible 4, 12 or 24-hour blocks.",
+      "local": "Plano is home to many families who have brought a parent to live nearby, close to children and grandchildren. Care at home helps that parent settle in, build a routine and stay independent, without the family having to be there every hour.",
+      "areas": ["Legacy and Legacy West", "Willow Bend", "Downtown Plano", "East Plano", "West Plano", "Deerfield"],
+      "angle": "Plano families often juggle careers and children's schedules. Regular afternoon blocks give a parent company and help at the time of day when the family is busiest.",
+      "nearby": ["richardson", "frisco", "mckinney", "dallas"],
+      "faqs": [["Do you serve all of Plano?", "We serve homes across Plano. Availability depends on the address and hours, so please call to confirm."], ["Can care help a parent who has just moved to Plano?", "Yes. A regular schedule helps a parent settle in, learn the area and build new routines."], ["Can you look after my parent's dog too?", "Yes. Pet care can be combined with care for the owner in the same visit."]]
+    },
+    {
+      "slug": "richardson", "name": "Richardson", "county": "Dallas and Collin counties",
+      "intro": "In Richardson's established neighbourhoods, many older adults want to stay in the homes they've lived in for decades. Lorna Care provides flexible, non-medical help that makes that possible.",
+      "local": "From Canyon Creek to the streets around CityLine and UT Dallas, care at home can cover the small things that have become harder: meals, laundry, errands and a friendly face during the day.",
+      "areas": ["Canyon Creek", "Richardson Heights", "CityLine area", "UT Dallas area"],
+      "angle": "Long-time Richardson residents often have deep roots in the community. We help keep their routines, like a favourite store or a walk around the neighbourhood, part of daily life.",
+      "nearby": ["dallas", "plano", "irving"],
+      "faqs": [["Do you serve all of Richardson?", "We serve homes across Richardson. Availability depends on the address and hours, so please call to confirm."], ["Can you help with errands around Richardson?", "Yes. Errands, grocery shopping and prescription pickups can all be part of a visit."], ["How do we get started?", "Call us, use the care finder or send a request, and we'll arrange a care conversation."]]
+    },
+    {
+      "slug": "irving", "name": "Irving", "county": "Dallas County",
+      "intro": "Lorna Care supports older adults in Irving, from Las Colinas to Valley Ranch and the Heritage District, with flexible, non-medical home care in 4, 12 or 24-hour blocks.",
+      "local": "With DFW Airport next door, many Irving families travel often for work, or have relatives who fly in to visit. Dependable local care means a parent is looked after between those visits, and the family gets updates wherever they are.",
+      "areas": ["Las Colinas", "Valley Ranch", "Irving Heritage District", "North Irving", "South Irving"],
+      "angle": "Irving's mix of apartments, condos and family homes means every visit is planned around the building and the person's routine.",
+      "nearby": ["dallas", "arlington", "fort-worth", "richardson"],
+      "faqs": [["Do you serve all of Irving?", "We serve homes across Irving. Availability depends on the address and hours, so please call to confirm."], ["Can you help while I travel for work?", "Yes. Longer blocks, including 24-hour care, can cover the time you're away, and we keep you updated."], ["Do you help in apartments in Las Colinas?", "Yes. We plan around the building's access, parking and the person's routine."]]
+    },
+    {
+      "slug": "denton", "name": "Denton", "county": "Denton County",
+      "intro": "Lorna Care brings flexible, non-medical care to older adults in Denton, from the area around the historic Courthouse Square to the neighbourhoods south of town.",
+      "local": "Denton sits at the north of the Metroplex, and family members often live an hour or more away. Longer care blocks make the most of each visit and give relatives confidence that someone is there in between.",
+      "areas": ["The Square and central Denton", "The UNT and TWU area", "South Denton", "North Denton"],
+      "angle": "For many Denton families, a 12-hour block once or twice a week is the right starting point, with shorter visits added as needed.",
+      "nearby": ["frisco", "fort-worth", "plano"],
+      "faqs": [["Do you serve all of Denton?", "We serve homes across Denton. Availability depends on the address and hours, so please call to confirm."], ["Our family lives far from Denton. Can we still arrange care?", "Yes. We start with a phone conversation, agree a family contact and send practical updates."], ["Do you offer 24-hour care in Denton?", "Yes. 4, 12 and 24-hour blocks are available, subject to availability."]]
+    },
+    {
+      "slug": "mckinney", "name": "McKinney", "county": "Collin County",
+      "intro": "Lorna Care offers flexible, non-medical home care to older adults across McKinney, from the historic downtown to Craig Ranch and Stonebridge Ranch.",
+      "local": "McKinney's growing neighbourhoods bring many parents and grandparents who have moved to be near family. Care at home helps them settle in and stay independent, while their adult children keep up with work and school runs.",
+      "areas": ["Historic Downtown McKinney", "Craig Ranch", "Stonebridge Ranch", "Tucker Hill", "Eldorado", "Trinity Falls"],
+      "angle": "Many McKinney families start with companion care and errands, then add meals or pet care as routines settle.",
+      "nearby": ["frisco", "plano", "richardson"],
+      "faqs": [["Do you serve all of McKinney?", "We serve homes across McKinney. Availability depends on the address and hours, so please call to confirm."], ["My parent just moved to McKinney. Where do we start?", "Start with a care conversation. We'll suggest a simple schedule that helps them settle in and adjust it as they find their feet."], ["Can you combine care with pet care?", "Yes. Pet care can be part of the same visit."]]
+    },
+    {
+      "slug": "frisco", "name": "Frisco", "county": "Collin and Denton counties",
+      "intro": "For busy Frisco families caring for a parent and raising children at the same time, Lorna Care provides flexible, non-medical help at home in 4, 12 or 24-hour blocks.",
+      "local": "Between work, school and weekend sports, Frisco families have full calendars. A regular care block gives a parent company, meals and help around the home, and gives the family one less thing to worry about.",
+      "areas": ["Frisco Square", "Stonebriar", "Starwood", "Phillips Creek Ranch", "Newman Village", "North Frisco"],
+      "angle": "Frisco households often include pets, and pet care is easy to combine with care for a parent in the same visit.",
+      "nearby": ["plano", "mckinney", "denton"],
+      "faqs": [["Do you serve all of Frisco?", "We serve homes across Frisco. Availability depends on the address and hours, so please call to confirm."], ["Can care fit around our family's schedule?", "Yes. Blocks can be scheduled for the times your family is busiest, such as afternoons or weekends."], ["Do you offer pet care in Frisco?", "Yes. Pet care is available on its own or alongside care for the owner."]]
+    }
+  ]
+}

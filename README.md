@@ -85,6 +85,27 @@ The form sends directly through [FormSubmit](https://formsubmit.co) to **care@lo
 - Both pages share `assets/legal.css`, are linked in the footer and the form note, and are dated December 2, 2026.
 - **Have a Texas attorney review both pages before relying on them**, especially once the legal business name, licensing and insurance are confirmed. Update the policy if analytics or cookies are ever added.
 
+## City and service pages (SEO)
+18 landing pages, generated from one data file:
+
+- **9 city pages:** `home-care-<city>-tx.html`, served at `/home-care-dallas-tx` and so on, for Dallas, Fort Worth, Arlington, Plano, Richardson, Irving, Denton, McKinney and Frisco.
+  - Each has its own intro, local context, the areas it covers, three city-specific FAQs and links to nearby cities.
+  - Each also has the eight service cards, a non-medical scope note and the four-step "how care starts".
+- **9 service pages:** `services/<slug>.html`: companion care, personal care, senior care, 24-hour care, pet care, meal prep, errands, prescription pickup and light housekeeping.
+  - Each covers what's included, what's not, who it helps, scheduling, related services, FAQs and links to all nine cities.
+- **Structured data** on every page: Service, BreadcrumbList and FAQPage.
+- **Links:** the home page's city chips and service cards link to these pages, and every footer lists all cities and services.
+
+**To edit or add a page:** change `tools/pages.json`, then run:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\build-pages.ps1
+```
+
+This rebuilds all 18 pages and `sitemap.xml`. Commit the generated files too: the host serves them as plain HTML.
+
+Neighbourhood names are listed "including areas such as", and every page says to call to confirm availability for an address. Remove any area that isn't actually served.
+
 ## SEO foundations
 - `robots.txt` and `sitemap.xml` (home, privacy, terms). Add new pages to the sitemap as they're built.
 - LocalBusiness schema (URL, logo, image, founder, cities, eight services as an offer catalogue) and FAQPage schema that matches the visible FAQs.

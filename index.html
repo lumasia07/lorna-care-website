@@ -357,6 +357,17 @@
     .frow{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px;font-size:.92rem}
     .frow nav{display:flex;gap:6px 18px;flex-wrap:wrap}
     .frow a{text-decoration:none;color:var(--ink)}.frow a:hover{color:var(--green)}
+    a.chip{text-decoration:none;color:var(--ink);transition:border-color .2s,color .2s}
+    a.chip:hover{border-color:var(--green);color:var(--green)}
+    .svc h3 a{color:inherit;text-decoration:none}
+    .svc h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+    .svc h3 a::before{content:"Learn more \2192";position:absolute;right:22px;bottom:18px;font-size:.82rem;font-weight:600;color:var(--green);opacity:0;transform:translateX(-6px);transition:opacity .3s,transform .3s var(--ease)}
+    .svc:hover h3 a::before,.svc h3 a:focus-visible::before{opacity:1;transform:none}
+    .foot-links{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:.9rem;margin-bottom:18px}
+    .foot-links b{color:var(--ink);font-weight:600}
+    .foot-links nav{display:flex;flex-wrap:wrap;gap:4px 14px}
+    .foot-links a{color:var(--muted);text-decoration:none}.foot-links a:hover{color:var(--green)}
+    @media(max-width:640px){.foot-links{grid-template-columns:1fr}}
     .mcta{display:none}
 
     /* Reveal */
@@ -627,15 +638,15 @@
         <div class="bento">
           <article class="svc big rv">
             <div class="ic" data-icon="chat"></div>
-            <div><h3>Companion care</h3><p>Conversation, shared activities and a reassuring presence that make the day feel connected — the heart of everything we do.</p></div>
+            <div><h3><a href="services/companion-care">Companion care</a></h3><p>Conversation, shared activities and a reassuring presence that make the day feel connected — the heart of everything we do.</p></div>
           </article>
-          <article class="svc rv"><div class="ic" data-icon="user"></div><div><h3>Personal care</h3><p>Respectful help with everyday personal routines, at a comfortable pace.</p></div></article>
-          <article class="svc rv"><div class="ic" data-icon="heart"></div><div><h3>Senior care</h3><p>Steady, all-round support so older adults can keep living well at home.</p></div></article>
-          <article class="svc rv"><div class="ic" data-icon="meal"></div><div><h3>Meal prep</h3><p>Simple, comfortable meals and a regular mealtime routine.</p></div></article>
-          <article class="svc rv"><div class="ic" data-icon="bag"></div><div><h3>Errands</h3><p>Shopping and everyday errands, so nothing important is left undone.</p></div></article>
-          <article class="svc rv"><div class="ic" data-icon="pill"></div><div><h3>Meds pick-up</h3><p>Pharmacy pickups and related necessities.</p><p class="note">Pickup only — no medication administration.</p></div></article>
-          <article class="svc rv"><div class="ic" data-icon="home"></div><div><h3>Light housekeeping</h3><p>Light household help for a tidy, comfortable home.</p></div></article>
-          <article class="svc wide pet rv"><span class="new">New</span><div class="ic" data-icon="paw"></div><div><h3>Pet care</h3><p>Feeding, walks, fresh water and good company for the pets who are part of the family — great alongside care for their owner.</p></div></article>
+          <article class="svc rv"><div class="ic" data-icon="user"></div><div><h3><a href="services/personal-care">Personal care</a></h3><p>Respectful help with everyday personal routines, at a comfortable pace.</p></div></article>
+          <article class="svc rv"><div class="ic" data-icon="heart"></div><div><h3><a href="services/senior-care">Senior care</a></h3><p>Steady, all-round support so older adults can keep living well at home.</p></div></article>
+          <article class="svc rv"><div class="ic" data-icon="meal"></div><div><h3><a href="services/meal-prep">Meal prep</a></h3><p>Simple, comfortable meals and a regular mealtime routine.</p></div></article>
+          <article class="svc rv"><div class="ic" data-icon="bag"></div><div><h3><a href="services/errands">Errands</a></h3><p>Shopping and everyday errands, so nothing important is left undone.</p></div></article>
+          <article class="svc rv"><div class="ic" data-icon="pill"></div><div><h3><a href="services/prescription-pickup">Meds pick-up</a></h3><p>Pharmacy pickups and related necessities.</p><p class="note">Pickup only — no medication administration.</p></div></article>
+          <article class="svc rv"><div class="ic" data-icon="home"></div><div><h3><a href="services/light-housekeeping">Light housekeeping</a></h3><p>Light household help for a tidy, comfortable home.</p></div></article>
+          <article class="svc wide pet rv"><span class="new">New</span><div class="ic" data-icon="paw"></div><div><h3><a href="services/pet-care">Pet care</a></h3><p>Feeding, walks, fresh water and good company for the pets who are part of the family — great alongside care for their owner.</p></div></article>
           <div class="cta-band rv"><div><h3>Not sure which service fits?</h3><p>Answer four quick questions and get a starting care plan in seconds.</p></div><a class="btn btn-coral" href="#finder">Open the care finder <span class="ar">→</span></a></div>
         </div>
       </div>
@@ -693,7 +704,7 @@
           <span class="tag">Service area</span>
           <h2>Local care across<br><span class="light">nine DFW cities.</span></h2>
           <p class="lead" style="margin-top:20px">Call to confirm availability for your address and preferred hours.</p>
-          <div class="chips"><span class="chip">Dallas</span><span class="chip">Fort Worth</span><span class="chip">Arlington</span><span class="chip">Plano</span><span class="chip">Richardson</span><span class="chip">Irving</span><span class="chip">Denton</span><span class="chip">McKinney</span><span class="chip">Frisco</span></div>
+          <div class="chips"><a class="chip" href="home-care-dallas-tx">Dallas</a><a class="chip" href="home-care-fort-worth-tx">Fort Worth</a><a class="chip" href="home-care-arlington-tx">Arlington</a><a class="chip" href="home-care-plano-tx">Plano</a><a class="chip" href="home-care-richardson-tx">Richardson</a><a class="chip" href="home-care-irving-tx">Irving</a><a class="chip" href="home-care-denton-tx">Denton</a><a class="chip" href="home-care-mckinney-tx">McKinney</a><a class="chip" href="home-care-frisco-tx">Frisco</a></div>
           <a class="btn btn-black" href="tel:+14693451426">Check your location <span class="ar">→</span></a>
         </div>
         <div class="map rv" role="img" aria-label="Map of the nine Dallas–Fort Worth cities served: Dallas, Fort Worth, Arlington, Plano, Richardson, Irving, Denton, McKinney and Frisco">
@@ -712,7 +723,7 @@
         <div class="rv"><span class="tag">FAQs</span><h2>Good questions.<br><span class="light">Straight answers.</span></h2><p class="lead" style="margin-top:20px">Still wondering? Call us at <a href="tel:+14693451426" style="color:var(--green);font-weight:600">469-345-1426</a>.</p></div>
         <div class="rv">
           <details><summary>What services does Lorna Care provide?</summary><p>Companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care. Exact tasks are discussed and confirmed before care begins.</p></details>
-          <details><summary>How long is each care visit?</summary><p>Care comes in flexible 4, 12 or 24-hour blocks, subject to availability and the agreed care arrangement.</p></details>
+          <details><summary>How long is each care visit?</summary><p>Care comes in flexible 4, 12 or 24-hour blocks, subject to availability and the agreed care arrangement. See <a href="services/24-hour-care" style="color:var(--green);font-weight:600">12 and 24-hour care</a>.</p></details>
           <details><summary>Do you look after pets?</summary><p>Yes. Pet care covers feeding, fresh water, walks and company — on its own or alongside care for the pet’s owner. Let us know about the pet when you call.</p></details>
           <details><summary>Do you provide nursing or medical services?</summary><p>No nursing or medical services are offered on this website. Meds pick-up does not include medication administration. Please call to confirm whether a requested task is within scope.</p></details>
           <details><summary>How much does care cost?</summary><p>Lorna Care offers affordable rates. Your exact rate is confirmed after discussing the support, location and schedule you need.</p></details>
@@ -770,6 +781,7 @@
 
   <footer>
     <div class="wrap">
+      <div class="foot-links"><b>Areas</b><nav aria-label="Areas we serve"><a href="home-care-dallas-tx">Dallas</a><a href="home-care-fort-worth-tx">Fort Worth</a><a href="home-care-arlington-tx">Arlington</a><a href="home-care-plano-tx">Plano</a><a href="home-care-richardson-tx">Richardson</a><a href="home-care-irving-tx">Irving</a><a href="home-care-denton-tx">Denton</a><a href="home-care-mckinney-tx">McKinney</a><a href="home-care-frisco-tx">Frisco</a></nav><b>Services</b><nav aria-label="Services"><a href="services/companion-care">Companion care</a><a href="services/personal-care">Personal care</a><a href="services/senior-care">Senior care</a><a href="services/24-hour-care">24-hour care</a><a href="services/pet-care">Pet care</a><a href="services/meal-prep">Meal prep</a><a href="services/errands">Errands</a><a href="services/prescription-pickup">Meds pick-up</a><a href="services/light-housekeeping">Light housekeeping</a></nav></div>
       <p class="fwm" aria-hidden="true">lorna<span>care</span></p>
       <div class="frow">
         <span>Care that feels like home.</span>
