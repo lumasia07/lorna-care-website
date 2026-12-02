@@ -6,7 +6,7 @@
   <title>Share your feedback | Lorna Care</title>
   <meta name="description" content="Tell Lorna Care how we did. It takes about a minute.">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#073B40">
+  <meta name="theme-color" content="#FFFFFF">
   <link rel="canonical" href="https://lornacare.net/feedback">
   <link rel="icon" type="image/png" href="assets/emblem-teal.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,87 +15,86 @@
   <link rel="stylesheet" href="assets/legal.css">
   <style>
     button,input,select,textarea{font:inherit}
-    .band{padding-bottom:150px}
-    .fb-wrap{margin-top:-120px;padding-bottom:96px;position:relative;z-index:2}
-    .fb{position:relative;isolation:isolate;overflow:hidden;max-width:820px;margin:auto;border-radius:36px;background:linear-gradient(150deg,#0A4A50 0%,#063237 60%,#042A2E 100%);color:#fff;padding:40px 48px 44px;box-shadow:0 30px 80px -30px rgba(7,59,64,.45)}
-    .fb::before{content:"";position:absolute;width:560px;height:560px;right:-220px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(20,128,138,.7),transparent 65%);z-index:-1}
-    .fb::after{content:"";position:absolute;width:460px;height:460px;left:-200px;bottom:-260px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,101,.22),transparent 65%);z-index:-1}
-    .meter{display:flex;align-items:center;gap:14px;margin-bottom:30px;color:#9CC5C0;font-size:.85rem;font-weight:500}
-    .meter .bar{flex:1;height:6px;border-radius:99px;background:rgba(159,231,214,.15);overflow:hidden}
-    .meter .bar i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--mint),var(--coral));transition:width .6s var(--ease)}
+    .band{padding-bottom:130px}
+    .fb-wrap{margin-top:-100px;padding-bottom:96px;position:relative;z-index:2}
+    .fb{position:relative;overflow:hidden;max-width:820px;margin:auto;border-radius:30px;background:var(--surface);border:1px solid var(--line);color:var(--ink);padding:38px 44px 42px;box-shadow:var(--shadow)}
+    .meter{display:flex;align-items:center;gap:14px;margin-bottom:28px;color:var(--muted);font-size:.85rem;font-weight:500}
+    .meter .bar{flex:1;height:6px;border-radius:99px;background:var(--soft);border:1px solid var(--line);overflow:hidden}
+    .meter .bar i{display:block;height:100%;width:0;border-radius:inherit;background:var(--green);transition:width .6s var(--ease)}
     .stage{position:relative}
     .panel[hidden]{display:none}
-    .q{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:600;letter-spacing:-.025em;line-height:1.15;margin:0 0 6px}
-    .qh{color:#A9CCC7;margin:0 0 26px}
+    .q{font-size:clamp(1.45rem,3vw,2.05rem);font-weight:600;letter-spacing:-.025em;line-height:1.18;margin:0 0 6px}
+    .qh{color:var(--muted);margin:0 0 24px}
     /* stars */
     .stars{display:flex;gap:10px;justify-content:center;margin:18px 0 8px}
-    .star{position:relative;width:76px;height:76px;border:0;border-radius:22px;background:rgba(255,255,255,.06);cursor:pointer;display:grid;place-items:center;transition:transform .35s var(--ease),background .25s}
-    .star:hover{transform:translateY(-4px) scale(1.04)}
-    .star svg{width:40px;height:40px;transition:transform .4s var(--ease)}
-    .star path{fill:transparent;stroke:#9CC5C0;stroke-width:1.6;stroke-linejoin:round;transition:fill .25s,stroke .25s}
-    .star.lit{background:rgba(255,138,101,.14)}
-    .star.lit path{fill:var(--coral);stroke:var(--coral)}
+    .star{position:relative;width:72px;height:72px;border:1.5px solid var(--line);border-radius:20px;background:var(--surface);cursor:pointer;display:grid;place-items:center;transition:transform .35s var(--ease),border-color .25s,box-shadow .3s}
+    .star:hover{transform:translateY(-4px) scale(1.04);box-shadow:var(--shadow-sm)}
+    .star svg{width:38px;height:38px;transition:transform .4s var(--ease)}
+    .star path{fill:transparent;stroke:var(--line-2);stroke-width:1.6;stroke-linejoin:round;transition:fill .25s,stroke .25s}
+    .star.lit{border-color:var(--green)}
+    .star.lit path{fill:var(--green);stroke:var(--green)}
     .star.on svg{animation:starpop .5s var(--ease) both}
     @keyframes starpop{0%{transform:scale(.6) rotate(-15deg)}60%{transform:scale(1.25) rotate(6deg)}100%{transform:none}}
-    .star:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
-    .rate-label{text-align:center;min-height:1.6em;font-size:1.2rem;font-weight:600;color:var(--mint);margin:10px 0 0;transition:opacity .2s}
+    .star:focus-visible{outline:3px solid var(--green-2);outline-offset:3px}
+    .rate-label{text-align:center;min-height:1.6em;font-size:1.2rem;font-weight:600;color:var(--green);margin:10px 0 0}
     /* chips */
-    .chips{display:flex;flex-wrap:wrap;gap:10px}
-    .chip{border:1.5px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#fff;border-radius:999px;padding:11px 18px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:transform .3s var(--ease),background .25s,border-color .25s}
-    .chip:hover{transform:translateY(-2px);background:rgba(255,255,255,.1)}
-    .chip::before{content:"+";font-weight:700;color:var(--mint);transition:transform .3s var(--ease)}
-    .chip[aria-pressed="true"]{border-color:var(--coral);background:rgba(255,138,101,.16)}
-    .chip[aria-pressed="true"]::before{content:"✓";color:var(--coral);animation:pop .4s var(--ease)}
+    .chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{border:1.5px solid var(--line-2);background:var(--surface);color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:transform .3s var(--ease),background .25s,border-color .25s,color .25s}
+    .chip:hover{transform:translateY(-2px);border-color:var(--ink-2)}
+    .chip::before{content:"+";font-weight:700;color:var(--green)}
+    .chip[aria-pressed="true"]{border-color:var(--green);background:var(--green);color:#fff}
+    .chip[aria-pressed="true"]::before{content:"✓";color:#fff;animation:pop .4s var(--ease)}
     @keyframes pop{0%{transform:scale(.3)}60%{transform:scale(1.3)}100%{transform:scale(1)}}
-    .chip:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+    .chip:focus-visible{outline:3px solid var(--green-2);outline-offset:3px}
     /* fields */
-    .f{display:grid;gap:6px;margin-bottom:14px}
-    .f label{font-size:.88rem;font-weight:600;color:#DCEFEC}
-    .f input,.f select,.f textarea{width:100%;border:1.5px solid rgba(255,255,255,.16);border-radius:14px;padding:13px 15px;background:rgba(255,255,255,.06);color:#fff;font:inherit;transition:border-color .2s,background .2s}
-    .f select option{color:var(--ink)}
-    .f input::placeholder,.f textarea::placeholder{color:#7FA6A1}
-    .f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--mint);background:rgba(255,255,255,.1)}
-    .f textarea{min-height:130px;resize:vertical}
-    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-    .check{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);cursor:pointer;margin-top:6px}
-    .check input{width:20px;height:20px;margin-top:3px;accent-color:var(--coral);flex:0 0 auto}
-    .check span{color:#CFE8E4;font-size:.95rem}
-    .check small{display:block;color:#88AFAA;font-size:.82rem;margin-top:2px}
-    .seg{display:flex;gap:8px;margin-top:6px}
-    .seg button{flex:1;border:1.5px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#fff;border-radius:14px;padding:12px;font-weight:600;cursor:pointer;transition:all .25s var(--ease)}
-    .seg button[aria-pressed="true"]{border-color:var(--coral);background:rgba(255,138,101,.16)}
-    .req{color:#FFB79F;font-size:.85rem;margin:-4px 0 12px}
+    .f{display:grid;gap:6px;margin-bottom:14px;min-width:0}
+    .f label{font-size:.88rem;font-weight:600;color:var(--ink)}
+    .f input,.f select,.f textarea{width:100%;border:1.5px solid var(--line-2);border-radius:12px;padding:12px 14px;background:var(--surface);color:var(--ink);transition:border-color .2s,box-shadow .2s}
+    .f input::placeholder,.f textarea::placeholder{color:#8A9392}
+    .f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-glow)}
+    .f textarea{min-height:120px;resize:vertical}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+    .check{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:14px;border:1px solid var(--line);cursor:pointer;margin-top:6px}
+    .check input{width:20px;height:20px;margin-top:3px;accent-color:var(--green);flex:0 0 auto}
+    .check span{color:var(--ink-2);font-size:.95rem}
+    .check small{display:block;color:var(--muted);font-size:.82rem;margin-top:2px}
+    .seg{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
+    .seg button{flex:1 1 160px;border:1.5px solid var(--line-2);background:var(--surface);color:var(--ink);border-radius:12px;padding:12px;font-weight:600;cursor:pointer;transition:all .25s var(--ease)}
+    .seg button[aria-pressed="true"]{border-color:var(--green);background:var(--green);color:#fff}
+    .req{color:#B42318;font-size:.85rem;margin:-4px 0 12px}
     /* nav */
-    .fnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:28px}
-    .back-btn{background:none;border:0;color:#A9CCC7;font-weight:600;cursor:pointer;padding:12px 4px;transition:color .2s,opacity .3s}
-    .back-btn:hover{color:#fff}
+    .fnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:26px}
+    .back-btn{background:none;border:0;color:var(--muted);font-weight:600;cursor:pointer;padding:12px 4px;transition:color .2s,opacity .3s}
+    .back-btn:hover{color:var(--ink)}
     .back-btn[disabled]{opacity:0;pointer-events:none}
     .btn[disabled]{opacity:.35;pointer-events:none}
-    .btn{border:0;cursor:pointer;font:inherit}
-    .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3)}
-    .hint{font-size:.85rem;color:#88AFAA}
-    .err{margin:16px 0 0;padding:12px 14px;border-radius:12px;background:rgba(255,138,101,.16);color:#FFD9CC;font-size:.92rem}
-    .err a{color:#fff;font-weight:600}
+    .hint{font-size:.85rem;color:var(--muted)}
+    .err{margin:16px 0 0;padding:12px 14px;border-radius:12px;background:#FEF3F2;border:1px solid #FECDCA;color:#912018;font-size:.92rem}
+    .err a{color:#912018;font-weight:600}
     form.busy .send{pointer-events:none;opacity:.7}
     .hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
     /* thanks */
     .thanks{text-align:center;padding:10px 0 4px}
-    .heart{width:96px;height:96px;margin:0 auto 10px;display:block}
-    .heart circle{fill:rgba(159,231,214,.12);stroke:var(--mint);stroke-width:2;stroke-dasharray:283;stroke-dashoffset:283;animation:draw .9s var(--ease) forwards}
-    .heart path{fill:var(--coral);transform-origin:50% 55%;transform:scale(0);animation:beat .9s .5s var(--ease) forwards}
+    .heart{width:92px;height:92px;margin:0 auto 10px;display:block}
+    .heart circle{fill:none;stroke:var(--green);stroke-width:2;stroke-dasharray:283;stroke-dashoffset:283;animation:draw .9s var(--ease) forwards}
+    .heart path{fill:var(--green);transform-origin:50% 55%;transform:scale(0);animation:beat .9s .5s var(--ease) forwards}
     @keyframes draw{to{stroke-dashoffset:0}}
     @keyframes beat{0%{transform:scale(0)}55%{transform:scale(1.25)}75%{transform:scale(.92)}100%{transform:scale(1)}}
-    .thanks p{color:#B9D9D4;max-width:520px;margin:10px auto 0}
-    .thanks .acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
-    .spark{position:absolute;width:9px;height:9px;border-radius:50%;pointer-events:none;z-index:5}
+    .thanks p{color:var(--muted);max-width:520px;margin:10px auto 0}
+    .thanks .acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
+    .spark{position:absolute;width:8px;height:8px;border-radius:50%;pointer-events:none;z-index:5}
     .privacy{text-align:center;color:var(--muted);font-size:.85rem;margin:18px auto 0;max-width:820px}
     @media(max-width:640px){
-      .fb{padding:28px 20px 30px;border-radius:28px}
-      .star{width:56px;height:56px;border-radius:16px}.star svg{width:30px;height:30px}
+      .fb{padding:24px 16px 26px;border-radius:24px}
       .stars{gap:6px}
+      .star{width:52px;height:52px;border-radius:14px}.star svg{width:28px;height:28px}
       .grid2{grid-template-columns:1fr}
-      .band{padding-bottom:130px}
+      .band{padding-bottom:110px}
+      .fb-wrap{margin-top:-84px}
+      .fnav .btn{flex:1;max-width:220px}
+      .thanks .acts .btn{flex:1 1 100%}
     }
+    @media(max-width:360px){.star{width:44px;height:44px}.star svg{width:24px;height:24px}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.heart circle{stroke-dashoffset:0}.heart path{transform:none}}
   </style>
 </head>
@@ -107,7 +106,7 @@
         <img src="assets/emblem-teal.png" alt="" width="148" height="162">
         <span class="wm"><b>LORNA CARE</b><small>Compassion in every moment</small></span>
       </a>
-      <div class="actions"><a class="back" href="./">← Back to site</a><a class="btn btn-coral" href="tel:+14693451426">Call 469-345-1426</a></div>
+      <div class="actions"><a class="back" href="./">← Back to site</a><a class="btn btn-green" href="tel:+14693451426">Call 469-345-1426</a></div>
     </div>
   </header>
 
@@ -116,7 +115,7 @@
       <div class="wrap">
         <span class="tag">Share feedback</span>
         <h1>How did we do?</h1>
-        <p>Your words help Elizabeth make every visit better. It takes about a minute.</p>
+        <p>Your words help our team make every visit better. It takes about a minute.</p>
       </div>
     </section>
 
@@ -139,7 +138,7 @@
             <p class="q" id="chipQ">What did we do well?</p>
             <p class="qh">Pick as many as you like.</p>
             <div class="chips" id="chips"></div>
-            <div class="fnav"><button class="back-btn" type="button">← Back</button><button class="btn btn-coral next" type="button">Next →</button></div>
+            <div class="fnav"><button class="back-btn" type="button">← Back</button><button class="btn btn-green next" type="button">Next →</button></div>
           </div>
 
           <!-- 3. Details -->
@@ -149,10 +148,10 @@
             <div class="f"><label for="comment" id="commentLabel">Your comments</label><textarea id="comment" name="comment" maxlength="2000" placeholder="What stood out, what could be better…"></textarea></div>
             <label class="check" id="consentBox"><input type="checkbox" id="consent" name="consent"><span>You may share my words on the Lorna Care website.<small>We’ll show only your first name and city, and we may shorten them, never change their meaning.</small></span></label>
             <div id="callBox" hidden>
-              <p class="f" style="margin:6px 0 0"><label>Would you like Elizabeth to call you about this?</label></p>
+              <p class="f" style="margin:6px 0 0"><label>Would you like our senior manager to call you about this?</label></p>
               <div class="seg" role="group" aria-label="Would you like a call back?"><button type="button" aria-pressed="false" data-call="Yes">Yes, please call me</button><button type="button" aria-pressed="false" data-call="No">No, thank you</button></div>
             </div>
-            <div class="fnav"><button class="back-btn" type="button">← Back</button><button class="btn btn-coral next" type="button">Next →</button></div>
+            <div class="fnav"><button class="back-btn" type="button">← Back</button><button class="btn btn-green next" type="button">Next →</button></div>
           </div>
 
           <!-- 4. About you -->
@@ -161,25 +160,25 @@
             <p class="qh" id="aboutH">All optional. Leave blank to stay anonymous.</p>
             <div class="grid2">
               <div class="f"><label for="fname">First name</label><input id="fname" name="fname" autocomplete="given-name"></div>
-              <div class="f"><label for="city">City</label><select id="city" name="city"><option value="">Choose one</option><option>Dallas</option><option>Plano</option><option>Arlington</option><option>Other</option></select></div>
+              <div class="f"><label for="city">City</label><select id="city" name="city"><option value="">Choose one</option><option>Dallas</option><option>Fort Worth</option><option>Arlington</option><option>Plano</option><option>Richardson</option><option>Irving</option><option>Denton</option><option>McKinney</option><option>Frisco</option><option>Other</option></select></div>
               <div class="f"><label for="role">I am…</label><select id="role" name="role"><option value="">Choose one</option><option>A client</option><option>A family member of a client</option><option>A pet owner</option><option>Other</option></select></div>
               <div class="f"><label for="contact" id="contactLabel">Email or phone</label><input id="contact" name="contact" autocomplete="email" placeholder="So we can reply"></div>
             </div>
-            <p class="req" id="contactReq" hidden>Please add an email or phone number so Elizabeth can call you back.</p>
+            <p class="req" id="contactReq" hidden>Please add an email or phone number so our senior manager can call you back.</p>
             <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
             <p class="err" id="err" role="alert" hidden>We couldn’t send that just now. Please call <a href="tel:+14693451426">469-345-1426</a>, or <a href="#" id="mailFallback">send it from your email app</a>.</p>
-            <div class="fnav"><button class="back-btn" type="button">← Back</button><button class="btn btn-coral send" type="submit"><span class="lbl">Send feedback</span> →</button></div>
+            <div class="fnav"><button class="back-btn" type="button">← Back</button><button class="btn btn-green send" type="submit"><span class="lbl">Send feedback</span> →</button></div>
           </div>
 
           <!-- 5. Thank you -->
           <div class="panel thanks" data-step="4" hidden tabindex="-1">
             <svg class="heart" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45"/><path d="M50 72C34 62 27 54 27 45c0-6.6 5-11.5 11.2-11.5 5 0 8.8 2.8 11.8 7.2 3-4.4 6.8-7.2 11.8-7.2C68 33.5 73 38.4 73 45c0 9-7 17-23 27z"/></svg>
             <p class="q" id="thanksQ">Thank you!</p>
-            <p id="thanksP">Your feedback is on its way to Elizabeth.</p>
+            <p id="thanksP">Your feedback is on its way to our team.</p>
             <div class="acts">
-              <a class="btn btn-coral" id="googleBtn" href="#" target="_blank" rel="noopener" hidden>Share it on Google →</a>
-              <button class="btn btn-ghost" type="button" id="copyBtn" hidden>Copy my words</button>
-              <a class="btn btn-ghost" href="./">Back to home</a>
+              <a class="btn btn-green" id="googleBtn" href="#" target="_blank" rel="noopener" hidden>Share it on Google →</a>
+              <button class="btn btn-line" type="button" id="copyBtn" hidden>Copy my words</button>
+              <a class="btn btn-line" href="./">Back to home</a>
             </div>
           </div>
         </div>
@@ -273,7 +272,7 @@
       $('#chipQ').textContent = positive() ? 'What did we do well?' : 'What should we improve?';
       $('#chips').innerHTML = list.map(c => `<button class="chip" type="button" aria-pressed="${state.chips.has(c)}">${c}</button>`).join('');
       $('#moreQ').textContent = positive() ? 'Tell us a little more' : 'We’re sorry it wasn’t better';
-      $('#moreH').textContent = positive() ? 'Optional, but it means a lot.' : 'Tell us what happened, and Elizabeth will make it right.';
+      $('#moreH').textContent = positive() ? 'Optional, but it means a lot.' : 'Tell us what happened, and our senior manager will make it right.';
       $('#commentLabel').textContent = positive() ? 'What would you tell a friend about us?' : 'What happened?';
       $('#consentBox').hidden = !positive();
       $('#callBox').hidden = positive();
@@ -291,7 +290,7 @@
     const syncCall = () => {
       $$('[data-call]').forEach(b => b.setAttribute('aria-pressed', b.dataset.call === state.call));
       const need = state.call === 'Yes';
-      $('#aboutH').textContent = need ? 'So Elizabeth can call you back.' : 'All optional. Leave blank to stay anonymous.';
+      $('#aboutH').textContent = need ? 'So our senior manager can call you back.' : 'All optional. Leave blank to stay anonymous.';
       $('#contactLabel').textContent = need ? 'Email or phone (needed for a call back)' : 'Email or phone';
     };
     $$('[data-call]').forEach(b => b.addEventListener('click', () => { state.call = b.dataset.call; syncCall(); }));
@@ -336,7 +335,7 @@
       $('#thanksQ').textContent = name ? `Thank you, ${name}!` : 'Thank you!';
       $('#thanksP').textContent = positive()
         ? 'It means the world to us. If you have a moment, sharing your experience helps other families find care they can trust.'
-        : state.call === 'Yes' ? 'We’re sorry we fell short. Elizabeth will call you personally to make it right.' : 'We’re sorry we fell short. Elizabeth will read every word and use it to do better.';
+        : state.call === 'Yes' ? 'We’re sorry we fell short. Our senior manager will call you personally to make it right.' : 'We’re sorry we fell short. Our senior manager will read every word and use it to do better.';
       // Every reviewer is offered the Google link, whatever their rating (Google does not allow asking only happy clients).
       if (GOOGLE_REVIEW_URL) { $('#googleBtn').href = GOOGLE_REVIEW_URL; $('#googleBtn').hidden = false; }
       $('#copyBtn').hidden = !(GOOGLE_REVIEW_URL && $('#comment').value.trim());
@@ -346,7 +345,7 @@
     });
     function burst() {
       if (reduce) return;
-      const w = stage.offsetWidth, colors = ['#FF8A65', '#9FE7D6', '#14808A', '#FFE6DB'];
+      const w = stage.offsetWidth, colors = ['#0D5C63', '#14808A', '#0B0F0E', '#9DB8B6'];
       for (let i = 0; i < 28; i++) {
         const s = document.createElement('span'); s.className = 'spark';
         s.style.left = w / 2 + 'px'; s.style.top = '56px'; s.style.background = colors[i % 4];

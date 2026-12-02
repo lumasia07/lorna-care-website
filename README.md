@@ -1,6 +1,8 @@
 # Lorna Care — website concept v3
 
-A modern one-page site for **Lorna Care**: home care and pet care in Dallas, Plano & Arlington.
+A modern one-page site for **Lorna Care**: home care and pet care across Dallas–Fort Worth (Dallas, Fort Worth, Arlington, Plano, Richardson, Irving, Denton, McKinney and Frisco).
+
+The site names no individual: the contact person is described as **our Senior Manager**.
 
 **Live:** https://lornacare.net (also https://lumasia07.github.io/lorna-care-website/)
 **Preview locally:** open `index.html` in a browser (keep the `assets` folder beside it).
@@ -29,13 +31,16 @@ The emblem is cut straight from the business card artwork, so its outline is ide
 ### Typography & colour
 [Outfit](https://fonts.google.com/specimen/Outfit), weights 300–800.
 
+**White backgrounds, black text, green accents.** There are no tinted or dark section backgrounds. Every colour is a CSS token at the top of `index.html` and `assets/legal.css`, so a dark theme later is a single extra block of tokens.
+
 | Token | Hex | Use |
 |---|---|---|
-| Deep teal | `#052C30` / `#073B40` | Hero, dark sections |
-| Teal | `#0D5C63` / `#14808A` | Brand, logo, links |
-| Mint | `#9FE7D6` / `#E6F7F2` | Highlights, icon tiles |
-| Coral | `#FF8A65` / `#FFE6DB` | Calls to action, accents |
-| Sand | `#FAF6EE` | Light section backgrounds |
+| `--bg` / `--surface` | `#FFFFFF` | Page and card backgrounds |
+| `--soft` | `#F7F8F8` | Alternate sections (neutral off-white) |
+| `--ink` / `--black` | `#0B0F0E` | Text, black CTA band and buttons |
+| `--muted` | `#5D6665` | Secondary text |
+| `--line` / `--line-2` | `#E3E7E6` / `#CFD6D5` | Borders and dividers |
+| `--green` / `--green-2` | `#0D5C63` / `#14808A` | Brand green (matches the logo): buttons, icons, highlights |
 
 ## Services (match the card, plus pet care)
 Companion care · Personal care · Senior care · Meal prep · Errands · Meds pick-up (pickup only, no administration) · Light housekeeping · **Pet care (new)**
@@ -45,7 +50,8 @@ Companion care · Personal care · Senior care · Meal prep · Errands · Meds p
 ## Care finder (interactive guide)
 Four quick steps (who it's for → what would help → how much time → where) lead to a personalised starting care plan.
 
-- Choosing "My pet" ticks Pet care automatically. Steps with one answer move on by themselves; "What would help" accepts several answers.
+- **Every step allows multiple answers** (several people, services, care blocks and cities), and Next unlocks once something is picked. Choosing "My pet" ticks Pet care automatically.
+- The request form uses the same multi-select chips for who, services, care block and city (at least one city is required). "Send my plan" ticks them for the visitor.
 - Each step slides in the direction you're going, the answer cards appear one after another, and a progress rail and step dots show where you are.
 - The finished plan arrives with a small burst of brand-coloured sparks, then shows the recommended services.
 - **Send my plan to Elizabeth** fills in the request form (who, services, care block, city, a written summary), scrolls to it and highlights it.

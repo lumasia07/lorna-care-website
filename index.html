@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lorna Care — Care that feels like home | Dallas, Plano & Arlington</title>
-  <meta name="description" content="Lorna Care offers flexible 4, 12 and 24-hour care at home — companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care in Dallas, Plano and Arlington.">
-  <meta name="theme-color" content="#073B40">
+  <title>Lorna Care — Care that feels like home | Dallas–Fort Worth</title>
+  <meta name="description" content="Lorna Care offers flexible 4, 12 and 24-hour care at home — companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care across Dallas–Fort Worth.">
+  <meta name="theme-color" content="#FFFFFF">
   <meta property="og:title" content="Lorna Care — Care that feels like home">
-  <meta property="og:description" content="Care you can trust, comfort they deserve. Flexible 4, 12 and 24-hour care across Dallas, Plano and Arlington.">
+  <meta property="og:description" content="Care you can trust, comfort they deserve. Flexible 4, 12 and 24-hour care across Dallas–Fort Worth.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lornacare.net/">
   <meta property="og:image" content="https://lornacare.net/assets/lorna_care_hero.jpg">
@@ -20,392 +20,440 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/lorna_care_hero.jpg">
   <style>
+    /* Design tokens: white surfaces, black text, green accents.
+       Every colour lives here, so a dark theme later is one extra block of tokens. */
     :root{
-      --ink:#0E2A2B;--teal:#0D5C63;--teal-2:#14808A;--deep:#073B40;--deeper:#052C30;
-      --mint:#9FE7D6;--mint-soft:#E6F7F2;--sand:#FAF6EE;--sand-2:#F3ECDF;
-      --coral:#FF8A65;--coral-soft:#FFE6DB;--muted:#5B7273;--line:#DDE9E6;--white:#fff;
-      --r-lg:32px;--r-md:22px;--max:1200px;
+      --bg:#FFFFFF;--surface:#FFFFFF;--soft:#F7F8F8;
+      --ink:#0B0F0E;--ink-2:#2B3231;--muted:#5D6665;--line:#E3E7E6;--line-2:#CFD6D5;
+      --green:#0D5C63;--green-2:#14808A;--green-ring:rgba(13,92,99,.14);--green-glow:rgba(13,92,99,.08);
+      --on-green:#FFFFFF;--black:#0B0F0E;
+      --r-lg:28px;--r-md:20px;--max:1200px;
       --ease:cubic-bezier(.2,.7,.2,1);
-      --shadow:0 30px 80px -30px rgba(7,59,64,.35);
+      --shadow:0 24px 60px -28px rgba(11,15,14,.25);
+      --shadow-sm:0 10px 30px -18px rgba(11,15,14,.25);
+      color-scheme:light;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{margin:0;font-family:"Outfit",system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-    img{max-width:100%;display:block}a{color:inherit}button,input,select,textarea{font:inherit}
+    body{margin:0;font-family:"Outfit",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+    img{max-width:100%;display:block}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
     section{scroll-margin-top:90px}
     .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
-    h1,h2,h3{margin:0;line-height:1.02;letter-spacing:-.035em;font-weight:700}
-    h1{font-size:clamp(3rem,7.2vw,6.4rem)}
-    h2{font-size:clamp(2.3rem,5vw,4.4rem)}
-    h3{font-size:1.4rem;letter-spacing:-.02em;font-weight:600}
-    .light{font-weight:300}
-    .lead{font-size:clamp(1.08rem,1.6vw,1.28rem);color:var(--muted);font-weight:400;max-width:640px}
-    .tag{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:var(--mint-soft);color:var(--teal);font-weight:600;font-size:.82rem;letter-spacing:.02em;margin-bottom:22px}
-    .tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--coral)}
-    .btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;border:0;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s,opacity .25s}
+    h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.03em;font-weight:700;color:var(--ink)}
+    h1{font-size:clamp(2.5rem,6.6vw,5.8rem)}
+    h2{font-size:clamp(2rem,4.6vw,4rem)}
+    h3{font-size:1.3rem;letter-spacing:-.015em;font-weight:600}
+    .light{font-weight:300;color:var(--green)}
+    .lead{font-size:clamp(1.05rem,1.5vw,1.22rem);color:var(--muted);max-width:640px}
+    .tag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;border:1px solid var(--line-2);background:var(--surface);color:var(--ink-2);font-weight:600;font-size:.8rem;letter-spacing:.02em;margin-bottom:20px}
+    .tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:1.5px solid transparent;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s,border-color .25s,opacity .25s}
     .btn:hover{transform:translateY(-2px)}
     .btn:active{transform:translateY(0) scale(.98)}
-    .btn .ar{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.25);transition:transform .35s var(--ease)}
+    .btn .ar{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .35s var(--ease)}
     .btn:hover .ar{transform:translateX(3px)}
-    .btn-coral{background:var(--coral);color:#2B130A;box-shadow:0 14px 30px -10px rgba(255,138,101,.7)}
-    .btn-coral .ar{background:rgba(255,255,255,.45)}
-    .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3)}
-    .btn-dark{background:var(--deep);color:#fff}
-    .btn:focus-visible,a:focus-visible,summary:focus-visible,.opt:focus-visible,.menu:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+    .btn-green{background:var(--green);color:var(--on-green);box-shadow:0 12px 26px -14px rgba(13,92,99,.8)}
+    .btn-green:hover{background:var(--green-2)}
+    .btn-line{background:var(--surface);color:var(--ink);border-color:var(--ink)}
+    .btn-line .ar{background:var(--soft)}
+    .btn-black{background:var(--black);color:#fff}
+    .btn:focus-visible,a:focus-visible,summary:focus-visible,.opt:focus-visible,.menu:focus-visible,.ck input:focus-visible+span{outline:3px solid var(--green-2);outline-offset:3px}
     .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:10px 16px;border-radius:10px}
-    .emblem{display:block}
 
     /* Scroll progress */
-    .progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:70;background:linear-gradient(90deg,var(--teal-2),var(--coral));transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+    .progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:70;background:var(--green);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
 
     /* Nav */
     .nav{position:fixed;inset:14px 0 auto;z-index:50;pointer-events:none;transition:inset .4s var(--ease)}
-    .nav-in{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;height:70px;padding:0 10px 0 18px;border-radius:999px;background:rgba(255,255,255,.82);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 10px 40px -20px rgba(7,59,64,.4);border:1px solid rgba(255,255,255,.7);transition:height .4s var(--ease),box-shadow .4s}
+    .nav-in{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px;padding:0 10px 0 16px;border-radius:999px;background:rgba(255,255,255,.88);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);border:1px solid var(--line);box-shadow:var(--shadow-sm);transition:height .4s var(--ease)}
     .nav.scrolled{inset:8px 0 auto}
-    .nav.scrolled .nav-in{height:62px;box-shadow:0 14px 40px -18px rgba(7,59,64,.5)}
-    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--teal)}
-    .brand .emblem{width:auto;height:50px;transition:height .4s var(--ease)}
-    .nav.scrolled .brand .emblem{height:44px}
+    .nav.scrolled .nav-in{height:64px}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+    .brand .emblem{width:auto;height:48px;flex:0 0 auto;transition:height .4s var(--ease)}
+    .nav.scrolled .brand .emblem{height:42px}
     .brand .wm{display:flex;flex-direction:column;align-items:center;line-height:1}
-    .brand b{font-family:"Cinzel",Georgia,serif;font-size:1.42rem;letter-spacing:.05em;font-weight:500;color:var(--teal);white-space:nowrap}
-    .brand small{display:flex;align-items:center;gap:6px;margin-top:5px;font-size:.53rem;letter-spacing:.2em;font-weight:500;text-transform:uppercase;color:var(--teal);white-space:nowrap}
-    .links{display:flex;align-items:center;gap:4px}
-    .links a:not(.btn){text-decoration:none;font-weight:500;font-size:.95rem;padding:10px 14px;border-radius:999px;transition:background .25s,color .25s}
-    .links a:not(.btn):hover{background:var(--mint-soft)}
-    .links a.active{background:var(--mint-soft);color:var(--teal)}
-    .links .btn{min-height:48px;padding:0 20px;margin-left:8px}
-    .tel{font-weight:600;text-decoration:none;color:var(--teal)}
-    .menu{display:none;position:relative;width:48px;height:48px;padding:0;border:0;border-radius:14px;background:transparent;cursor:pointer;transition:background .2s}
-    .menu:hover{background:var(--mint-soft)}
-    .menu span{position:absolute;left:13px;right:13px;height:2.5px;border-radius:2px;background:var(--deep);transition:transform .35s var(--ease),opacity .2s,top .35s var(--ease)}
+    .brand b{font-family:"Cinzel",Georgia,serif;font-size:1.38rem;letter-spacing:.05em;font-weight:500;color:var(--green);white-space:nowrap}
+    .brand small{margin-top:5px;font-size:.52rem;letter-spacing:.2em;font-weight:500;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+    .links{display:flex;align-items:center;gap:2px}
+    .links a{white-space:nowrap}
+    .links a:not(.btn){text-decoration:none;font-weight:500;font-size:.95rem;padding:10px 13px;border-radius:999px;color:var(--ink);transition:background .25s,color .25s}
+    .links a:not(.btn):hover{background:var(--soft)}
+    .links a.active{color:var(--green);background:var(--soft)}
+    .links .btn{min-height:46px;padding:0 20px;margin-left:8px}
+    .tel{font-weight:600;color:var(--green)!important}
+    .menu{display:none;position:relative;width:48px;height:48px;padding:0;border:0;border-radius:14px;background:transparent;cursor:pointer;transition:background .2s;flex:0 0 auto}
+    .menu:hover{background:var(--soft)}
+    .menu span{position:absolute;left:13px;right:13px;height:2.5px;border-radius:2px;background:var(--ink);transition:transform .35s var(--ease),opacity .2s,top .35s var(--ease)}
     .menu span:nth-child(1){top:16px}.menu span:nth-child(2){top:23px}.menu span:nth-child(3){top:30px}
     .menu[aria-expanded="true"] span:nth-child(1){top:23px;transform:rotate(45deg)}
     .menu[aria-expanded="true"] span:nth-child(2){opacity:0}
     .menu[aria-expanded="true"] span:nth-child(3){top:23px;transform:rotate(-45deg)}
 
     /* Hero */
-    .hero{position:relative;isolation:isolate;background:linear-gradient(160deg,#06343A 0%,#042A2E 55%,#031F22 100%);color:#fff;padding:150px 0 90px;overflow:hidden}
-    .hero-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-    .blob{position:absolute;border-radius:50%;animation:drift 22s ease-in-out infinite alternate;will-change:transform}
-    .b1{width:900px;height:900px;background:radial-gradient(circle,rgba(20,128,138,.75) 0%,rgba(20,128,138,0) 65%);right:-280px;top:-360px}
-    .b2{width:700px;height:700px;background:radial-gradient(circle,rgba(255,138,101,.28) 0%,rgba(255,138,101,0) 65%);left:30%;bottom:-420px;animation-duration:28s;animation-direction:alternate-reverse}
-    .b3{width:760px;height:760px;background:radial-gradient(circle,rgba(159,231,214,.18) 0%,rgba(159,231,214,0) 65%);left:-340px;top:5%;animation-duration:26s}
-    @keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,30px) scale(1.08)}100%{transform:translate(-30px,50px) scale(.96)}}
-    .rings{position:absolute;right:-260px;top:50%;width:1100px;height:1100px;transform:translateY(-50%)}
-    .rings circle{fill:none;stroke:rgba(159,231,214,.14);stroke-width:1.2}
-    .rings .arc{stroke:rgba(159,231,214,.6);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:420 3000;animation:spin 40s linear infinite;transform-origin:550px 550px}
-    .rings .arc.c{stroke:rgba(255,138,101,.55);stroke-dasharray:120 3000;animation-duration:30s;animation-direction:reverse}
+    .hero{position:relative;isolation:isolate;background:var(--bg);padding:160px 0 96px;overflow:hidden}
+    .rings{position:absolute;right:-300px;top:46%;width:1100px;height:1100px;transform:translateY(-50%);z-index:-1;pointer-events:none}
+    .rings circle{fill:none;stroke:var(--line);stroke-width:1.2}
+    .rings .arc{stroke:var(--green);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:380 3000;animation:spin 46s linear infinite;transform-origin:550px 550px;opacity:.55}
+    .rings .arc.b{stroke:var(--ink);stroke-dasharray:110 3000;animation-duration:32s;animation-direction:reverse;opacity:.35}
     @keyframes spin{to{transform:rotate(360deg)}}
-    .grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-    .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:160px;background:linear-gradient(180deg,transparent,rgba(3,31,34,.6));z-index:-1;pointer-events:none}
-    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
-    .hero .tag{background:rgba(159,231,214,.12);color:var(--mint)}
-    .hero h1 .light{color:var(--mint)}
-    .hero .lead{color:#C7E3DF;margin:28px 0 36px}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+    .hero .lead{margin:26px 0 34px}
     .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-    .stats{display:flex;gap:34px;margin-top:48px;flex-wrap:wrap}
-    .stat b{display:block;font-size:2rem;font-weight:700;letter-spacing:-.03em}
-    .stat b small{font-size:1rem;font-weight:500;color:var(--mint);margin-left:2px}
-    .stat span{font-size:.85rem;color:#9CC5C0}
+    .stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:36px;margin-top:46px}
+    .stat{padding-left:14px;border-left:2px solid var(--green)}
+    .stat b{display:block;font-size:1.9rem;font-weight:700;letter-spacing:-.03em;line-height:1.1}
+    .stat b small{font-size:.95rem;font-weight:500;color:var(--green);margin-left:2px}
+    .stat span{font-size:.85rem;color:var(--muted)}
     .hero-media{position:relative}
-    .hero-media::before{content:"";position:absolute;inset:8% -6% -4% 6%;border-radius:220px 220px var(--r-lg) var(--r-lg);background:linear-gradient(160deg,rgba(159,231,214,.35),rgba(255,138,101,.25));transform:rotate(4deg);z-index:-1}
+    .hero-media::before{content:"";position:absolute;inset:6% -5% -4% 7%;border-radius:220px 220px var(--r-lg) var(--r-lg);border:2px solid var(--green);opacity:.35;transform:rotate(4deg);z-index:-1}
     .hero-img{border-radius:220px 220px var(--r-lg) var(--r-lg);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
     .hero-img img{width:100%;height:100%;object-fit:cover;object-position:65% 50%}
-    .float{position:absolute;background:#fff;color:var(--ink);border-radius:20px;padding:14px 18px;box-shadow:0 20px 50px -20px rgba(0,0,0,.45);display:flex;align-items:center;gap:12px;font-size:.9rem;animation:bob 6s ease-in-out infinite}
-    .float i{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--coral-soft);color:var(--coral);font-style:normal}
+    .float{position:absolute;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:13px 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;font-size:.88rem;animation:bob 6s ease-in-out infinite;max-width:270px}
+    .float i{flex:0 0 40px;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--green-ring);color:var(--green);font-style:normal}
     .float i svg{width:20px;height:20px}
-    .float b{display:block;font-weight:600}
+    .float b{display:block;font-weight:600;line-height:1.25}
     .float small{color:var(--muted)}
-    .f1{left:-40px;bottom:70px}
-    .f2{right:-20px;top:60px;animation-delay:-3s}
-    .f2 i{background:var(--mint-soft);color:var(--teal)}
-    @keyframes bob{50%{transform:translateY(-10px)}}
+    .f1{left:-36px;bottom:64px}
+    .f2{right:-18px;top:56px;animation-delay:-3s}
+    @keyframes bob{50%{transform:translateY(-8px)}}
 
     /* Marquee */
-    .marquee{background:var(--coral);color:#2B130A;overflow:hidden;padding:18px 0;transform:rotate(-1.2deg);margin:-14px -10px 0;position:relative;z-index:2}
-    .track{display:flex;gap:46px;width:max-content;animation:scroll 40s linear infinite;font-size:1.35rem;font-weight:600;letter-spacing:-.01em}
-    .track span{display:flex;align-items:center;gap:46px;white-space:nowrap}
-    .track span::after{content:"✦";font-size:1rem}
+    .marquee{border-block:1px solid var(--line);overflow:hidden;padding:16px 0;background:var(--bg)}
+    .track{display:flex;gap:40px;width:max-content;animation:scroll 44s linear infinite;font-size:1.2rem;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+    .track span{display:flex;align-items:center;gap:40px;white-space:nowrap}
+    .track span::after{content:"✦";font-size:.9rem;color:var(--green)}
     @keyframes scroll{to{transform:translateX(-50%)}}
 
-    .section{padding:120px 0}
+    .section{padding:112px 0}
+    .section.alt{background:var(--soft);border-block:1px solid var(--line)}
 
     /* Care Finder */
-    .finder-sec{padding-top:110px}
-    .fx{position:relative;isolation:isolate;overflow:hidden;border-radius:40px;background:linear-gradient(150deg,#0A4A50 0%,#063237 60%,#042A2E 100%);color:#fff;padding:56px;display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;box-shadow:var(--shadow)}
-    .fx::before{content:"";position:absolute;width:640px;height:640px;right:-220px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(20,128,138,.7),transparent 65%);z-index:-1}
-    .fx::after{content:"";position:absolute;width:520px;height:520px;left:-200px;bottom:-280px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,101,.22),transparent 65%);z-index:-1}
-    .fx .tag{background:rgba(159,231,214,.12);color:var(--mint)}
-    .fx h2{font-size:clamp(2.1rem,4vw,3.4rem)}
-    .fx h2 .light{color:var(--mint)}
-    .fx-intro{color:#B9D9D4;margin:18px 0 34px;max-width:420px}
+    .fx{position:relative;border-radius:32px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:52px;display:grid;grid-template-columns:.8fr 1.2fr;gap:52px}
+    .fx h2{font-size:clamp(2rem,3.8vw,3.2rem)}
+    .fx-intro{color:var(--muted);margin:16px 0 30px;max-width:420px}
     .fsteps{list-style:none;margin:0;padding:0;display:grid;gap:6px;position:relative}
-    .fsteps::before{content:"";position:absolute;left:19px;top:22px;bottom:22px;width:2px;background:rgba(159,231,214,.15)}
-    .fsteps::after{content:"";position:absolute;left:19px;top:22px;width:2px;height:var(--rail,0px);background:linear-gradient(var(--mint),var(--coral));transition:height .6s var(--ease)}
-    .fsteps li{position:relative;display:flex;align-items:center;gap:16px;padding:8px 0;color:#88AFAA;font-weight:500;transition:color .4s}
-    .fsteps li i{position:relative;z-index:1;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#0A3E43;border:2px solid rgba(159,231,214,.2);font-style:normal;font-weight:700;font-size:.9rem;transition:background .4s,border-color .4s,transform .4s var(--ease),color .4s}
-    .fsteps li small{display:block;font-size:.8rem;color:#6E9893;font-weight:400}
-    .fsteps li.active{color:#fff}
-    .fsteps li.active i{border-color:var(--coral);background:var(--coral);color:#2B130A;transform:scale(1.08)}
-    .fsteps li.done{color:#CFE8E4}
-    .fsteps li.done i{background:var(--mint);border-color:var(--mint);color:var(--deep)}
-    .stage{position:relative;min-height:440px;overflow:hidden}
+    .fsteps::before{content:"";position:absolute;left:19px;top:22px;bottom:22px;width:2px;background:var(--line)}
+    .fsteps::after{content:"";position:absolute;left:19px;top:22px;width:2px;height:var(--rail,0px);background:var(--green);transition:height .6s var(--ease)}
+    .fsteps li{position:relative;display:flex;align-items:center;gap:16px;padding:8px 0;color:var(--muted);font-weight:500;transition:color .4s}
+    .fsteps li i{position:relative;z-index:1;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--surface);border:2px solid var(--line-2);font-style:normal;font-weight:700;font-size:.9rem;transition:all .4s var(--ease)}
+    .fsteps li small{display:block;font-size:.8rem;color:var(--muted);font-weight:400}
+    .fsteps li.active{color:var(--ink)}
+    .fsteps li.active i{border-color:var(--green);background:var(--green);color:#fff;transform:scale(1.08)}
+    .fsteps li.done{color:var(--ink-2)}
+    .fsteps li.done i{border-color:var(--green);color:var(--green)}
+    .stage{position:relative;min-height:420px;overflow:hidden;padding:4px}
     .panel{display:flex;flex-direction:column;height:100%}
     .panel[hidden]{display:none}
-    .q{font-size:clamp(1.5rem,2.4vw,2rem);font-weight:600;letter-spacing:-.02em;line-height:1.15;margin:0 0 6px}
-    .qh{color:#A9CCC7;margin:0 0 24px;font-size:.98rem}
-    .opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-    .opt{position:relative;display:flex;align-items:center;gap:14px;text-align:left;padding:16px 46px 16px 16px;border-radius:18px;border:1.5px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:#fff;cursor:pointer;transition:transform .35s var(--ease),background .25s,border-color .25s,box-shadow .35s var(--ease)}
-    .opt:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
-    .opt .oi{flex:0 0 46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(159,231,214,.12);color:var(--mint);font-weight:700;font-size:1.1rem;transition:background .3s,color .3s,transform .4s var(--ease)}
-    .opt .oi svg{width:23px;height:23px}
-    .opt b{display:block;font-weight:600;font-size:1.02rem;line-height:1.25}
-    .opt small{display:block;color:#9CC5C0;font-size:.84rem;line-height:1.35;margin-top:2px}
-    .opt::after{content:"";position:absolute;right:14px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;border:1.5px solid rgba(255,255,255,.25);transition:all .3s var(--ease)}
-    .opt[aria-pressed="true"]{border-color:var(--coral);background:rgba(255,138,101,.13);box-shadow:0 14px 30px -16px rgba(255,138,101,.6)}
-    .opt[aria-pressed="true"] .oi{background:var(--coral);color:#2B130A;transform:rotate(-6deg) scale(1.05)}
-    .opt[aria-pressed="true"]::after{border-color:var(--coral);background:var(--coral) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B130A' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat;animation:pop .45s var(--ease)}
+    .q{font-size:clamp(1.35rem,2.3vw,1.85rem);font-weight:600;letter-spacing:-.02em;line-height:1.2;margin:0 0 6px;color:var(--ink)}
+    .qh{color:var(--muted);margin:0 0 22px;font-size:.98rem}
+    .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .opts.compact{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .opt{min-width:0}
+    .opt b,.opt small{overflow-wrap:anywhere}
+    .opt{position:relative;display:flex;align-items:center;gap:12px;text-align:left;padding:14px 44px 14px 14px;border-radius:16px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;transition:transform .35s var(--ease),border-color .25s,box-shadow .35s var(--ease),background .25s}
+    .opt:hover{border-color:var(--line-2);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+    .opt .oi{flex:0 0 44px;height:44px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--green-ring);color:var(--green);font-weight:700;font-size:1rem;transition:background .3s,color .3s,transform .4s var(--ease)}
+    .opt .oi svg{width:22px;height:22px}
+    .opt b{display:block;font-weight:600;font-size:1rem;line-height:1.25}
+    .opt small{display:block;color:var(--muted);font-size:.83rem;line-height:1.35;margin-top:2px}
+    .opt::after{content:"";position:absolute;right:14px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:7px;border:1.5px solid var(--line-2);transition:all .3s var(--ease)}
+    .opt[aria-pressed="true"]{border-color:var(--green);box-shadow:0 0 0 3px var(--green-glow)}
+    .opt[aria-pressed="true"] .oi{background:var(--green);color:#fff;border-color:var(--green);transform:rotate(-6deg) scale(1.04)}
+    .opt[aria-pressed="true"]::after{border-color:var(--green);background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat;animation:pop .45s var(--ease)}
     @keyframes pop{0%{transform:scale(.3)}60%{transform:scale(1.2)}100%{transform:scale(1)}}
-    .opts.wide{grid-template-columns:repeat(4,1fr)}
-    .opts.wide .opt{flex-direction:column;align-items:flex-start;padding:18px 16px 20px}
-    .opts.wide .opt .oi{flex:0 0 auto;width:56px;height:56px;font-size:1.4rem;margin-bottom:6px}
-    .opts.wide .opt::after{top:22px;margin-top:0}
-    .fnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:26px}
-    .back{background:none;border:0;color:#A9CCC7;font-weight:600;cursor:pointer;padding:12px 4px;display:inline-flex;align-items:center;gap:8px;transition:color .2s,opacity .3s}
-    .back:hover{color:#fff}
+    .opts.compact .opt{padding:12px 38px 12px 12px;gap:10px}
+    .opts.compact .opt .oi{flex-basis:34px;height:34px;border-radius:10px}
+    .opts.compact .opt .oi svg{width:18px;height:18px}
+    .opts.compact .opt::after{right:11px;width:20px;height:20px;margin-top:-10px}
+    .opts.wide{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .opts.wide .opt{flex-direction:column;align-items:flex-start;padding:16px 14px 18px}
+    .opts.wide .opt .oi{flex:0 0 auto;width:52px;height:52px;font-size:1.3rem;margin-bottom:6px}
+    .opts.wide .opt::after{top:20px;margin-top:0}
+    .fnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:24px}
+    .back{background:none;border:0;color:var(--muted);font-weight:600;cursor:pointer;padding:12px 4px;transition:color .2s,opacity .3s}
+    .back:hover{color:var(--ink)}
     .back[disabled]{opacity:0;pointer-events:none}
     .next[disabled]{opacity:.35;pointer-events:none;box-shadow:none}
-    .hint{font-size:.85rem;color:#88AFAA}
-    .plan-head{display:flex;align-items:center;gap:16px;margin-bottom:6px}
-    .plan-head .emblem{width:auto;height:58px}
-    .chips-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
-    .pchip{padding:8px 14px;border-radius:999px;background:rgba(159,231,214,.12);color:var(--mint);font-weight:600;font-size:.85rem}
-    .pchip.c{background:rgba(255,138,101,.16);color:#FFB79F}
+    .hint{font-size:.85rem;color:var(--muted)}
+    .plan-head{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+    .plan-head .emblem{width:auto;height:56px}
+    .chips-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+    .pchip{padding:7px 13px;border-radius:999px;border:1px solid var(--line-2);color:var(--ink-2);font-weight:600;font-size:.84rem;background:var(--surface)}
+    .pchip.g{border-color:var(--green);color:var(--green)}
     .recs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-    .rec{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
-    .rec .oi{flex:0 0 40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(159,231,214,.14);color:var(--mint)}
+    .rec{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;border:1px solid var(--line);background:var(--surface)}
+    .rec .oi{flex:0 0 40px;height:40px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--green-ring);color:var(--green)}
     .rec .oi svg{width:20px;height:20px}
     .rec b{display:block;font-weight:600}
-    .rec small{display:block;color:#9CC5C0;font-size:.82rem;line-height:1.35}
-    .plan-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px}
-    .restart{background:none;border:0;color:#A9CCC7;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:4px;padding:10px}
-    .spark{position:absolute;width:9px;height:9px;border-radius:50%;pointer-events:none;z-index:5}
+    .rec small{display:block;color:var(--muted);font-size:.83rem;line-height:1.35}
+    .plan-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
+    .restart{background:none;border:0;color:var(--muted);font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:4px;padding:10px}
+    .spark{position:absolute;width:8px;height:8px;border-radius:50%;pointer-events:none;z-index:5}
 
     /* About */
-    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
-    .quote{font-size:clamp(1.6rem,2.6vw,2.3rem);line-height:1.25;letter-spacing:-.02em;font-weight:300;margin:0}
-    .quote b{font-weight:600;color:var(--teal)}
-    .sig{display:flex;align-items:center;gap:14px;margin-top:34px}
-    .sig .av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--teal-2),var(--deep));color:#fff;display:grid;place-items:center;font-weight:700}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:end}
+    .quote{font-size:clamp(1.35rem,2.4vw,2.1rem);line-height:1.3;letter-spacing:-.015em;font-weight:300;margin:0;color:var(--ink)}
+    .quote b{font-weight:600;color:var(--green)}
+    .sig{display:flex;align-items:center;gap:14px;margin-top:30px}
+    .sig .av{width:56px;height:56px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;background:var(--surface)}
+    .sig .av img{height:36px;width:auto}
     .sig b{display:block}
     .sig span{color:var(--muted);font-size:.92rem}
-    .values{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
-    .value{padding:28px;border-radius:var(--r-md);background:var(--sand);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
-    .value:hover{transform:translateY(-5px);box-shadow:0 24px 50px -30px rgba(7,59,64,.35)}
-    .value i{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:var(--deep);color:var(--mint);margin-bottom:22px}
-    .value i svg{width:24px;height:24px}
-    .value b{display:block;font-size:1.15rem;margin-bottom:4px}
+    .values{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:64px}
+    .value{padding:26px;border-radius:var(--r-md);border:1px solid var(--line);background:var(--surface);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+    .value:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm);border-color:var(--line-2)}
+    .value i{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;border:1px solid var(--green-ring);color:var(--green);margin-bottom:20px}
+    .value i svg{width:22px;height:22px}
+    .value b{display:block;font-size:1.12rem;margin-bottom:2px}
     .value span{color:var(--muted);font-size:.95rem}
 
-    /* Services bento */
-    .services{background:var(--sand)}
-    .head{display:flex;justify-content:space-between;align-items:end;gap:50px;margin-bottom:56px}
+    /* Services */
+    .head{display:flex;justify-content:space-between;align-items:end;gap:48px;margin-bottom:48px}
     .head .lead{margin:0;max-width:440px}
-    .bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-    .svc{position:relative;background:#fff;border-radius:var(--r-md);padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:236px;transition:transform .45s var(--ease),box-shadow .45s var(--ease);overflow:hidden}
-    .svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-    .svc .ic{width:54px;height:54px;border-radius:16px;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;margin-bottom:30px;transition:transform .45s var(--ease)}
-    .svc:hover .ic{transform:rotate(-8deg) scale(1.06)}
-    .svc .ic svg{width:26px;height:26px}
-    .svc h3{margin-bottom:8px}
-    .svc p{margin:0;color:var(--muted);font-size:.96rem}
-    .svc.big{grid-column:span 2;grid-row:span 2;background:var(--deep);color:#fff;padding:40px}
-    .svc.big h3{font-size:2.4rem;letter-spacing:-.035em;font-weight:600}
-    .svc.big p{color:#C7E3DF;font-size:1.08rem;max-width:420px}
-    .svc.big .ic{background:rgba(159,231,214,.15);color:var(--mint)}
-    .svc.big::after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;border:44px solid rgba(159,231,214,.08);right:-110px;top:-110px}
+    .bento{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .svc{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:26px;display:flex;flex-direction:column;justify-content:space-between;min-height:220px;transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .3s;overflow:hidden}
+    .svc:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--line-2)}
+    .svc .ic{width:50px;height:50px;border-radius:14px;border:1px solid var(--green-ring);color:var(--green);display:grid;place-items:center;margin-bottom:26px;transition:transform .45s var(--ease),background .3s,color .3s}
+    .svc:hover .ic{transform:rotate(-8deg) scale(1.06);background:var(--green);color:#fff}
+    .svc .ic svg{width:24px;height:24px}
+    .svc h3{margin-bottom:6px}
+    .svc p{margin:0;color:var(--muted);font-size:.95rem}
+    .svc.big{grid-column:span 2;grid-row:span 2;padding:36px;border:2px solid var(--green)}
+    .svc.big h3{font-size:clamp(1.8rem,3vw,2.4rem);letter-spacing:-.03em}
+    .svc.big p{font-size:1.06rem;max-width:440px;color:var(--ink-2)}
+    .svc.big .ic{width:60px;height:60px;background:var(--green);color:#fff}
+    .svc.big .ic svg{width:28px;height:28px}
+    .svc.big::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;border:40px solid var(--green-glow);right:-100px;top:-100px}
     .svc.wide{grid-column:span 2}
-    .svc.pet{background:var(--coral-soft)}
-    .svc.pet .ic{background:#fff;color:#E8643C}
-    .new{position:absolute;top:22px;right:22px;padding:5px 11px;border-radius:999px;background:var(--coral);color:#2B130A;font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-    .note{font-size:.84rem;color:var(--teal);font-weight:600;margin-top:8px}
-    .cta-band{grid-column:1/-1;border-radius:var(--r-md);background:linear-gradient(110deg,var(--teal) 0%,var(--teal-2) 100%);color:#fff;padding:30px 36px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .cta-band h3{font-size:1.6rem}
-    .cta-band p{margin:6px 0 0;color:#D6EFEB}
+    .new{position:absolute;top:20px;right:20px;padding:4px 11px;border-radius:999px;background:var(--green);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+    .note{font-size:.84rem;color:var(--green);font-weight:600;margin-top:8px}
+    .cta-band{grid-column:1/-1;border-radius:var(--r-md);background:var(--black);color:#fff;padding:28px 34px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .cta-band h3{font-size:1.5rem;color:#fff}
+    .cta-band p{margin:4px 0 0;color:#C9CFCE}
 
     /* Promise */
-    .promise-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+    .promise-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
     .pimg{position:relative}
-    .pimg img{border-radius:var(--r-lg) var(--r-lg) var(--r-lg) 200px;aspect-ratio:1/1;object-fit:cover;width:100%}
-    .pbadge{position:absolute;right:-20px;bottom:40px;background:var(--mint);color:var(--deep);padding:22px 24px;border-radius:20px;max-width:250px;font-weight:600;font-size:1.05rem;line-height:1.3;box-shadow:var(--shadow)}
-    .plist{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:4px}
-    .plist li{display:grid;grid-template-columns:62px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+    .pimg img{border-radius:var(--r-lg) var(--r-lg) var(--r-lg) 180px;aspect-ratio:1/1;object-fit:cover;width:100%}
+    .pbadge{position:absolute;right:-18px;bottom:36px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--green);color:var(--ink);padding:18px 20px;border-radius:16px;max-width:250px;font-weight:600;font-size:1rem;line-height:1.35;box-shadow:var(--shadow)}
+    .plist{list-style:none;padding:0;margin:32px 0 0;display:grid}
+    .plist li{display:grid;grid-template-columns:56px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
     .plist li:last-child{border:0}
-    .plist .n{font-size:1.9rem;font-weight:300;color:var(--coral);line-height:1}
-    .plist b{display:block;font-size:1.15rem}
+    .plist .n{font-size:1.7rem;font-weight:300;color:var(--green);line-height:1}
+    .plist b{display:block;font-size:1.1rem}
     .plist span{color:var(--muted)}
 
     /* Who */
-    .who{background:var(--deeper);color:#fff;position:relative;overflow:hidden}
-    .who .lead{color:#A9CCC7}
-    .who .tag{background:rgba(159,231,214,.12);color:var(--mint)}
-    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-    .card{border-radius:var(--r-md);padding:30px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:background .3s,transform .45s var(--ease)}
-    .card:hover{background:rgba(255,255,255,.09);transform:translateY(-4px)}
-    .card small{display:inline-block;padding:6px 12px;border-radius:999px;background:rgba(255,138,101,.15);color:var(--coral);font-weight:600;font-size:.76rem;letter-spacing:.04em;text-transform:uppercase}
-    .card h3{font-size:1.6rem;margin:24px 0 10px}
-    .card p{color:#A9CCC7;margin:0}
-    .scope{margin-top:36px;padding:18px 22px;border-radius:16px;border:1px dashed rgba(159,231,214,.3);color:#A9CCC7;font-size:.92rem}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .card{border-radius:var(--r-md);padding:28px;background:var(--surface);border:1px solid var(--line);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+    .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+    .card small{display:inline-block;padding:4px 11px;border-radius:999px;border:1px solid var(--green);color:var(--green);font-weight:600;font-size:.74rem;letter-spacing:.05em;text-transform:uppercase}
+    .card h3{font-size:1.45rem;margin:20px 0 8px}
+    .card p{color:var(--muted);margin:0}
+    .scope{margin-top:30px;padding:16px 20px;border-radius:14px;border:1px dashed var(--line-2);color:var(--muted);font-size:.92rem;background:var(--surface)}
 
     /* Steps */
-    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
-    .step{position:relative;padding:30px 26px 34px;border-radius:var(--r-md);background:var(--sand);counter-increment:s}
-    .step::before{content:"0" counter(s);display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#fff;color:var(--teal);font-weight:700;margin-bottom:46px;box-shadow:0 8px 20px -10px rgba(7,59,64,.3)}
-    .step:nth-child(4)::before{background:var(--coral);color:#2B130A}
-    .step h3{margin-bottom:10px}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+    .step{position:relative;padding:28px 24px 30px;border-radius:var(--r-md);border:1px solid var(--line);background:var(--surface);counter-increment:s}
+    .step::before{content:"0" counter(s);display:grid;place-items:center;width:50px;height:50px;border-radius:50%;border:2px solid var(--green);color:var(--green);font-weight:700;margin-bottom:38px}
+    .step:nth-child(4)::before{background:var(--green);color:#fff}
+    .step h3{margin-bottom:8px}
     .step p{margin:0;color:var(--muted);font-size:.96rem}
 
     /* Areas */
-    .areas{background:var(--sand)}
-    .areas-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
-    .chips{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0 34px}
-    .chip{padding:12px 20px;border-radius:999px;background:#fff;font-weight:600;border:1px solid var(--line)}
-    .map{position:relative;aspect-ratio:1/0.9;border-radius:var(--r-lg);background:radial-gradient(circle at 50% 50%,var(--teal-2),var(--deep) 75%);overflow:hidden;box-shadow:var(--shadow)}
-    .map::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:40px 40px}
-    .ring{position:absolute;left:50%;top:52%;border:1px solid rgba(159,231,214,.25);border-radius:50%;transform:translate(-50%,-50%)}
-    .r1{width:30%;aspect-ratio:1}.r2{width:58%;aspect-ratio:1}.r3{width:86%;aspect-ratio:1}
-    .pin{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;color:var(--deep);padding:10px 16px 10px 12px;border-radius:999px;font-weight:600;box-shadow:0 14px 30px -12px rgba(0,0,0,.5);transform:translate(-50%,-50%)}
-    .pin::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 0 rgba(255,138,101,.7);animation:pulse 2.4s infinite}
-    .p-plano{left:60%;top:24%}.p-dallas{left:55%;top:52%}.p-arl{left:28%;top:70%}
-    .p-arl::before{animation-delay:.8s}.p-plano::before{animation-delay:1.6s}
-    @keyframes pulse{70%{box-shadow:0 0 0 14px rgba(255,138,101,0)}100%{box-shadow:0 0 0 0 rgba(255,138,101,0)}}
-    .map-label{position:absolute;left:28px;bottom:24px;color:#fff;font-size:1.5rem;font-weight:300;letter-spacing:-.02em}
-    .map-label b{font-weight:600}
+    .areas-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 30px}
+    .chip{padding:9px 16px;border-radius:999px;background:var(--surface);font-weight:600;border:1px solid var(--line-2);font-size:.95rem}
+    .map{position:relative;aspect-ratio:1/1;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--line);overflow:hidden;box-shadow:var(--shadow)}
+    .map::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;opacity:.6}
+    .ring{position:absolute;left:50%;top:48%;border:1px solid var(--green-ring);border-radius:50%;transform:translate(-50%,-50%)}
+    .r1{width:34%;aspect-ratio:1}.r2{width:64%;aspect-ratio:1}.r3{width:94%;aspect-ratio:1}
+    .pin{position:absolute;display:flex;align-items:center;gap:6px;background:var(--surface);color:var(--ink);padding:6px 11px 6px 8px;border-radius:999px;font-weight:600;font-size:.85rem;border:1px solid var(--line-2);box-shadow:var(--shadow-sm);transform:translate(-50%,-50%);white-space:nowrap}
+    .pin::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(13,92,99,.5);animation:pulse 2.6s infinite}
+    .pin:nth-of-type(3n)::before{animation-delay:.9s}.pin:nth-of-type(3n+1)::before{animation-delay:1.7s}
+    @keyframes pulse{70%{box-shadow:0 0 0 12px rgba(13,92,99,0)}100%{box-shadow:0 0 0 0 rgba(13,92,99,0)}}
+    .p-denton{left:33%;top:10%}.p-mckinney{left:79%;top:9%}.p-frisco{left:57%;top:21%}.p-plano{left:75%;top:32%}.p-richardson{left:68%;top:44%}
+    .p-irving{left:40%;top:54%}.p-dallas{left:66%;top:60%}.p-fortworth{left:17%;top:66%}.p-arlington{left:37%;top:76%}
+    .map-label{position:absolute;left:22px;bottom:18px;color:var(--ink);font-size:1.15rem;font-weight:300;letter-spacing:-.01em}
+    .map-label b{font-weight:600;color:var(--green)}
 
     /* FAQ */
-    .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+    .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
     details{border-bottom:1px solid var(--line)}
     details:first-child{border-top:1px solid var(--line)}
-    summary{list-style:none;cursor:pointer;padding:24px 0;display:flex;justify-content:space-between;gap:20px;font-weight:600;font-size:1.12rem}
+    summary{list-style:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:18px;font-weight:600;font-size:1.08rem}
     summary::-webkit-details-marker{display:none}
-    summary::after{content:"+";flex:0 0 36px;height:36px;border-radius:50%;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;font-size:1.3rem;font-weight:400;transition:transform .4s var(--ease),background .3s}
-    details[open] summary::after{transform:rotate(45deg);background:var(--coral);color:#2B130A}
-    details p{margin:0 0 24px;color:var(--muted);padding-right:50px}
+    summary::after{content:"+";flex:0 0 34px;height:34px;border-radius:50%;border:1.5px solid var(--line-2);color:var(--ink);display:grid;place-items:center;font-size:1.25rem;font-weight:400;transition:transform .4s var(--ease),background .3s,color .3s,border-color .3s}
+    details[open] summary::after{transform:rotate(45deg);background:var(--green);border-color:var(--green);color:#fff}
+    details p{margin:0 0 22px;color:var(--muted);padding-right:48px}
     details[open] p{animation:fadeup .45s var(--ease)}
     @keyframes fadeup{from{opacity:0;transform:translateY(-6px)}}
 
     /* Contact */
-    .contact{background:var(--deeper);color:#fff;border-radius:48px 48px 0 0}
-    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
-    .contact .lead{color:#A9CCC7}
-    .contact .tag{background:rgba(159,231,214,.12);color:var(--mint)}
-    .cc{display:grid;gap:12px;margin-top:36px}
-    .cc a,.cc div{display:flex;align-items:center;gap:16px;text-decoration:none;padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:background .2s}
-    .cc a:hover{background:rgba(255,255,255,.1)}
-    .cc i{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(159,231,214,.12);color:var(--mint);font-style:normal}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+    .cc{display:grid;gap:10px;margin-top:32px}
+    .cc>a,.cc>div{display:flex;align-items:center;gap:14px;text-decoration:none;padding:16px 18px;border-radius:16px;border:1px solid var(--line);background:var(--surface);transition:border-color .2s,transform .35s var(--ease)}
+    .cc>a:hover{border-color:var(--green);transform:translateY(-2px)}
+    .cc i{flex:0 0 42px;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;border:1px solid var(--green-ring);color:var(--green);font-style:normal}
     .cc i svg{width:20px;height:20px}
-    .cc small{display:block;color:#8FB8B2;font-size:.8rem}
-    .cc b{font-weight:600;font-size:1.08rem}
-    .urgent{margin-top:22px;font-size:.85rem;color:#8FB8B2}
-    .fbcta{display:flex;flex-direction:column;gap:2px;margin-top:22px;padding:16px 20px;border-radius:18px;text-decoration:none;background:linear-gradient(110deg,rgba(255,138,101,.18),rgba(255,138,101,.06));border:1px solid rgba(255,138,101,.35);transition:transform .35s var(--ease),background .3s}
-    .fbcta:hover{transform:translateY(-3px);background:linear-gradient(110deg,rgba(255,138,101,.26),rgba(255,138,101,.1))}
-    .fbcta span{color:#CFE8E4;font-size:.9rem}
-    .fbcta b{color:#FFB79F;font-weight:600}
-    form{background:#fff;color:var(--ink);border-radius:var(--r-lg);padding:38px;transition:box-shadow .6s var(--ease)}
+    .cc .t{min-width:0}
+    .cc small{display:block;color:var(--muted);font-size:.8rem}
+    .cc b{display:block;font-weight:600;font-size:1.02rem;overflow-wrap:anywhere}
+    .urgent{margin-top:18px;font-size:.86rem;color:var(--muted)}
+    .fbcta{display:flex;flex-direction:column;gap:2px;margin-top:18px;padding:16px 18px;border-radius:16px;text-decoration:none;border:1.5px solid var(--green);background:var(--surface);transition:transform .35s var(--ease),box-shadow .35s}
+    .fbcta:hover{transform:translateY(-3px);box-shadow:var(--shadow-sm)}
+    .fbcta span{color:var(--muted);font-size:.9rem}
+    .fbcta b{color:var(--green);font-weight:600}
+    form{position:relative;background:var(--surface);color:var(--ink);border-radius:var(--r-lg);padding:36px;border:1px solid var(--line);box-shadow:var(--shadow)}
     form.glow{animation:glow 1.8s var(--ease)}
-    @keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(255,138,101,0)}25%{box-shadow:0 0 0 8px rgba(255,138,101,.55)}}
-    form h3{font-size:1.9rem}
-    .fi{color:var(--muted);margin:8px 0 24px;font-size:.95rem}
+    @keyframes glow{0%,100%{box-shadow:var(--shadow)}25%{box-shadow:0 0 0 6px var(--green-ring),var(--shadow)}}
+    form h3{font-size:1.7rem}
+    .fi{color:var(--muted);margin:6px 0 22px;font-size:.95rem}
     .fg{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-    .f{display:grid;gap:6px}.f.full{grid-column:1/-1}
-    .f label{font-size:.85rem;font-weight:600}
-    .f input,.f select,.f textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px 15px;background:var(--sand);color:var(--ink);transition:border-color .2s,background .2s}
-    .f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--teal-2);background:#fff}
-    .f textarea{min-height:120px;resize:vertical}
-    form .btn{width:100%;justify-content:center;margin-top:20px}
+    .f{display:grid;gap:6px;min-width:0}.f.full{grid-column:1/-1}
+    .f>label,.f .lbl-g{font-size:.86rem;font-weight:600;color:var(--ink)}
+    .f .lbl-g small{font-weight:400;color:var(--muted)}
+    .f input,.f select,.f textarea{width:100%;border:1.5px solid var(--line-2);border-radius:12px;padding:12px 14px;background:var(--surface);color:var(--ink);transition:border-color .2s,box-shadow .2s}
+    .f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-glow)}
+    .f textarea{min-height:110px;resize:vertical}
+    .cks{display:flex;flex-wrap:wrap;gap:8px}
+    .ck{position:relative;cursor:pointer}
+    .ck input{position:absolute;opacity:0;width:1px;height:1px}
+    .ck span{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:999px;border:1.5px solid var(--line-2);font-size:.9rem;font-weight:500;background:var(--surface);transition:all .25s var(--ease)}
+    .ck span::before{content:"+";font-weight:700;color:var(--green)}
+    .ck:hover span{border-color:var(--ink-2)}
+    .ck input:checked+span{border-color:var(--green);background:var(--green);color:#fff}
+    .ck input:checked+span::before{content:"✓";color:#fff;animation:pop .35s var(--ease)}
+    .gerr{color:#B42318;font-size:.85rem;margin:2px 0 0}
+    form>.btn{width:100%;margin-top:20px}
     .pn{font-size:.8rem;color:var(--muted);margin:12px 0 0}
-    form{position:relative}
+    .pn a{color:var(--green)}
     .hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
-    .ferr{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:var(--coral-soft);color:#7A2E14;font-size:.9rem}
+    .ferr{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:#FEF3F2;border:1px solid #FECDCA;color:#912018;font-size:.9rem}
     .ferr a{font-weight:600}
-    form.busy .btn{pointer-events:none;opacity:.75}
-    form.busy .btn .ar{animation:spinr .8s linear infinite}
+    form.busy>.btn{pointer-events:none;opacity:.75}
+    form.busy>.btn .ar{animation:spinr .8s linear infinite}
     @keyframes spinr{to{transform:rotate(360deg)}}
-    .sent{position:absolute;inset:0;border-radius:inherit;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:38px;animation:fadeup .6s var(--ease)}
+    .sent{position:absolute;inset:0;border-radius:inherit;background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:36px;animation:fadeup .6s var(--ease)}
     .sent[hidden]{display:none}
-    .sent h3{font-size:2rem;margin:18px 0 8px}
-    .sent p{color:var(--muted);max-width:340px;margin:0 0 24px}
-    .tick{width:84px;height:84px}
-    .tick circle{fill:var(--mint-soft);stroke:var(--teal-2);stroke-width:2.5;stroke-dasharray:151;stroke-dashoffset:151;animation:draw .8s var(--ease) forwards}
-    .tick path{fill:none;stroke:var(--teal);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:draw .5s .55s var(--ease) forwards}
+    .sent h3{font-size:1.9rem;margin:16px 0 8px}
+    .sent p{color:var(--muted);max-width:340px;margin:0 0 22px}
+    .tick{width:80px;height:80px}
+    .tick circle{fill:none;stroke:var(--green);stroke-width:2.5;stroke-dasharray:151;stroke-dashoffset:151;animation:draw .8s var(--ease) forwards}
+    .tick path{fill:none;stroke:var(--green);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:draw .5s .55s var(--ease) forwards}
     @keyframes draw{to{stroke-dashoffset:0}}
 
-    footer{background:var(--deeper);color:#8FB8B2;padding:30px 0 110px;overflow:hidden}
-    .fwm{font-size:clamp(4rem,17vw,15rem);font-weight:700;letter-spacing:-.06em;line-height:.85;color:rgba(159,231,214,.08);margin:0 0 30px;white-space:nowrap}
+    footer{background:var(--bg);color:var(--muted);padding:24px 0 40px;border-top:1px solid var(--line);overflow:hidden}
+    .fwm{font-size:clamp(3.6rem,16vw,14rem);font-weight:700;letter-spacing:-.06em;line-height:.9;color:var(--soft);-webkit-text-stroke:1px var(--line);margin:0 0 24px;white-space:nowrap}
     .fwm span{font-weight:300}
-    .frow{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding-top:24px;font-size:.92rem}
-    .frow nav{display:flex;gap:20px;flex-wrap:wrap}
-    .frow a{text-decoration:none}.frow a:hover{color:#fff}
+    .frow{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px;font-size:.92rem}
+    .frow nav{display:flex;gap:6px 18px;flex-wrap:wrap}
+    .frow a{text-decoration:none;color:var(--ink)}.frow a:hover{color:var(--green)}
     .mcta{display:none}
 
     /* Reveal */
-    .rv{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+    .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
     .rv.in{opacity:1;transform:none}
 
-    @media(max-width:1100px){.cards{grid-template-columns:1fr 1fr}.values{grid-template-columns:1fr 1fr}}
-    .links a{white-space:nowrap}
+    /* ---------- Responsive ---------- */
     @media(max-width:1320px){.tel{display:none}}
     @media(max-width:1160px){
       .links a:not(.btn){display:none}.menu{display:block}
-      .links.open{position:absolute;top:80px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch;background:#fff;border-radius:24px;padding:14px;box-shadow:var(--shadow);animation:drop .35s var(--ease)}
+      .links.open{position:absolute;top:84px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:12px;box-shadow:var(--shadow);animation:drop .35s var(--ease)}
       @keyframes drop{from{opacity:0;transform:translateY(-8px)}}
-      .links.open a:not(.btn){display:block}
-      .links.open .menu{position:absolute;top:-70px;right:-10px}
+      .links.open a:not(.btn){display:block;padding:12px 14px}
+      .links.open .menu{position:absolute;top:-72px;right:-10px}
+      .cards,.values{grid-template-columns:1fr 1fr}
     }
     @media(max-width:1020px){
-      .hero-grid,.about-grid,.promise-grid,.areas-grid,.faq-grid,.contact-grid,.fx{grid-template-columns:1fr;gap:44px}
-      .fx{padding:40px}
+      .hero-grid,.about-grid,.promise-grid,.areas-grid,.faq-grid,.contact-grid,.fx{grid-template-columns:1fr;gap:40px}
+      .hero{padding:140px 0 80px}
+      .hero-media{max-width:500px;margin:0 auto;width:100%}
+      .fx{padding:36px}
       .fsteps{grid-template-columns:repeat(4,1fr);gap:8px}
       .fsteps::before,.fsteps::after{display:none}
-      .fsteps li{flex-direction:column;align-items:flex-start;gap:8px;font-size:.88rem}
+      .fsteps li{flex-direction:column;align-items:flex-start;gap:8px;font-size:.88rem;line-height:1.25}
       .fsteps li small{display:none}
-      .fx-intro{margin-bottom:26px}
-      .hero-media{max-width:520px}
+      .stage{min-height:0}
       .bento{grid-template-columns:1fr 1fr}
       .steps{grid-template-columns:1fr 1fr}
-      .head{display:block}.head .lead{margin-top:20px}
-      .f1{left:-10px}.f2{right:-10px}
-      .pbadge{right:16px}
+      .head{display:block}.head .lead{margin-top:16px}
+      .f1{left:-8px}.f2{right:-8px}
+      .pbadge{right:14px}
       .opts.wide{grid-template-columns:1fr 1fr}
+      .map{max-width:560px;width:100%;margin:0 auto}
     }
     @media(max-width:640px){
       body{font-size:16px}
       .wrap{width:calc(100% - 28px)}
-      .nav{inset:10px 0 auto}
-      .nav-in,.nav.scrolled .nav-in{height:60px;padding:0 6px 0 12px}
-      .brand b{font-size:1.12rem}.brand small{font-size:.45rem;letter-spacing:.14em}.brand .emblem,.nav.scrolled .brand .emblem{height:42px}
-      .links .btn{display:none}.links.open .btn{display:flex;justify-content:center}
-      .hero{padding:120px 0 70px}
-      .stats{gap:22px}
-      .section{padding:80px 0}
-      .finder-sec{padding-top:80px}
-      .fx{padding:28px 20px;border-radius:30px}
-      .fsteps li{font-size:.78rem}
-      .fsteps li i{width:34px;height:34px}
-      .opts,.recs{grid-template-columns:1fr}
-      .opts.wide{grid-template-columns:1fr 1fr}
-      .stage{min-height:0}
+      .section{padding:72px 0}
+      .nav{inset:10px 0 auto}.nav.scrolled{inset:6px 0 auto}
+      .nav-in,.nav.scrolled .nav-in{height:60px;padding:0 6px 0 10px;gap:8px}
+      .brand{gap:8px}
+      .brand .emblem,.nav.scrolled .brand .emblem{height:38px}
+      .brand b{font-size:1.06rem}.brand small{font-size:.42rem;letter-spacing:.13em}
+      .links .btn{display:none}.links.open .btn{display:flex;margin:6px 0 0}
+      .links.open{top:72px;left:0;right:0}
+      .links.open .menu{top:-60px;right:6px}
+      .hero{padding:110px 0 56px}
+      h1{font-size:clamp(2.3rem,11vw,3.2rem)}
+      h2{font-size:clamp(1.8rem,8.4vw,2.5rem)}
+      .hero .lead{margin:18px 0 26px}
+      .hero-actions .btn{flex:1 1 100%}
+      .stats{grid-template-columns:repeat(3,1fr);gap:10px;margin-top:34px}
+      .stat{padding-left:10px}
+      .stat b{font-size:1.25rem}.stat b small{font-size:.75rem}
+      .stat span{font-size:.74rem;line-height:1.3;display:block}
+      .hero-media{max-width:340px}
+      .hero-media::before{display:none}
+      .float{position:static;margin-top:12px;max-width:none;animation:none;box-shadow:var(--shadow-sm)}
+      .f2{display:none}
+      .rings{width:700px;height:700px;right:-420px;top:30%}
+      .marquee{padding:12px 0}.track{font-size:1rem;gap:28px}.track span{gap:28px}
+      .fx{padding:24px 16px;border-radius:24px}
+      .fx-intro{margin:12px 0 22px}
+      .fsteps li{font-size:.72rem}
+      .fsteps li i{width:32px;height:32px;font-size:.8rem}
+      .opts,.recs{grid-template-columns:minmax(0,1fr)}
+      .opts.compact{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+      .opts.compact .opt{padding:12px 34px 12px 12px}
+      .opts.compact .opt .oi{display:none}
+      .opts.compact .opt::after{right:10px}
+      .opts.wide{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+      .opts.wide .opt{padding:14px 12px 16px}
+      .opts.wide .opt .oi{width:44px;height:44px;font-size:1.1rem}
+      .opt{padding:12px 40px 12px 12px}
+      .opt .oi{flex-basis:40px;height:40px}
+      .fnav .btn{flex:1;max-width:220px}
+      .plan-actions .btn{flex:1 1 100%}
+      .about-grid{gap:28px}
+      .values{margin-top:40px}
       .bento,.steps,.cards,.values{grid-template-columns:1fr}
+      .svc{min-height:0;padding:22px}
+      .svc .ic{margin-bottom:18px}
       .svc.big,.svc.wide,.cta-band{grid-column:auto;grid-row:auto}
-      .svc.big h3{font-size:2rem}
-      .cta-band{flex-direction:column;align-items:flex-start;padding:28px}
+      .svc.big{padding:26px}
+      .cta-band{flex-direction:column;align-items:stretch;padding:24px}
+      .cta-band .btn{width:100%}
+      .pimg img{border-radius:var(--r-lg) var(--r-lg) var(--r-lg) 120px}
+      .pbadge{position:static;max-width:none;margin-top:12px;box-shadow:none}
+      .plist li{grid-template-columns:44px 1fr}
+      .step::before{margin-bottom:22px}
+      .chips{gap:6px}.chip{padding:7px 12px;font-size:.86rem}
+      .pin{font-size:.68rem;padding:4px 8px 4px 6px;gap:4px}
+      .pin::before{width:7px;height:7px}
+      .map-label{font-size:.92rem;left:14px;bottom:12px}
+      details p{padding-right:0}
+      summary{font-size:1rem}
       .fg{grid-template-columns:1fr}
-      form{padding:26px 20px}
-      .contact{border-radius:32px 32px 0 0}
-      .float{font-size:.8rem;padding:10px 14px}.f2{display:none}
-      .mcta{position:fixed;z-index:60;left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-radius:999px;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -10px rgba(7,59,64,.5)}
-      .mcta .btn{min-height:48px;justify-content:center;padding:0 12px}
+      form{padding:24px 16px}
+      .ck span{font-size:.86rem;padding:7px 11px}
+      .mcta{position:fixed;z-index:60;left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-radius:999px;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:var(--shadow)}
+      .mcta .btn{min-height:46px;padding:0 12px}
+      footer{padding-bottom:100px}
+      .frow{flex-direction:column;align-items:flex-start}
     }
+    @media(max-width:370px){.brand small{display:none}.opts.wide{grid-template-columns:minmax(0,1fr)}}
     @media(prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
       *,*::before,*::after{animation:none!important;transition:none!important}
@@ -413,7 +461,7 @@
     }
   </style>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Lorna Care","slogan":"Care that feels like home.","description":"Flexible 4, 12 and 24-hour care at home: companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care.","url":"https://lornacare.net/","logo":"https://lornacare.net/assets/emblem-teal.png","image":"https://lornacare.net/assets/lorna_care_hero.jpg","telephone":"+1-469-345-1426","email":"care@lornacare.net","founder":{"@type":"Person","name":"Elizabeth Kisio"},"areaServed":[{"@type":"City","name":"Dallas","containedInPlace":{"@type":"State","name":"Texas"}},{"@type":"City","name":"Plano","containedInPlace":{"@type":"State","name":"Texas"}},{"@type":"City","name":"Arlington","containedInPlace":{"@type":"State","name":"Texas"}}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Home care and pet care services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Companion care"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Personal care"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Senior care"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Meal prep"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Errands"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Meds pick-up"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Light housekeeping"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pet care"}}]}}
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Lorna Care","slogan":"Care that feels like home.","description":"Flexible 4, 12 and 24-hour care at home across Dallas–Fort Worth: companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care.","url":"https://lornacare.net/","logo":"https://lornacare.net/assets/emblem-teal.png","image":"https://lornacare.net/assets/lorna_care_hero.jpg","telephone":"+1-469-345-1426","email":"care@lornacare.net","areaServed":[{"@type":"City","name":"Dallas"},{"@type":"City","name":"Fort Worth"},{"@type":"City","name":"Arlington"},{"@type":"City","name":"Plano"},{"@type":"City","name":"Richardson"},{"@type":"City","name":"Irving"},{"@type":"City","name":"Denton"},{"@type":"City","name":"McKinney"},{"@type":"City","name":"Frisco"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Home care and pet care services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Companion care"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Personal care"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Senior care"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Meal prep"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Errands"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Meds pick-up"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Light housekeeping"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pet care"}}]}}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -422,13 +470,12 @@
     {"@type":"Question","name":"Do you look after pets?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pet care covers feeding, fresh water, walks and company — on its own or alongside care for the pet’s owner. Let us know about the pet when you call."}},
     {"@type":"Question","name":"Do you provide nursing or medical services?","acceptedAnswer":{"@type":"Answer","text":"No nursing or medical services are offered on this website. Meds pick-up does not include medication administration. Please call to confirm whether a requested task is within scope."}},
     {"@type":"Question","name":"How much does care cost?","acceptedAnswer":{"@type":"Answer","text":"Lorna Care offers affordable rates. Your exact rate is confirmed after discussing the support, location and schedule you need."}},
-    {"@type":"Question","name":"Where is service available?","acceptedAnswer":{"@type":"Answer","text":"Dallas, Plano and Arlington, Texas. Availability varies by address and requested hours, so please call before making plans."}},
-    {"@type":"Question","name":"How do I get started?","acceptedAnswer":{"@type":"Answer","text":"Use the care finder, call Elizabeth at 469-345-1426, email care@lornacare.net or use the request form."}}
+    {"@type":"Question","name":"Where is service available?","acceptedAnswer":{"@type":"Answer","text":"Across Dallas–Fort Worth: Dallas, Fort Worth, Arlington, Plano, Richardson, Irving, Denton, McKinney and Frisco, Texas. Availability varies by address and requested hours, so please call before making plans."}},
+    {"@type":"Question","name":"How do I get started?","acceptedAnswer":{"@type":"Answer","text":"Use the care finder, call 469-345-1426, email care@lornacare.net or use the request form."}}
   ]}
-  </script></head>
+  </script>
+</head>
 <body>
-
-
   <a class="skip" href="#main">Skip to main content</a>
   <div class="progress" aria-hidden="true"></div>
 
@@ -439,9 +486,9 @@
         <span class="wm"><b>LORNA CARE</b><small>Compassion in every moment</small></span>
       </a>
       <nav class="links" id="links" aria-label="Primary">
-        <a href="#services">Services</a><a href="#finder">Care finder</a><a href="#about">About</a><a href="#process">How it works</a><a href="#faq">FAQs</a>
+        <a href="#services">Services</a><a href="#finder">Care finder</a><a href="#about">About</a><a href="#process">How it works</a><a href="#areas">Areas</a><a href="#faq">FAQs</a>
         <a class="tel" href="tel:+14693451426">469-345-1426</a>
-        <a class="btn btn-coral" href="#contact">Request care <span class="ar">→</span></a>
+        <a class="btn btn-green" href="#contact">Request care <span class="ar">→</span></a>
         <button class="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span><span></span><span></span></button>
       </nav>
     </div>
@@ -450,24 +497,20 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero" id="home">
-      <div class="hero-bg" aria-hidden="true">
-        <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
-        <svg class="rings" viewBox="0 0 1100 1100"><circle cx="550" cy="550" r="200"/><circle cx="550" cy="550" r="320"/><circle cx="550" cy="550" r="440"/><circle cx="550" cy="550" r="540"/><circle class="arc" cx="550" cy="550" r="440"/><circle class="arc c" cx="550" cy="550" r="320"/></svg>
-        <span class="grain"></span>
-      </div>
+      <svg class="rings" viewBox="0 0 1100 1100" aria-hidden="true"><circle cx="550" cy="550" r="200"/><circle cx="550" cy="550" r="320"/><circle cx="550" cy="550" r="440"/><circle cx="550" cy="550" r="540"/><circle class="arc" cx="550" cy="550" r="440"/><circle class="arc b" cx="550" cy="550" r="320"/></svg>
       <div class="wrap hero-grid">
         <div class="rv">
-          <span class="tag">Senior & pet care in Dallas · Plano · Arlington</span>
+          <span class="tag">Senior & pet care across Dallas–Fort Worth</span>
           <h1>Care that feels <span class="light">like home.</span></h1>
           <p class="lead">Care you can trust, comfort they deserve. Companionship, personal care, meals, errands and a tidy home — and a little love for the pets, too — in flexible 4, 12 or 24-hour blocks.</p>
           <div class="hero-actions">
-            <a class="btn btn-coral" href="#finder">Find the right care <span class="ar">→</span></a>
-            <a class="btn btn-ghost" href="#contact">Talk with Elizabeth</a>
+            <a class="btn btn-green" href="#finder">Find the right care <span class="ar">→</span></a>
+            <a class="btn btn-line" href="#contact">Talk to our senior manager</a>
           </div>
           <div class="stats">
-            <div class="stat"><b>4 · 12 · 24<small>hr</small></b><span>Flexible care blocks</span></div>
+            <div class="stat"><b>4·12·24<small>hr</small></b><span>Flexible care blocks</span></div>
             <div class="stat"><b>8</b><span>Ways we help</span></div>
-            <div class="stat"><b>3 cities</b><span>Local across DFW</span></div>
+            <div class="stat"><b>9 cities</b><span>Across DFW</span></div>
           </div>
         </div>
         <div class="hero-media rv">
@@ -484,74 +527,64 @@
     </div></div>
 
     <!-- CARE FINDER -->
-    <section class="section finder-sec" id="finder">
+    <section class="section" id="finder">
       <div class="wrap">
         <div class="fx rv">
           <div>
             <span class="tag">Care finder</span>
-            <h2>The right care,<br><span class="light">in four taps.</span></h2>
-            <p class="fx-intro">Answer four quick questions and we’ll put together a starting plan you can send straight to Elizabeth.</p>
+            <h2>The right care,<br><span class="light">in four steps.</span></h2>
+            <p class="fx-intro">Answer four quick questions — pick as many options as you need — and send the plan straight to our senior manager.</p>
             <ol class="fsteps" id="fsteps">
               <li class="active"><i>1</i><div>Who it’s for<small>Yourself, family — or a pet</small></div></li>
-              <li><i>2</i><div>What would help<small>Pick as many as you like</small></div></li>
+              <li><i>2</i><div>What would help<small>Everything that applies</small></div></li>
               <li><i>3</i><div>How much time<small>4, 12 or 24 hours</small></div></li>
-              <li><i>4</i><div>Where<small>Dallas, Plano or Arlington</small></div></li>
+              <li><i>4</i><div>Where<small>Nine cities across DFW</small></div></li>
             </ol>
           </div>
 
           <div class="stage" id="stage" aria-live="polite">
-            <!-- Step 1 -->
             <div class="panel" data-step="0">
               <p class="q">Who are you finding care for?</p>
-              <p class="qh">Choose one.</p>
-              <div class="opts" data-key="who" data-single>
-                <button class="opt" type="button" aria-pressed="false" data-v="Myself" data-rel="Myself"><span class="oi" data-icon="user"></span><span><b>Myself</b><small>Support to stay independent</small></span></button>
-                <button class="opt" type="button" aria-pressed="false" data-v="A parent" data-rel="Parent"><span class="oi" data-icon="heart"></span><span><b>A parent</b><small>Mom, dad or in-law</small></span></button>
-                <button class="opt" type="button" aria-pressed="false" data-v="My spouse or partner" data-rel="Spouse or partner"><span class="oi" data-icon="users"></span><span><b>Spouse or partner</b><small>Extra help at home</small></span></button>
-                <button class="opt" type="button" aria-pressed="false" data-v="A loved one" data-rel="Relative or friend"><span class="oi" data-icon="home"></span><span><b>Another loved one</b><small>Relative or friend</small></span></button>
-                <button class="opt" type="button" aria-pressed="false" data-v="My pet" data-rel="Pet care only" data-pre="pet"><span class="oi" data-icon="paw"></span><span><b>My pet</b><small>Feeding, walks and company</small></span></button>
+              <p class="qh">Choose everyone who needs help.</p>
+              <div class="opts" data-key="who">
+                <button class="opt" type="button" aria-pressed="false" data-v="Myself"><span class="oi" data-icon="user"></span><span><b>Myself</b><small>Support to stay independent</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="A parent"><span class="oi" data-icon="heart"></span><span><b>A parent</b><small>Mom, dad or in-law</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="Spouse or partner"><span class="oi" data-icon="users"></span><span><b>Spouse or partner</b><small>Extra help at home</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="Relative or friend"><span class="oi" data-icon="home"></span><span><b>Another loved one</b><small>Relative or friend</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="My pet" data-pre="pet"><span class="oi" data-icon="paw"></span><span><b>My pet</b><small>Feeding, walks and company</small></span></button>
               </div>
-              <div class="fnav"><button class="back" type="button" disabled>← Back</button><span class="hint">Tap an answer to continue</span></div>
+              <div class="fnav"><button class="back" type="button" disabled>← Back</button><button class="btn btn-green next" type="button" disabled>Next <span class="ar">→</span></button></div>
             </div>
-            <!-- Step 2 -->
             <div class="panel" data-step="1" hidden>
               <p class="q">What would make the day easier?</p>
               <p class="qh">Pick everything that applies.</p>
               <div class="opts" data-key="needs" id="needOpts"></div>
-              <div class="fnav"><button class="back" type="button">← Back</button><button class="btn btn-coral next" type="button" disabled>Next <span class="ar">→</span></button></div>
+              <div class="fnav"><button class="back" type="button">← Back</button><button class="btn btn-green next" type="button" disabled>Next <span class="ar">→</span></button></div>
             </div>
-            <!-- Step 3 -->
             <div class="panel" data-step="2" hidden>
               <p class="q">How much time would help?</p>
-              <p class="qh">Care comes in flexible blocks — you can change it later.</p>
-              <div class="opts wide" data-key="hours" data-single>
-                <button class="opt" type="button" aria-pressed="false" data-v="4 hours" data-block="4 hours"><span class="oi">4h</span><span><b>4 hours</b><small>A helping hand for part of the day</small></span></button>
-                <button class="opt" type="button" aria-pressed="false" data-v="12 hours" data-block="12 hours"><span class="oi">12h</span><span><b>12 hours</b><small>Day or overnight support</small></span></button>
-                <button class="opt" type="button" aria-pressed="false" data-v="24 hours" data-block="24 hours"><span class="oi">24h</span><span><b>24 hours</b><small>Round-the-clock presence</small></span></button>
-                <button class="opt" type="button" aria-pressed="false" data-v="Not sure yet" data-block="Not sure yet"><span class="oi">?</span><span><b>Not sure yet</b><small>We’ll help you decide</small></span></button>
+              <p class="qh">Choose one or more — schedules can mix blocks.</p>
+              <div class="opts wide" data-key="hours">
+                <button class="opt" type="button" aria-pressed="false" data-v="4 hours"><span class="oi">4h</span><span><b>4 hours</b><small>A helping hand for part of the day</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="12 hours"><span class="oi">12h</span><span><b>12 hours</b><small>Day or overnight support</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="24 hours"><span class="oi">24h</span><span><b>24 hours</b><small>Round-the-clock presence</small></span></button>
+                <button class="opt" type="button" aria-pressed="false" data-v="Not sure yet"><span class="oi">?</span><span><b>Not sure yet</b><small>We’ll help you decide</small></span></button>
               </div>
-              <div class="fnav"><button class="back" type="button">← Back</button><span class="hint">Tap an answer to continue</span></div>
+              <div class="fnav"><button class="back" type="button">← Back</button><button class="btn btn-green next" type="button" disabled>Next <span class="ar">→</span></button></div>
             </div>
-            <!-- Step 4 -->
             <div class="panel" data-step="3" hidden>
               <p class="q">Where is care needed?</p>
-              <p class="qh">We currently serve three DFW communities.</p>
-              <div class="opts" data-key="city" data-single>
-                <button class="opt" type="button" aria-pressed="false" data-v="Dallas"><span class="oi" data-icon="pin"></span><span><b>Dallas</b></span></button>
-                <button class="opt" type="button" aria-pressed="false" data-v="Plano"><span class="oi" data-icon="pin"></span><span><b>Plano</b></span></button>
-                <button class="opt" type="button" aria-pressed="false" data-v="Arlington"><span class="oi" data-icon="pin"></span><span><b>Arlington</b></span></button>
-                <button class="opt" type="button" aria-pressed="false" data-v="Other / nearby"><span class="oi" data-icon="pin"></span><span><b>Somewhere nearby</b><small>Call to check availability</small></span></button>
-              </div>
-              <div class="fnav"><button class="back" type="button">← Back</button><span class="hint">Tap an answer to see your plan</span></div>
+              <p class="qh">Choose one or more cities.</p>
+              <div class="opts compact" data-key="cities" id="cityOpts"></div>
+              <div class="fnav"><button class="back" type="button">← Back</button><button class="btn btn-green next" type="button" disabled>See my plan <span class="ar">→</span></button></div>
             </div>
-            <!-- Result -->
             <div class="panel" data-step="4" hidden>
-              <div class="plan-head"><img class="emblem" src="assets/emblem-white.png" alt="" width="148" height="162"><div><p class="q" style="margin:0">Your care plan is ready</p><span class="hint">A starting point — Elizabeth will tailor it with you.</span></div></div>
+              <div class="plan-head"><img class="emblem" src="assets/emblem-teal.png" alt="" width="148" height="162"><div><p class="q" style="margin:0">Your care plan is ready</p><span class="hint">A starting point — our senior manager will tailor it with you.</span></div></div>
               <div class="chips-row" id="planChips"></div>
               <div class="recs" id="recs"></div>
               <div class="plan-actions">
-                <button class="btn btn-coral" type="button" id="sendPlan">Send my plan to Elizabeth <span class="ar">→</span></button>
-                <a class="btn btn-ghost" href="tel:+14693451426">Call 469-345-1426</a>
+                <button class="btn btn-green" type="button" id="sendPlan">Send my plan <span class="ar">→</span></button>
+                <a class="btn btn-line" href="tel:+14693451426">Call 469-345-1426</a>
                 <button class="restart" type="button" id="restart">Start over</button>
               </div>
             </div>
@@ -561,26 +594,26 @@
     </section>
 
     <!-- ABOUT -->
-    <section class="section" id="about">
+    <section class="section alt" id="about">
       <div class="wrap">
         <div class="about-grid">
           <div class="rv"><span class="tag">About Lorna Care</span><h2>Care you can trust.<br><span class="light">Comfort they deserve.</span></h2></div>
           <div class="rv">
             <p class="quote">“The right help should fit naturally into a person’s day. We learn the routines and little things that matter — then <b>shape care around them</b>, protecting dignity and independence.”</p>
-            <div class="sig"><span class="av">EK</span><div><b>Elizabeth Kisio</b><span>Founder · Group Home & Residential Care Provider</span></div></div>
+            <div class="sig"><span class="av"><img src="assets/emblem-teal.png" alt="" width="148" height="162"></span><div><b>Senior Manager</b><span>Lorna Care</span></div></div>
           </div>
         </div>
         <div class="values">
-          <div class="value rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></i><b>Compassion</b><span>We care with heart.</span></div>
-          <div class="value rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-6h6v6"/></svg></i><b>Comfort</b><span>A place to feel at home.</span></div>
-          <div class="value rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg></i><b>Trust</b><span>Reliable care you can count on.</span></div>
-          <div class="value rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="3"/><path d="M16 14.2a5.5 5.5 0 0 1 6 5.8"/></svg></i><b>Community</b><span>Together, we thrive.</span></div>
+          <div class="value rv"><i data-icon="heart"></i><b>Compassion</b><span>We care with heart.</span></div>
+          <div class="value rv"><i data-icon="home"></i><b>Comfort</b><span>A place to feel at home.</span></div>
+          <div class="value rv"><i data-icon="shield"></i><b>Trust</b><span>Reliable care you can count on.</span></div>
+          <div class="value rv"><i data-icon="users"></i><b>Community</b><span>Together, we thrive.</span></div>
         </div>
       </div>
     </section>
 
     <!-- SERVICES -->
-    <section class="section services" id="services">
+    <section class="section" id="services">
       <div class="wrap">
         <div class="head rv"><div><span class="tag">Services rendered</span><h2>Practical help.<br><span class="light">Human connection.</span></h2></div><p class="lead">Eight ways we help at home. We confirm the exact scope, schedule and availability before care begins.</p></div>
         <div class="bento">
@@ -594,20 +627,20 @@
           <article class="svc rv"><div class="ic" data-icon="bag"></div><div><h3>Errands</h3><p>Shopping and everyday errands, so nothing important is left undone.</p></div></article>
           <article class="svc rv"><div class="ic" data-icon="pill"></div><div><h3>Meds pick-up</h3><p>Pharmacy pickups and related necessities.</p><p class="note">Pickup only — no medication administration.</p></div></article>
           <article class="svc rv"><div class="ic" data-icon="home"></div><div><h3>Light housekeeping</h3><p>Light household help for a tidy, comfortable home.</p></div></article>
-          <article class="svc wide pet rv"><span class="new">New</span><div class="ic" data-icon="paw"></div><div><h3>Pet care</h3><p>Feeding, walks, fresh water and good company for the pets who are part of the family — great alongside care for their owner.</p></div></article>
-          <div class="cta-band rv"><div><h3>Not sure which service fits?</h3><p>Answer four quick questions and get a starting care plan in seconds.</p></div><a class="btn btn-coral" href="#finder">Open the care finder <span class="ar">→</span></a></div>
+          <article class="svc wide rv"><span class="new">New</span><div class="ic" data-icon="paw"></div><div><h3>Pet care</h3><p>Feeding, walks, fresh water and good company for the pets who are part of the family — great alongside care for their owner.</p></div></article>
+          <div class="cta-band rv"><div><h3>Not sure which service fits?</h3><p>Answer four quick questions and get a starting care plan in seconds.</p></div><a class="btn btn-green" href="#finder">Open the care finder <span class="ar">→</span></a></div>
         </div>
       </div>
     </section>
 
     <!-- PROMISE -->
-    <section class="section">
+    <section class="section alt">
       <div class="wrap promise-grid">
         <div class="pimg rv"><img src="assets/lorna_care_companion.jpg" alt="An older adult and a companion working on a puzzle together at home" loading="lazy" width="1024" height="1024"><div class="pbadge">Support should feel respectful — never rushed.</div></div>
         <div class="rv">
           <span class="tag">The Lorna promise</span>
           <h2>Small details.<br><span class="light">Big difference.</span></h2>
-          <p class="lead" style="margin-top:22px">A familiar routine. A favourite meal. The way someone likes their home arranged. We notice what helps each person feel comfortable and respected.</p>
+          <p class="lead" style="margin-top:20px">A familiar routine. A favourite meal. The way someone likes their home arranged. We notice what helps each person feel comfortable and respected.</p>
           <ol class="plist">
             <li><span class="n">01</span><div><b>Listen first</b><span>Understand the person before planning the tasks.</span></div></li>
             <li><span class="n">02</span><div><b>Protect dignity</b><span>Help offered with patience, privacy and respect.</span></div></li>
@@ -619,9 +652,9 @@
     </section>
 
     <!-- WHO -->
-    <section class="section who">
+    <section class="section">
       <div class="wrap">
-        <div class="head rv"><div><span class="tag">Who we support</span><h2>A little help changes<br><span class="light" style="color:var(--mint)">the whole day.</span></h2></div><p class="lead">For older adults who want to stay at home, the families who love them — and the pets who keep them company.</p></div>
+        <div class="head rv"><div><span class="tag">Who we support</span><h2>A little help changes<br><span class="light">the whole day.</span></h2></div><p class="lead">For older adults who want to stay at home, the families who love them — and the pets who keep them company.</p></div>
         <div class="cards">
           <article class="card rv"><small>Older adults</small><h3>Stay connected</h3><p>Conversation, shared activities and reliable support with the rhythm of daily life.</p></article>
           <article class="card rv"><small>Nearby families</small><h3>Add dependable help</h3><p>Cover the hours when work, distance or other responsibilities make it hard to be there.</p></article>
@@ -633,7 +666,7 @@
     </section>
 
     <!-- PROCESS -->
-    <section class="section" id="process">
+    <section class="section alt" id="process">
       <div class="wrap">
         <div class="head rv"><div><span class="tag">How care starts</span><h2>Four steps.<br><span class="light">Zero guesswork.</span></h2></div><p class="lead">You don’t need every detail figured out. Just tell us what’s happening now.</p></div>
         <div class="steps">
@@ -646,79 +679,81 @@
     </section>
 
     <!-- AREAS -->
-    <section class="section areas" id="areas">
+    <section class="section" id="areas">
       <div class="wrap areas-grid">
         <div class="rv">
           <span class="tag">Service area</span>
-          <h2>Local care across<br><span class="light">three DFW cities.</span></h2>
-          <p class="lead" style="margin-top:22px">Call to confirm availability for your address and preferred hours.</p>
-          <div class="chips"><span class="chip">Dallas</span><span class="chip">Plano</span><span class="chip">Arlington</span></div>
-          <a class="btn btn-dark" href="tel:+14693451426">Check your location <span class="ar">→</span></a>
+          <h2>Local care across<br><span class="light">nine DFW cities.</span></h2>
+          <p class="lead" style="margin-top:20px">Call to confirm availability for your address and preferred hours.</p>
+          <div class="chips"><span class="chip">Dallas</span><span class="chip">Fort Worth</span><span class="chip">Arlington</span><span class="chip">Plano</span><span class="chip">Richardson</span><span class="chip">Irving</span><span class="chip">Denton</span><span class="chip">McKinney</span><span class="chip">Frisco</span></div>
+          <a class="btn btn-black" href="tel:+14693451426">Check your location <span class="ar">→</span></a>
         </div>
-        <div class="map rv" role="img" aria-label="Stylised map showing service in Dallas, Plano and Arlington">
+        <div class="map rv" role="img" aria-label="Map of the nine Dallas–Fort Worth cities served: Dallas, Fort Worth, Arlington, Plano, Richardson, Irving, Denton, McKinney and Frisco">
           <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
-          <span class="pin p-plano">Plano</span><span class="pin p-dallas">Dallas</span><span class="pin p-arl">Arlington</span>
+          <span class="pin p-denton">Denton</span><span class="pin p-mckinney">McKinney</span><span class="pin p-frisco">Frisco</span>
+          <span class="pin p-plano">Plano</span><span class="pin p-richardson">Richardson</span><span class="pin p-irving">Irving</span>
+          <span class="pin p-dallas">Dallas</span><span class="pin p-fortworth">Fort Worth</span><span class="pin p-arlington">Arlington</span>
           <div class="map-label">Dallas–Fort Worth · <b>closer to home</b></div>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="section" id="faq">
+    <section class="section alt" id="faq">
       <div class="wrap faq-grid">
-        <div class="rv"><span class="tag">FAQs</span><h2>Good questions.<br><span class="light">Straight answers.</span></h2><p class="lead" style="margin-top:22px">Still wondering? Call Elizabeth at <a href="tel:+14693451426" style="color:var(--teal);font-weight:600">469-345-1426</a>.</p></div>
+        <div class="rv"><span class="tag">FAQs</span><h2>Good questions.<br><span class="light">Straight answers.</span></h2><p class="lead" style="margin-top:20px">Still wondering? Call us at <a href="tel:+14693451426" style="color:var(--green);font-weight:600">469-345-1426</a>.</p></div>
         <div class="rv">
           <details><summary>What services does Lorna Care provide?</summary><p>Companion care, personal care, senior care, meal prep, errands, meds pick-up, light housekeeping and pet care. Exact tasks are discussed and confirmed before care begins.</p></details>
           <details><summary>How long is each care visit?</summary><p>Care comes in flexible 4, 12 or 24-hour blocks, subject to availability and the agreed care arrangement.</p></details>
           <details><summary>Do you look after pets?</summary><p>Yes. Pet care covers feeding, fresh water, walks and company — on its own or alongside care for the pet’s owner. Let us know about the pet when you call.</p></details>
           <details><summary>Do you provide nursing or medical services?</summary><p>No nursing or medical services are offered on this website. Meds pick-up does not include medication administration. Please call to confirm whether a requested task is within scope.</p></details>
           <details><summary>How much does care cost?</summary><p>Lorna Care offers affordable rates. Your exact rate is confirmed after discussing the support, location and schedule you need.</p></details>
-          <details><summary>Where is service available?</summary><p>Dallas, Plano and Arlington, Texas. Availability varies by address and requested hours, so please call before making plans.</p></details>
-          <details><summary>How do I get started?</summary><p>Use the care finder above, call Elizabeth at 469-345-1426, email care@lornacare.net or use the request form below.</p></details>
+          <details><summary>Where is service available?</summary><p>Across Dallas–Fort Worth: Dallas, Fort Worth, Arlington, Plano, Richardson, Irving, Denton, McKinney and Frisco, Texas. Availability varies by address and requested hours, so please call before making plans.</p></details>
+          <details><summary>How do I get started?</summary><p>Use the care finder above, call 469-345-1426, email care@lornacare.net or use the request form below.</p></details>
         </div>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section class="section contact" id="contact">
+    <section class="section" id="contact">
       <div class="wrap contact-grid">
         <div class="rv">
           <span class="tag">Request care</span>
-          <h2>Let’s talk about<br><span class="light" style="color:var(--mint)">what would help.</span></h2>
-          <p class="lead" style="margin-top:22px">A good care plan starts with a clear conversation. Reach Elizabeth directly and describe the support your family is looking for.</p>
+          <h2>Let’s talk about<br><span class="light">what would help.</span></h2>
+          <p class="lead" style="margin-top:20px">A good care plan starts with a clear conversation. Reach our senior manager directly and describe the support your family is looking for.</p>
           <div class="cc">
-            <a href="tel:+14693451426"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><div><small>Call</small><b>469-345-1426</b></div></a>
-            <a href="mailto:care@lornacare.net"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i><div><small>Email</small><b>care@lornacare.net</b></div></a>
-            <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><small>Flexible hours</small><b>4 hrs · 12 hrs · 24 hrs</b></div></div>
-            <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></i><div><small>Service area</small><b>Dallas · Plano · Arlington</b></div></div>
+            <a href="tel:+14693451426"><i data-icon="phone"></i><span class="t"><small>Call</small><b>469-345-1426</b></span></a>
+            <a href="mailto:care@lornacare.net"><i data-icon="mail"></i><span class="t"><small>Email</small><b>care@lornacare.net</b></span></a>
+            <div><i data-icon="clock"></i><span class="t"><small>Flexible hours</small><b>4 hrs · 12 hrs · 24 hrs</b></span></div>
+            <div><i data-icon="pin"></i><span class="t"><small>Service area</small><b>Nine cities across Dallas–Fort Worth</b></span></div>
           </div>
           <p class="urgent">Lorna Care is not an emergency service. For a medical emergency, call 911.</p>
           <a class="fbcta" href="feedback"><span>Already a Lorna Care family?</span><b>Share your feedback →</b></a>
         </div>
-        <form id="careForm" class="rv">
+        <form id="careForm" class="rv" novalidate>
           <h3>Request a care conversation</h3>
-          <p class="fi">Send your details and Elizabeth will get back to you to talk it through.</p>
+          <p class="fi">Send your details and our senior manager will get back to you to talk it through.</p>
           <div class="fg">
             <div class="f"><label for="firstName">First name</label><input id="firstName" name="firstName" autocomplete="given-name" required></div>
             <div class="f"><label for="lastName">Last name</label><input id="lastName" name="lastName" autocomplete="family-name" required></div>
             <div class="f"><label for="phone">Best phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
             <div class="f"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email"></div>
-            <div class="f"><label for="city">City</label><select id="city" name="city" required><option value="">Choose one</option><option>Dallas</option><option>Plano</option><option>Arlington</option><option>Other / nearby</option></select></div>
-            <div class="f"><label for="relationship">Who needs care?</label><select id="relationship" name="relationship"><option>Myself</option><option>Parent</option><option>Spouse or partner</option><option>Relative or friend</option><option>Pet care only</option><option>Other</option></select></div>
-            <div class="f"><label for="block">Care block</label><select id="block" name="block"><option>Not sure yet</option><option>4 hours</option><option>12 hours</option><option>24 hours</option></select></div>
-            <div class="f"><label for="service">What care are you looking for?</label><select id="service" name="service"><option>Not sure yet</option><option>Companion care</option><option>Personal care</option><option>Senior care</option><option>Meal prep</option><option>Errands</option><option>Meds pick-up</option><option>Light housekeeping</option><option>Pet care</option><option>A combination of services</option></select></div>
+            <div class="f full" role="group" aria-labelledby="lg-who"><span class="lbl-g" id="lg-who">Who needs care? <small>(choose any)</small></span><div class="cks" data-name="who"></div></div>
+            <div class="f full" role="group" aria-labelledby="lg-service"><span class="lbl-g" id="lg-service">What care are you looking for? <small>(choose any)</small></span><div class="cks" data-name="service"></div></div>
+            <div class="f full" role="group" aria-labelledby="lg-block"><span class="lbl-g" id="lg-block">Care block <small>(choose any)</small></span><div class="cks" data-name="block"></div></div>
+            <div class="f full" role="group" aria-labelledby="lg-city"><span class="lbl-g" id="lg-city">City <small>(choose any)</small></span><div class="cks" data-name="city"></div><p class="gerr" id="cityErr" hidden>Please choose at least one city.</p></div>
             <div class="f full"><label for="start">When is help needed?</label><select id="start" name="start"><option>As soon as available</option><option>Within 1–2 weeks</option><option>Within a month</option><option>Planning ahead</option></select></div>
             <div class="f full"><label for="message">Routine, preferred hours and anything important</label><textarea id="message" name="message" placeholder="e.g. My mother lives in Plano and would enjoy company, lunch prep and a walk for her dog, three afternoons a week."></textarea></div>
           </div>
           <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn btn-coral" type="submit" id="submitBtn"><span class="lbl">Send my care request</span> <span class="ar">→</span></button>
+          <button class="btn btn-green" type="submit" id="submitBtn"><span class="lbl">Send my care request</span> <span class="ar">→</span></button>
           <p class="ferr" id="formErr" role="alert" hidden>We couldn’t send that just now. Please call <a href="tel:+14693451426">469-345-1426</a>, or <a href="#" id="mailFallback">send it from your email app instead</a>.</p>
           <p class="pn">Please don’t include diagnoses, insurance numbers or other sensitive medical information in this form. See our <a href="privacy">Privacy Policy</a>.</p>
           <div class="sent" id="formSent" hidden tabindex="-1">
             <svg class="tick" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg>
             <h3 id="sentTitle">Request sent!</h3>
-            <p id="sentMsg">Elizabeth will be in touch soon.</p>
-            <button class="btn btn-dark" type="button" id="sendAnother">Send another request</button>
+            <p id="sentMsg">We’ll be in touch soon.</p>
+            <button class="btn btn-line" type="button" id="sendAnother">Send another request</button>
           </div>
         </form>
       </div>
@@ -736,7 +771,7 @@
     </div>
   </footer>
 
-  <div class="mcta"><a class="btn btn-dark" href="tel:+14693451426">Call now</a><a class="btn btn-coral" href="#finder">Find care</a></div>
+  <div class="mcta"><a class="btn btn-line" href="tel:+14693451426">Call now</a><a class="btn btn-green" href="#finder">Find care</a></div>
 
   <script>
   (() => {
@@ -745,7 +780,7 @@
     const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
     $('#year').textContent = new Date().getFullYear();
 
-    /* ---------- Icons (single source for services + finder) ---------- */
+    /* ---------- Icons ---------- */
     const P = {
       chat: '<path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20l1.2-5.1A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/>',
       user: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
@@ -756,12 +791,16 @@
       pill: '<path d="M10.5 3.5a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7-7z"/><path d="M7 7l7 7"/>',
       home: '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-6h6v6"/>',
       paw: '<circle cx="6.5" cy="10.5" r="1.9"/><circle cx="10" cy="6.2" r="1.9"/><circle cx="14.5" cy="6.2" r="1.9"/><circle cx="18" cy="10.5" r="1.9"/><path d="M8 17.6c0-2.6 2-5.3 4.2-5.3s4.3 2.7 4.3 5.3c0 1.7-1.4 2.6-2.9 2.3-.6-.1-.9-.6-1.4-.6s-.8.5-1.4.6C9.3 20.2 8 19.3 8 17.6z"/>',
-      pin: '<path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>'
+      pin: '<path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+      shield: '<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/>',
+      phone: '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>',
+      mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+      clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'
     };
     const icon = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[k]}</svg>`;
-    $$('[data-icon]').forEach(el => el.innerHTML = icon(el.dataset.icon));
 
-    /* ---------- Services catalogue ---------- */
+    /* ---------- Shared lists ---------- */
+    const CITIES = ['Dallas', 'Fort Worth', 'Arlington', 'Plano', 'Richardson', 'Irving', 'Denton', 'McKinney', 'Frisco'];
     const SERVICES = {
       companion: { name: 'Companion care', ic: 'chat', ask: 'Company & conversation', why: 'Conversation, activities and a reassuring presence.' },
       personal:  { name: 'Personal care', ic: 'user', ask: 'Help with personal routines', why: 'Respectful help with everyday routines.' },
@@ -772,13 +811,24 @@
       house:     { name: 'Light housekeeping', ic: 'home', ask: 'A tidier home', why: 'Light help for a tidy, comfortable home.' },
       pet:       { name: 'Pet care', ic: 'paw', ask: 'Looking after a pet', why: 'Feeding, walks and company for the pets.' }
     };
+    const FORM_CHOICES = {
+      who: ['Myself', 'A parent', 'Spouse or partner', 'Relative or friend', 'My pet'],
+      service: [...Object.values(SERVICES).map(s => s.name), 'Not sure yet'],
+      block: ['4 hours', '12 hours', '24 hours', 'Not sure yet'],
+      city: [...CITIES, 'Other / nearby']
+    };
+
     $('#needOpts').innerHTML = Object.entries(SERVICES).map(([k, s]) =>
       `<button class="opt" type="button" aria-pressed="false" data-v="${k}"><span class="oi">${icon(s.ic)}</span><span><b>${s.ask}</b><small>${s.name}</small></span></button>`).join('');
+    $('#cityOpts').innerHTML = [...CITIES, 'Somewhere nearby'].map(c =>
+      `<button class="opt" type="button" aria-pressed="false" data-v="${c === 'Somewhere nearby' ? 'Other / nearby' : c}"><span class="oi">${icon('pin')}</span><span><b>${c}</b></span></button>`).join('');
+    $$('.cks').forEach(g => { const n = g.dataset.name; g.innerHTML = FORM_CHOICES[n].map(v => `<label class="ck"><input type="checkbox" name="${n}" value="${v}"><span>${v}</span></label>`).join(''); });
+    $$('[data-icon]').forEach(el => el.innerHTML = icon(el.dataset.icon));
 
-    /* ---------- Care Finder ---------- */
+    /* ---------- Care Finder (every step allows several answers) ---------- */
     const stage = $('#stage'), panels = $$('.panel', stage), stepList = $('#fsteps'), stepLis = $$('li', stepList);
-    const state = { who: null, needs: new Set(), hours: null, city: null };
-    let cur = 0;
+    const state = { who: new Set(), needs: new Set(), hours: new Set(), cities: new Set() };
+    let cur = 0, busy = false;
 
     function updateSteps() {
       stepLis.forEach((li, i) => { li.classList.toggle('active', i === cur); li.classList.toggle('done', i < cur); });
@@ -786,95 +836,76 @@
     }
     function animateIn(panel, dir) {
       if (reduce) return;
-      panel.animate([{ opacity: 0, transform: `translateX(${dir * 36}px)` }, { opacity: 1, transform: 'none' }], { duration: 480, easing: EASE });
+      panel.animate([{ opacity: 0, transform: `translateX(${dir * 32}px)` }, { opacity: 1, transform: 'none' }], { duration: 460, easing: EASE });
       $$('.opt, .rec, .pchip', panel).forEach((el, i) =>
-        el.animate([{ opacity: 0, transform: 'translateY(14px) scale(.98)' }, { opacity: 1, transform: 'none' }], { duration: 520, delay: 60 + i * 55, easing: EASE, fill: 'backwards' }));
+        el.animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }], { duration: 480, delay: 50 + Math.min(i, 10) * 40, easing: EASE, fill: 'backwards' }));
     }
-    let busy = false;
     function go(to) {
       if (busy || to === cur || to < 0 || to >= panels.length) return;
       busy = true;
-      const dir = to > cur ? 1 : -1, from = panels[cur], next = panels[to];
-      const h0 = stage.offsetHeight;
+      const dir = to > cur ? 1 : -1, from = panels[cur], next = panels[to], h0 = stage.offsetHeight;
       const swap = () => {
         from.hidden = true; next.hidden = false; cur = to; updateSteps(); busy = false;
-        if (!reduce) { const h1 = stage.offsetHeight; stage.animate([{ height: h0 + 'px' }, { height: h1 + 'px' }], { duration: 420, easing: EASE }); }
+        if (!reduce) stage.animate([{ height: h0 + 'px' }, { height: stage.offsetHeight + 'px' }], { duration: 400, easing: EASE });
         animateIn(next, dir);
         const top = stage.getBoundingClientRect().top;
-        if (top < 70) scrollBy({ top: top - 90, behavior: reduce ? 'auto' : 'smooth' });
-        const first = $('.opt[aria-pressed="true"], .opt, #sendPlan', next); if (first) first.focus({ preventScroll: true });
+        if (top < 80) scrollBy({ top: top - 96, behavior: reduce ? 'auto' : 'smooth' });
+        const first = $('.opt, #sendPlan', next); if (first) first.focus({ preventScroll: true });
         if (to === 4) burst();
       };
       if (reduce) return swap();
-      from.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: `translateX(${-dir * 36}px)` }], { duration: 240, easing: 'ease-in' }).onfinish = swap;
+      from.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: `translateX(${-dir * 32}px)` }], { duration: 220, easing: 'ease-in' }).onfinish = swap;
     }
-
-    $$('.opts', stage).forEach(group => {
-      const key = group.dataset.key, single = group.hasAttribute('data-single');
-      group.addEventListener('click', e => {
-        const b = e.target.closest('.opt'); if (!b) return;
-        if (single) {
-          $$('.opt', group).forEach(o => o.setAttribute('aria-pressed', o === b));
-          state[key] = b.dataset.v;
-          if (key === 'who') {
-            state.rel = b.dataset.rel;
-            if (b.dataset.pre === 'pet' && !state.needs.has('pet')) { state.needs.add('pet'); syncNeeds(); }
-          }
-          if (key === 'hours') state.block = b.dataset.block;
-          if (key === 'city') buildPlan();
-          const target = +group.closest('.panel').dataset.step + 1;
-          setTimeout(() => go(target), reduce ? 0 : 320);
-        } else {
-          const on = b.getAttribute('aria-pressed') !== 'true';
-          b.setAttribute('aria-pressed', on);
-          on ? state.needs.add(b.dataset.v) : state.needs.delete(b.dataset.v);
-          syncNeeds();
-        }
-      });
-    });
-    function syncNeeds() {
-      $$('#needOpts .opt').forEach(o => o.setAttribute('aria-pressed', state.needs.has(o.dataset.v)));
-      $('.panel[data-step="1"] .next').disabled = state.needs.size === 0;
-    }
-    $('.panel[data-step="1"] .next').addEventListener('click', () => go(2));
+    const sync = () => {
+      $$('.opts', stage).forEach(g => $$('.opt', g).forEach(o => o.setAttribute('aria-pressed', state[g.dataset.key].has(o.dataset.v))));
+      panels.slice(0, 4).forEach((p, i) => { $('.next', p).disabled = state[['who', 'needs', 'hours', 'cities'][i]].size === 0; });
+    };
+    $$('.opts', stage).forEach(group => group.addEventListener('click', e => {
+      const b = e.target.closest('.opt'); if (!b) return;
+      const set = state[group.dataset.key], v = b.dataset.v, on = !set.has(v);
+      on ? set.add(v) : set.delete(v);
+      if (on && b.dataset.pre === 'pet') state.needs.add('pet');
+      sync();
+    }));
+    panels.slice(0, 4).forEach((p, i) => $('.next', p).addEventListener('click', () => { if (i === 3) buildPlan(); go(i + 1); }));
     $$('.back', stage).forEach(b => b.addEventListener('click', () => go(cur - 1)));
 
     function buildPlan() {
-      const picked = [...state.needs].map(k => SERVICES[k]);
-      $('#planChips').innerHTML = [`For: ${state.who}`, state.hours, state.city].map((t, i) => `<span class="pchip${i === 1 ? ' c' : ''}">${t}</span>`).join('');
-      $('#recs').innerHTML = picked.map(s => `<div class="rec"><span class="oi">${icon(s.ic)}</span><div><b>${s.name}</b><small>${s.why}</small></div></div>`).join('');
+      const chips = [...state.who].map(w => `<span class="pchip">For: ${w}</span>`)
+        .concat([...state.hours].map(h => `<span class="pchip g">${h}</span>`))
+        .concat([...state.cities].map(c => `<span class="pchip">${c}</span>`));
+      $('#planChips').innerHTML = chips.join('');
+      $('#recs').innerHTML = [...state.needs].map(k => SERVICES[k]).map(s => `<div class="rec"><span class="oi">${icon(s.ic)}</span><div><b>${s.name}</b><small>${s.why}</small></div></div>`).join('');
     }
     function burst() {
       if (reduce) return;
-      const r = stage.getBoundingClientRect(), cx = r.width / 2, cy = 60;
-      const colors = ['#FF8A65', '#9FE7D6', '#14808A', '#FFE6DB'];
+      const cx = stage.offsetWidth / 2, colors = ['#0D5C63', '#14808A', '#0B0F0E', '#9DB8B6'];
       for (let i = 0; i < 26; i++) {
         const s = document.createElement('span'); s.className = 'spark';
-        s.style.left = cx + 'px'; s.style.top = cy + 'px'; s.style.background = colors[i % 4];
+        s.style.left = cx + 'px'; s.style.top = '56px'; s.style.background = colors[i % 4];
         stage.appendChild(s);
-        const a = Math.random() * Math.PI * 2, d = 80 + Math.random() * 160;
+        const a = Math.random() * Math.PI * 2, d = 70 + Math.random() * 150;
         s.animate([{ transform: 'translate(-50%,-50%) scale(1)', opacity: 1 },
                    { transform: `translate(calc(-50% + ${Math.cos(a) * d}px), calc(-50% + ${Math.sin(a) * d + 40}px)) scale(.2)`, opacity: 0 }],
                   { duration: 900 + Math.random() * 500, easing: 'cubic-bezier(.1,.7,.3,1)' }).onfinish = () => s.remove();
       }
     }
-    $('#restart').addEventListener('click', () => {
-      Object.assign(state, { who: null, hours: null, city: null, rel: null, block: null }); state.needs.clear();
-      $$('.opt', stage).forEach(o => o.setAttribute('aria-pressed', 'false')); syncNeeds();
-      go(0);
-    });
+    $('#restart').addEventListener('click', () => { Object.values(state).forEach(s => s.clear()); sync(); go(0); });
+
+    /* Finder → request form: tick the matching choices and summarise the plan */
+    const WHO_MAP = { 'Myself': 'Myself', 'A parent': 'A parent', 'Spouse or partner': 'Spouse or partner', 'Relative or friend': 'Relative or friend', 'My pet': 'My pet' };
+    const tick = (name, values) => $$(`input[name="${name}"]`).forEach(i => { i.checked = values.includes(i.value); });
     $('#sendPlan').addEventListener('click', () => {
       const names = [...state.needs].map(k => SERVICES[k].name);
-      const setSel = (id, v) => { const s = $('#' + id); if ([...s.options].some(o => o.value === v || o.text === v)) s.value = v; };
-      setSel('relationship', state.rel); setSel('block', state.block); setSel('city', state.city);
-      setSel('service', names.length === 1 ? names[0] : 'A combination of services');
-      $('#message').value = `Care finder plan\n• For: ${state.who}\n• Services: ${names.join(', ')}\n• Care block: ${state.hours}\n• City: ${state.city}\n\nAnything else we should know: `;
+      tick('who', [...state.who].map(w => WHO_MAP[w]));
+      tick('service', names); tick('block', [...state.hours]); tick('city', [...state.cities]);
+      $('#message').value = `Care finder plan\n• For: ${[...state.who].join(', ')}\n• Services: ${names.join(', ')}\n• Care block: ${[...state.hours].join(', ')}\n• Cities: ${[...state.cities].join(', ')}\n\nAnything else we should know: `;
       const form = $('#careForm');
-      form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
       form.classList.remove('glow'); void form.offsetWidth; form.classList.add('glow');
       setTimeout(() => $('#firstName').focus({ preventScroll: true }), reduce ? 0 : 700);
     });
-    updateSteps();
+    sync(); updateSteps();
 
     /* ---------- Nav: hamburger, scrolled state, active link, progress ---------- */
     const nav = $('#nav'), menu = $('.menu'), links = $('#links'), bar = $('.progress');
@@ -895,58 +926,54 @@
     }), { rootMargin: '-45% 0px -50% 0px' });
     $$('main section[id]').forEach(s => so.observe(s));
 
-    /* ---------- Reveal on scroll (staggered) ---------- */
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
-    $$('.rv').forEach(el => { const sib = [...el.parentElement.children].filter(c => c.classList.contains('rv')); el.style.transitionDelay = Math.min(sib.indexOf(el), 5) * 80 + 'ms'; io.observe(el); });
+    /* ---------- Reveal on scroll ---------- */
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .1, rootMargin: '0px 0px -30px 0px' });
+    $$('.rv').forEach(el => { const sib = [...el.parentElement.children].filter(c => c.classList.contains('rv')); el.style.transitionDelay = Math.min(sib.indexOf(el), 5) * 70 + 'ms'; io.observe(el); });
 
-    /* ---------- Request form → delivered straight to care@lornacare.net ----------
-       Sent through FormSubmit (no visitor email app needed). If the service is
-       unreachable, the visitor gets a call link and a one-click email-app fallback. */
+    /* ---------- Request form → care@lornacare.net (FormSubmit) ---------- */
     const FORM_ENDPOINT = 'https://formsubmit.co/ajax/care@lornacare.net';
     const form = $('#careForm'), err = $('#formErr'), sent = $('#formSent');
-    const details = f => {
-      const name = `${f.get('firstName')} ${f.get('lastName')}`.trim();
-      return {
-        name,
-        fields: {
-          'First name': f.get('firstName'), 'Last name': f.get('lastName'), 'Phone': f.get('phone'),
-          'Email': f.get('email') || 'Not provided', 'City': f.get('city'), 'Care is for': f.get('relationship'),
-          'Care block': f.get('block'), 'Service interest': f.get('service'), 'Preferred timing': f.get('start'),
-          'Details': f.get('message') || 'Not provided'
-        }
-      };
-    };
+    const list = (f, n) => f.getAll(n).join(', ') || 'Not specified';
+    const details = f => ({
+      name: `${f.get('firstName')} ${f.get('lastName')}`.trim(),
+      fields: {
+        'First name': f.get('firstName'), 'Last name': f.get('lastName'), 'Phone': f.get('phone'),
+        'Email': f.get('email') || 'Not provided', 'City': list(f, 'city'), 'Care is for': list(f, 'who'),
+        'Care block': list(f, 'block'), 'Service interest': list(f, 'service'), 'Preferred timing': f.get('start'),
+        'Details': f.get('message') || 'Not provided'
+      }
+    });
     const mailtoFor = d => 'mailto:care@lornacare.net?subject=' + encodeURIComponent('Lorna Care request from ' + d.name) +
       '&body=' + encodeURIComponent(Object.entries(d.fields).map(([k, v]) => `${k}: ${v}`).join('\n'));
     form.addEventListener('submit', async e => {
       e.preventDefault();
-      if (form.elements._honey.value) return;                      // bot trap
-      const f = new FormData(form), d = details(f);
+      if (form.elements._honey.value) return;
+      const missing = ['firstName', 'lastName', 'phone'].map(id => $('#' + id)).find(i => !i.value.trim());
+      if (missing) { missing.reportValidity(); missing.focus(); return; }
+      const f = new FormData(form);
+      if (!f.getAll('city').length) { $('#cityErr').hidden = false; $('input[name="city"]').focus(); return; }
+      $('#cityErr').hidden = true;
+      const d = details(f);
       err.hidden = true; form.classList.add('busy'); $('#submitBtn .lbl').textContent = 'Sending…';
       try {
         const res = await fetch(FORM_ENDPOINT, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({
-            _subject: `New care request: ${d.name} (${f.get('city')})`,
-            _template: 'table',
-            _replyto: f.get('email') || undefined,
-            ...d.fields
-          })
+          method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ _subject: `New care request: ${d.name} (${list(f, 'city')})`, _template: 'table', _replyto: f.get('email') || undefined, ...d.fields })
         });
         const out = await res.json().catch(() => ({}));
         if (!res.ok || String(out.success) !== 'true') throw new Error(out.message || res.status);
         $('#sentTitle').textContent = `Thank you, ${f.get('firstName')}!`;
-        $('#sentMsg').textContent = `Your request is on its way to Elizabeth. She’ll be in touch at ${f.get('phone')}.`;
+        $('#sentMsg').textContent = `Your request is on its way. Our senior manager will be in touch at ${f.get('phone')}.`;
         sent.hidden = false; sent.focus();
       } catch (ex) {
-        console.warn('Care request not delivered by the form service:', ex.message); // e.g. "This form needs Activation…"
+        console.warn('Care request not delivered by the form service:', ex.message);
         $('#mailFallback').href = mailtoFor(d);
         err.hidden = false;
       } finally {
         form.classList.remove('busy'); $('#submitBtn .lbl').textContent = 'Send my care request';
       }
     });
+    form.addEventListener('change', e => { if (e.target.name === 'city') $('#cityErr').hidden = true; });
     $('#sendAnother').addEventListener('click', () => { form.reset(); sent.hidden = true; $('#firstName').focus(); });
   })();
   </script>
