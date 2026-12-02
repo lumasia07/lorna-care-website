@@ -20,7 +20,7 @@
     .fb{position:relative;overflow:hidden;max-width:820px;margin:auto;border-radius:30px;background:var(--surface);border:1px solid var(--line);color:var(--ink);padding:38px 44px 42px;box-shadow:var(--shadow)}
     .meter{display:flex;align-items:center;gap:14px;margin-bottom:28px;color:var(--muted);font-size:.85rem;font-weight:500}
     .meter .bar{flex:1;height:6px;border-radius:99px;background:var(--soft);border:1px solid var(--line);overflow:hidden}
-    .meter .bar i{display:block;height:100%;width:0;border-radius:inherit;background:var(--green);transition:width .6s var(--ease)}
+    .meter .bar i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--green),var(--coral));transition:width .6s var(--ease)}
     .stage{position:relative}
     .panel[hidden]{display:none}
     .q{font-size:clamp(1.45rem,3vw,2.05rem);font-weight:600;letter-spacing:-.025em;line-height:1.18;margin:0 0 6px}
@@ -31,12 +31,12 @@
     .star:hover{transform:translateY(-4px) scale(1.04);box-shadow:var(--shadow-sm)}
     .star svg{width:38px;height:38px;transition:transform .4s var(--ease)}
     .star path{fill:transparent;stroke:var(--line-2);stroke-width:1.6;stroke-linejoin:round;transition:fill .25s,stroke .25s}
-    .star.lit{border-color:var(--green)}
-    .star.lit path{fill:var(--green);stroke:var(--green)}
+    .star.lit{border-color:var(--coral);background:var(--coral-soft)}
+    .star.lit path{fill:var(--coral);stroke:#E86A42}
     .star.on svg{animation:starpop .5s var(--ease) both}
     @keyframes starpop{0%{transform:scale(.6) rotate(-15deg)}60%{transform:scale(1.25) rotate(6deg)}100%{transform:none}}
     .star:focus-visible{outline:3px solid var(--green-2);outline-offset:3px}
-    .rate-label{text-align:center;min-height:1.6em;font-size:1.2rem;font-weight:600;color:var(--green);margin:10px 0 0}
+    .rate-label{text-align:center;min-height:1.6em;font-size:1.2rem;font-weight:600;color:#B5461F;margin:10px 0 0}
     /* chips */
     .chips{display:flex;flex-wrap:wrap;gap:8px}
     .chip{border:1.5px solid var(--line-2);background:var(--surface);color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:transform .3s var(--ease),background .25s,border-color .25s,color .25s}
@@ -54,7 +54,7 @@
     .f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-glow)}
     .f textarea{min-height:120px;resize:vertical}
     .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
-    .check{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:14px;border:1px solid var(--line);cursor:pointer;margin-top:6px}
+    .check{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:14px;border:1px solid var(--sand-2);background:var(--sand);cursor:pointer;margin-top:6px}
     .check input{width:20px;height:20px;margin-top:3px;accent-color:var(--green);flex:0 0 auto}
     .check span{color:var(--ink-2);font-size:.95rem}
     .check small{display:block;color:var(--muted);font-size:.82rem;margin-top:2px}
@@ -77,7 +77,7 @@
     .thanks{text-align:center;padding:10px 0 4px}
     .heart{width:92px;height:92px;margin:0 auto 10px;display:block}
     .heart circle{fill:none;stroke:var(--green);stroke-width:2;stroke-dasharray:283;stroke-dashoffset:283;animation:draw .9s var(--ease) forwards}
-    .heart path{fill:var(--green);transform-origin:50% 55%;transform:scale(0);animation:beat .9s .5s var(--ease) forwards}
+    .heart path{fill:var(--coral);transform-origin:50% 55%;transform:scale(0);animation:beat .9s .5s var(--ease) forwards}
     @keyframes draw{to{stroke-dashoffset:0}}
     @keyframes beat{0%{transform:scale(0)}55%{transform:scale(1.25)}75%{transform:scale(.92)}100%{transform:scale(1)}}
     .thanks p{color:var(--muted);max-width:520px;margin:10px auto 0}
@@ -106,7 +106,7 @@
         <img src="assets/emblem-teal.png" alt="" width="148" height="162">
         <span class="wm"><b>LORNA CARE</b><small>Compassion in every moment</small></span>
       </a>
-      <div class="actions"><a class="back" href="./">← Back to site</a><a class="btn btn-green" href="tel:+14693451426">Call 469-345-1426</a></div>
+      <div class="actions"><a class="back" href="./">← Back to site</a><a class="btn btn-coral" href="tel:+14693451426">Call 469-345-1426</a></div>
     </div>
   </header>
 
@@ -167,7 +167,7 @@
             <p class="req" id="contactReq" hidden>Please add an email or phone number so our senior manager can call you back.</p>
             <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
             <p class="err" id="err" role="alert" hidden>We couldn’t send that just now. Please call <a href="tel:+14693451426">469-345-1426</a>, or <a href="#" id="mailFallback">send it from your email app</a>.</p>
-            <div class="fnav"><button class="back-btn" type="button">← Back</button><button class="btn btn-green send" type="submit"><span class="lbl">Send feedback</span> →</button></div>
+            <div class="fnav"><button class="back-btn" type="button">← Back</button><button class="btn btn-coral send" type="submit"><span class="lbl">Send feedback</span> →</button></div>
           </div>
 
           <!-- 5. Thank you -->
@@ -176,7 +176,7 @@
             <p class="q" id="thanksQ">Thank you!</p>
             <p id="thanksP">Your feedback is on its way to our team.</p>
             <div class="acts">
-              <a class="btn btn-green" id="googleBtn" href="#" target="_blank" rel="noopener" hidden>Share it on Google →</a>
+              <a class="btn btn-coral" id="googleBtn" href="#" target="_blank" rel="noopener" hidden>Share it on Google →</a>
               <button class="btn btn-line" type="button" id="copyBtn" hidden>Copy my words</button>
               <a class="btn btn-line" href="./">Back to home</a>
             </div>
@@ -345,7 +345,7 @@
     });
     function burst() {
       if (reduce) return;
-      const w = stage.offsetWidth, colors = ['#0D5C63', '#14808A', '#0B0F0E', '#9DB8B6'];
+      const w = stage.offsetWidth, colors = ['#0D5C63', '#FF8A65', '#14808A', '#FFC7B2'];
       for (let i = 0; i < 28; i++) {
         const s = document.createElement('span'); s.className = 'spark';
         s.style.left = w / 2 + 'px'; s.style.top = '56px'; s.style.background = colors[i % 4];
