@@ -104,7 +104,7 @@ $($p.side)
       <p class="fwm" aria-hidden="true">lorna<span>care</span></p>
       <div class="frow">
         <span>Care that feels like home.</span>
-        <nav aria-label="Footer"><a href="$homeHref">Home</a><a href="$($homeHref)#contact">Contact</a><a href="$($pre)feedback">Feedback</a><a href="$($pre)privacy">Privacy</a><a href="$($pre)terms">Terms</a></nav>
+        <nav aria-label="Footer"><a href="$homeHref">Home</a><a href="$($homeHref)#contact">Contact</a><a href="$($pre)guides/">Guides</a><a href="$($pre)feedback">Feedback</a><a href="$($pre)privacy">Privacy</a><a href="$($pre)terms">Terms</a></nav>
         <span>&copy; 2026 Lorna Care</span>
       </div>
     </div>
@@ -152,6 +152,12 @@ $steps = '<ol class="steps4"><li><b>Tell us what you need</b>Who needs support a
 
 $sitemap = New-Object System.Collections.Generic.List[string]
 $sitemap.Add("$site/"); $sitemap.Add("$site/privacy"); $sitemap.Add("$site/terms")
+# Hand-written guides in /guides are added automatically (index.html is the hub at /guides/).
+$guideDir = Join-Path $root 'guides'
+if (Test-Path $guideDir) {
+  $sitemap.Add("$site/guides/")
+  Get-ChildItem $guideDir -Filter *.html | Where-Object { $_.Name -ne 'index.html' } | Sort-Object Name | ForEach-Object { $sitemap.Add("$site/guides/" + $_.BaseName) }
+}
 
 # ---------- City pages ----------
 foreach ($c in $data.cities) {
