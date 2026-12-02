@@ -213,7 +213,9 @@ $guides = @{
   'respite' = @('respite-care-for-family-caregivers', 'Respite care for family caregivers', 'How to take a real break while someone you trust steps in.')
   'pets'    = @('pet-care-for-seniors', 'Keeping a beloved pet at home as a parent ages', 'How pet care keeps older owners and their pets together.')
 }
-$guideFor = @{ 'companion-care' = 'cvp'; 'personal-care' = 'cvp'; '24-hour-care' = 'respite'; 'pet-care' = 'pets' }
+$guides['med'] = @('medical-vs-non-medical-home-care', 'Medical vs. non-medical home care, explained', 'What each includes, who provides it, and how families use both.')
+$guides['choose'] = @('how-to-choose-a-home-caregiver', 'How to choose a home caregiver: 12 questions to ask', 'What to ask any provider, and the red flags to watch for.')
+$guideFor = @{ 'companion-care' = 'cvp'; 'personal-care' = 'cvp'; '24-hour-care' = 'respite'; 'pet-care' = 'pets'; 'prescription-pickup' = 'med'; 'senior-care' = 'choose' }
 foreach ($s in $data.services) {
   $canon = "$site/services/$($s.slug)"
   $inc = ($s.includes | ForEach-Object { '<li>' + (Enc $_) + '</li>' }) -join ''
