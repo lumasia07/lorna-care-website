@@ -119,7 +119,7 @@ function SideBox($pre, $cityName) {
   $where = if ($cityName) { " in $(Enc $cityName)" } else { '' }
   @"
         <div class="box">
-          <h3>Talk to our senior manager</h3>
+          <h3>Talk to us</h3>
           <p>Tell us what's happening now. We'll help you work out a practical starting point for care$where.</p>
           <a class="btn btn-coral" href="$($homeHref)#contact">Request care <span class="ar">&rarr;</span></a>
           <a class="btn btn-line" href="tel:+14693451426">Call $phone</a>
@@ -206,12 +206,23 @@ foreach ($c in $data.cities) {
 
 # ---------- Service pages ----------
 $svcDir = Join-Path $root 'services'; if (-not (Test-Path $svcDir)) { New-Item -ItemType Directory $svcDir | Out-Null }
+# Related family guide for each service page (hand-written pages in /guides).
+$guides = @{
+  'signs'   = @('signs-parent-needs-help-at-home', '12 signs your parent needs help at home', 'What to look for on your next visit, and how to bring it up kindly.')
+  'cvp'     = @('companion-care-vs-personal-care', 'Companion care vs. personal care', 'What each includes, who each fits, and when to combine them.')
+  'respite' = @('respite-care-for-family-caregivers', 'Respite care for family caregivers', 'How to take a real break while someone you trust steps in.')
+  'pets'    = @('pet-care-for-seniors', 'Keeping a beloved pet at home as a parent ages', 'How pet care keeps older owners and their pets together.')
+}
+$guideFor = @{ 'companion-care' = 'cvp'; 'personal-care' = 'cvp'; '24-hour-care' = 'respite'; 'pet-care' = 'pets' }
 foreach ($s in $data.services) {
   $canon = "$site/services/$($s.slug)"
   $inc = ($s.includes | ForEach-Object { '<li>' + (Enc $_) + '</li>' }) -join ''
   $good = ($s.goodFor | ForEach-Object { '<li>' + (Enc $_) + '</li>' }) -join ''
   $pairs = ($s.pairs | ForEach-Object { $ps = $svcBySlug[$_]; $cls = if ($_ -eq 'pet-care') { 'svc-card pet' } else { 'svc-card' }; '<a class="' + $cls + '" href="' + $_ + '"><i>' + (Icon $ps.icon) + '</i><b>' + (Enc $ps.name) + '</b><small>' + (Enc $ps.lead) + '</small><em>Learn more &rarr;</em></a>' }) -join "`n"
   $cities = ($data.cities | ForEach-Object { '<a href="../' + $cityUrl[$_.slug] + '">' + (Enc $s.name) + ' in ' + (Enc $_.name) + '</a>' }) -join ''
+  $gk = if ($guideFor.ContainsKey($s.slug)) { $guideFor[$s.slug] } else { 'signs' }
+  $g = $guides[$gk]
+  $guideCard = '<ul class="guide-list one"><li><a href="../guides/' + $g[0] + '"><small>Family guide</small><b>' + (Enc $g[1]) + '</b><small>' + (Enc $g[2]) + '</small><em>Read the guide &rarr;</em></a></li></ul>'
   $body = @"
         <h2>What $(Enc $s.name.ToLower()) looks like</h2>
         <p class="intro">$(Enc $s.intro)</p>
@@ -226,6 +237,8 @@ foreach ($s in $data.services) {
         $steps
         <h2>Pairs well with</h2>
         <div class="svc-grid">$pairs</div>
+        <h2>Helpful guide</h2>
+        $guideCard
         <h2>$(Enc $s.name) questions</h2>
         $(Faq $s.faqs)
         <h2>$(Enc $s.name) across Dallas-Fort Worth</h2>

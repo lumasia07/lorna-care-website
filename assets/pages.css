@@ -67,6 +67,7 @@
 .guide-list small{color:var(--muted)}
 .guide-list em{font-style:normal;color:var(--green);font-weight:600;font-size:.9rem;margin-top:auto}
 .guide-list .soon{background:var(--surface);border-style:dashed}
+.guide-list.one{grid-template-columns:minmax(0,1fr)}
 .guide-list .soon em{color:var(--muted)}
 .cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px}
 .cmp{width:100%;border-collapse:collapse;font-size:.95rem;min-width:520px}
