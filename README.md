@@ -4,7 +4,7 @@ A modern one-page site for **Lorna Care**: home care and pet care across Dallasâ
 
 The site names no individual: the contact person is described as **our Senior Manager**.
 
-**Live:** https://lornacare.net (also https://lumasia07.github.io/lorna-care-website/)
+**Live:** https://lornacare.net. It's hosted on Cloudflare and deploys automatically from `main`. GitHub Pages is turned off, so there's no duplicate copy.
 **Preview locally:** open `index.html` in a browser (keep the `assets` folder beside it).
 
 ## Brand
